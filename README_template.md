@@ -39,7 +39,7 @@ I am a developer specialized in building structured and reusable software compon
 <summary>Passed years (click to expand)</summary>
 
 Tek1 (year 1) • <span style="color:green">Passed</span>  
-Tek2 (year 2) • <span style="color:red">Not Started</span>  
+Tek2 (year 2) • <span style="color:yellow">Started</span>  
 Tek3 (year 3) • <span style="color:red">Not Started</span>  
 Tek4 (year 4) • <span style="color:red">Not Started</span>  
 Tek5 (year 5) • <span style="color:red">Not Started</span>  
