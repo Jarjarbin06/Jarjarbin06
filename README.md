@@ -118,8 +118,8 @@ My development follows a consistent set of principles:
 # 📡 Latest Activity
 
 ## 🔹 Recent Updates
-- Jarbin-C-Coding-Style → 2026-12-09
-- Jarjarbin06 → 2026-12-09
+- Jarbin-C-Coding-Style → 2026-12-10
+- Jarjarbin06 → 2026-12-10
 - jarbin-toolkit → 2026-12-01
 - JarBot → 2026-11-25
 - JarDiscordEngine → 2026-11-21
@@ -188,7 +188,7 @@ My development follows a consistent set of principles:
 
 ## 🔹 [Jarbin-C-Coding-Style](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style)
 > ### Info:
-> ![version](https://img.shields.io/badge/version-v2.1.0-7c7c7c?style=flat-square)  
+> ![version](https://img.shields.io/badge/version-v2.2.0-7c7c7c?style=flat-square)  
 > ![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)  
 > 
 > ### Description:
