@@ -90,7 +90,7 @@ My development follows a consistent set of principles:
 - [CLI-Game-Engine](https://github.com/Jarjarbin06/CLI-Game-Engine) (updated: 2026-06-12)
 - [Epitech_Base](https://github.com/Jarjarbin06/Epitech_Base) (updated: 2026-06-12)
 - [Graph](https://github.com/Jarjarbin06/Graph) (updated: 2026-06-12)
-- [Jarbin-C-Coding-Style](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style) (updated: 2026-12-04)
+- [Jarbin-C-Coding-Style](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style) (updated: 2026-12-16)
 - [Jarbin-GitHub-Template](https://github.com/Jarjarbin06/Jarbin-GitHub-Template) (updated: 2026-10-01)
 - [JarbinLocalAPI](https://github.com/Jarjarbin06/JarbinLocalAPI) (updated: 2026-09-14)
 - [jarjarbin-cloud-flare](https://github.com/Jarjarbin06/jarjarbin-cloud-flare) (updated: 2026-06-26)
@@ -118,8 +118,8 @@ My development follows a consistent set of principles:
 # 📡 Latest Activity
 
 ## 🔹 Recent Updates
-- Jarbin-C-Coding-Style → 2026-12-15
-- Jarjarbin06 → 2026-12-15
+- Jarbin-C-Coding-Style → 2026-12-16
+- Jarjarbin06 → 2026-12-16
 - jarbin-toolkit → 2026-12-01
 - JarBot → 2026-11-25
 - JarDiscordEngine → 2026-11-21
@@ -187,7 +187,7 @@ My development follows a consistent set of principles:
 
 ## 🔹 [Jarbin-C-Coding-Style](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style)
 > ### Info:
-> ![version](https://img.shields.io/badge/version-v3.5.0-7c7c7c?style=flat-square)  
+> ![version](https://img.shields.io/badge/version-v3.6.0-7c7c7c?style=flat-square)  
 > ![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)  
 > 
 > ### Description:
