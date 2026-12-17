@@ -160,14 +160,14 @@
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
-        "DEPENDS": null,
+        "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Config\njarbin-toolkit:Time\njarbin-toolkit:Log\njarbin-toolkit:Console\n# tests\njarbin-toolkit:JarTest\n",
         "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
         "VERSION": "v3.6.0\n"
       },
       "language": "Python",
       "name": "Jarbin-C-Coding-Style",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-17T12:06:18Z",
+      "pushed_at": "2026-12-17T12:12:00Z",
       "url": "https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"
     },
     {
@@ -197,7 +197,7 @@
       "language": "Python",
       "name": "jarbin-toolkit",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-17T12:08:05Z",
+      "pushed_at": "2026-12-17T12:11:40Z",
       "url": "https://github.com/Jarjarbin06/jarbin-toolkit"
     },
     {
@@ -257,7 +257,7 @@
       "language": "Python",
       "name": "OTCBot",
       "owner": "OnlineTrafficControl",
-      "pushed_at": "2026-12-17T11:29:08Z",
+      "pushed_at": "2026-12-17T12:12:14Z",
       "url": "https://github.com/OnlineTrafficControl/OTCBot"
     }
   ]
