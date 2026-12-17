@@ -1,0 +1,21 @@
+# Copy to .github/workflows/notify-profile.yml in a repository shown on the Jarjarbin06 profile.
+# Needs the PROFILE_DISPATCH_TOKEN secret (repository or organization secret).
+# See standards/profile_sync.md in Jarjarbin06/Jarjarbin06.
+
+name: Notify profile
+
+on:
+  push:
+    paths:
+      - VERSION
+      - STATUS
+      - BADGES
+      - DEPENDS
+
+jobs:
+  notify:
+    # Only pushes to the default branch count: the profile reads HEAD
+    if: github.ref_name == github.event.repository.default_branch
+    uses: Jarjarbin06/Jarjarbin06/.github/workflows/notify-profile.yml@main
+    secrets:
+      token: ${{ secrets.PROFILE_DISPATCH_TOKEN }}

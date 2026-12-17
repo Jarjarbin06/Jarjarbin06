@@ -12,6 +12,9 @@ on:
       - ".github/workflows/profile-sync.yml"
   schedule:
     - cron: "17 4 * * *" # once a day; the radar rings and the board only change with real activity
+  repository_dispatch:
+    types:
+      - metadata-changed # sent by notify-profile.yml when a repository changes VERSION, STATUS, BADGES or DEPENDS
   workflow_dispatch:
 
 permissions:
@@ -34,6 +37,12 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.11"
+
+      - name: Show what triggered the sync
+        if: github.event_name == 'repository_dispatch'
+        env:
+          SOURCE: ${{ github.event.client_payload.repository }}
+        run: echo "Metadata changed in ${SOURCE:-an unknown repository}"
 
       - name: Run the tests
         run: python -m unittest discover -s tests

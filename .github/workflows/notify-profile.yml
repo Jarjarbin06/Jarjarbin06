@@ -1,0 +1,35 @@
+name: Notify profile
+
+# Reusable workflow, called by the other repositories (see templates/notify-profile.yml).
+# It asks the profile to sync right away when a repository changes its VERSION, STATUS,
+# BADGES or DEPENDS file, instead of waiting for the daily run.
+
+on:
+  workflow_call:
+    secrets:
+      token:
+        description: Fine-grained token limited to Jarjarbin06/Jarjarbin06, with Contents read and write
+        required: true
+
+permissions: {}
+
+jobs:
+  dispatch:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+
+    steps:
+      - name: Ask the profile to sync
+        env:
+          TOKEN: ${{ secrets.token }}
+          SOURCE: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          body=$(printf '{"event_type":"metadata-changed","client_payload":{"repository":"%s"}}' "$SOURCE")
+          curl -fsS -X POST \
+            -H "Authorization: Bearer $TOKEN" \
+            -H "Accept: application/vnd.github+json" \
+            -H "X-GitHub-Api-Version: 2022-11-28" \
+            --data "$body" \
+            https://api.github.com/repos/Jarjarbin06/Jarjarbin06/dispatches
+          echo "Profile sync requested by $SOURCE"

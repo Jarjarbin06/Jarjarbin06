@@ -52,7 +52,7 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 
 <!-- GENERATED:ECOSYSTEM -->
 
-## 🧑‍✈️ Off-duty
+## ✈️ Off-duty
 
 <a href="EXTRA.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/offduty-dark.svg">
@@ -62,5 +62,5 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 
 ## 🔗 Links
 
-- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md) · [Depends](standards/depends.md)
+- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md) · [Depends](standards/depends.md) · [Profile Sync](standards/profile_sync.md)
 - [Personal dashboard](EXTRA.md): games, hobbies, communities and setup
