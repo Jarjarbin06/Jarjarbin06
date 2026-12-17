@@ -23,6 +23,7 @@ STATES = (
 )
 
 VERSION_RE = re.compile(r"^v\d+\.\d+(\.\d+)?$")
+DEPENDS_RE = re.compile(r"^[A-Za-z0-9._-]+(:\S.*)?$")
 BADGE_RE = re.compile(r"!\[[^\]]*\]\((https://img\.shields\.io/badge/[^)\s]+)\)")
 
 
@@ -53,6 +54,7 @@ class RepoMeta:
     components: list[Component] = field(default_factory=list)
     header: Component | None = None  # Kit header line, or the only component of a simple project
     tools: list[Component] = field(default_factory=list)  # Tools of a kit, empty for a simple project
+    depends: list[str] = field(default_factory=list)  # Raw DEPENDS entries, resolved by ecosystem.py
     has_version: bool = False
     has_status: bool = False
     has_badges: bool = False
@@ -152,6 +154,24 @@ def parse_badges(text: str | None) -> tuple[list[Component], list[str]]:
     return components, issues
 
 
+def parse_depends(text: str | None) -> tuple[list[str], list[str]]:
+    """One internal dependency per line: <repo> or <repo>:<component>. Blank lines and # comments are skipped."""
+    if text is None:
+        return [], []
+    entries, issues = [], []
+    for number, line in enumerate(text.splitlines(), start=1):
+        line = line.strip()
+        if not line or line.startswith("#"):
+            continue
+        if not DEPENDS_RE.match(line):
+            issues.append(f"DEPENDS line {number}: '{line}' is not <repo> or <repo>:<component>")
+        elif line in entries:
+            issues.append(f"DEPENDS line {number}: '{line}' is listed twice")
+        else:
+            entries.append(line)
+    return entries, issues
+
+
 def split_kit(components: list[Component]) -> tuple[Component | None, list[Component]]:
     """Kit header = the line whose name prefixes every other line (Name, Name:Tool...).
 
@@ -180,6 +200,8 @@ def read_repo(files: dict[str, str | None], archived: bool = False) -> RepoMeta:
     meta.components, issues = parse_badges(files.get("BADGES"))
     meta.issues += issues
     meta.header, meta.tools = split_kit(meta.components) if meta.components else (None, [])
+    meta.depends, issues = parse_depends(files.get("DEPENDS"))
+    meta.issues += issues
     if archived and meta.state not in (None, "archived"):
         meta.issues.append(f"repository is archived on GitHub but STATUS is '{meta.state}'")
     return meta

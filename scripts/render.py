@@ -21,8 +21,11 @@ from pathlib import Path
 from banner import banner_svg
 from board import board_svg
 from cards import card_or_rack
+from ecosystem import ecosystem_svg
 from files import write_if_changed
+from offduty import offduty_svg
 from projects import SECTIONS, Project, by_last_push, load_projects, section_of
+from radar import radar_svg
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "profile.toml"
@@ -63,6 +66,13 @@ def sections_markdown(projects: list[Project], overrides: dict) -> str:
     return "\n\n".join(blocks)
 
 
+def ecosystem_markdown(has_map: bool) -> str:
+    if not has_map:
+        return ""
+    alt = "Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"
+    return f"## 🗺️ Ecosystem\n\n{picture('assets/ecosystem', alt, '100%')}\n"
+
+
 def epitech_line(config: dict) -> str:
     epitech = config["epitech"]
     years = []
@@ -98,12 +108,30 @@ def sync_cards(files: dict[str, str], folder: Path = CARDS) -> list[Path]:
     return changed
 
 
+def sync_panel(name: str, variants: dict[str, str | None], folder: Path = ASSETS) -> list[Path]:
+    """Write assets/<name>-<mode>.svg, or delete it when the panel has nothing to show."""
+    changed = []
+    for mode, svg in variants.items():
+        path = folder / f"{name}-{mode}.svg"
+        if svg is not None:
+            if write_if_changed(path, svg):
+                changed.append(path)
+        elif path.exists():
+            path.unlink()
+            changed.append(path)
+    return changed
+
+
 # ---------------------------------------------------------------------------
 # Lint
 # ---------------------------------------------------------------------------
 
-def lint(projects: list[Project]) -> tuple[str, str]:
-    """Plain text for stdout and Markdown for the job summary. Never fails the run."""
+def lint(projects: list[Project], extra: dict[str, list[str]] | None = None) -> tuple[str, str]:
+    """Plain text for stdout and Markdown for the job summary. Never fails the run.
+
+    extra: issues found across repositories (DEPENDS resolution), by full name.
+    """
+    extra = extra or {}
     rows, lines = [], []
     for project in projects:
         hidden = []
@@ -111,10 +139,11 @@ def lint(projects: list[Project]) -> tuple[str, str]:
             hidden.append("VERSION")
         if not project.meta.has_status:
             hidden.append("STATUS")
-        if not hidden and not project.meta.issues:
+        found = project.meta.issues + extra.get(project.full_name, [])
+        if not hidden and not found:
             continue
         shown = "❌ hidden (no " + " / ".join(hidden) + ")" if hidden else "✅"
-        issues = "; ".join(project.meta.issues) or "—"
+        issues = "; ".join(found) or "—"
         rows.append(f"| {project.full_name} | {shown} | {issues} |")
         lines.append(f"- {project.full_name}: {'hidden, ' if hidden else ''}{issues}")
     visible = sum(p.visible for p in projects)
@@ -135,24 +164,30 @@ def main(today: date | None = None) -> int:
     overrides = config.get("sections", {})
 
     changed: list[Path] = []
-    for mode in MODES:
-        for name, svg in (("banner", banner_svg(shown, config, mode, today)), ("board", board_svg(shown, config, mode))):
-            path = ASSETS / f"{name}-{mode}.svg"
-            if write_if_changed(path, svg):
-                changed.append(path)
+    changed += sync_panel("banner", {m: banner_svg(shown, config, m, today) for m in MODES})
+    changed += sync_panel("board", {m: board_svg(shown, config, m) for m in MODES})
+    changed += sync_panel("radar", {m: radar_svg(shown, config, m, today) for m in MODES})
+    changed += sync_panel("offduty", {m: offduty_svg(config, m) if config.get("offduty") else None for m in MODES})
+    maps = {m: ecosystem_svg(projects, config, m) for m in MODES}
+    changed += sync_panel("ecosystem", {m: svg for m, (svg, _) in maps.items()})
+    depends_issues = maps[MODES[0]][1]
     cards = {f"{p.name}-{mode}.svg": card_or_rack(p, config, mode) for p in shown for mode in MODES}
     changed += sync_cards(cards)
 
     readme, missing = render_readme(
         TEMPLATE.read_text(encoding="utf-8"),
-        {"EPITECH": epitech_line(config), "SECTIONS": sections_markdown(shown, overrides)},
+        {
+            "EPITECH": epitech_line(config),
+            "SECTIONS": sections_markdown(shown, overrides),
+            "ECOSYSTEM": ecosystem_markdown(maps[MODES[0]][0] is not None),
+        },
     )
     for marker in missing:
         print(f"warning: README_template.md has no <!-- GENERATED:{marker} --> marker", file=sys.stderr)
     if write_if_changed(README, readme):
         changed.append(README)
 
-    text, markdown = lint(projects)
+    text, markdown = lint(projects, depends_issues)
     print(text)
     summary = os.environ.get("GITHUB_STEP_SUMMARY")
     if summary:

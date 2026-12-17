@@ -1,0 +1,48 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="340" viewBox="0 0 960 340" role="img" aria-labelledby="title">
+<title id="title">Activity radar: 8 projects by age of their last push, 3 within 30 days</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9561A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#087F9F"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="340" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="340" fill="#F7F4EF"/>
+<rect width="960" height="340" fill="url(#grid)"/>
+<circle cx="180" cy="176" r="140" fill="#FFFFFF" fill-opacity="0.8"/>
+<circle cx="180" cy="176" r="28" fill="none" stroke="#0B8478" stroke-opacity="0.35"/>
+<text x="184" y="159" font-size="8" letter-spacing="1" fill="#5E6B80">&lt; 1D</text>
+<circle cx="180" cy="176" r="62" fill="none" stroke="#0B8478" stroke-opacity="0.35"/>
+<text x="184" y="125" font-size="8" letter-spacing="1" fill="#5E6B80">&lt; 7D</text>
+<circle cx="180" cy="176" r="96" fill="none" stroke="#0B8478" stroke-opacity="0.35"/>
+<text x="184" y="91" font-size="8" letter-spacing="1" fill="#5E6B80">&lt; 30D</text>
+<circle cx="180" cy="176" r="124" fill="none" stroke="#0B8478" stroke-opacity="0.35"/>
+<text x="184" y="63" font-size="8" letter-spacing="1" fill="#5E6B80">&lt; 90D</text>
+<circle cx="180" cy="176" r="140" fill="none" stroke="#0B8478" stroke-opacity="0.35"/>
+<line x1="40" y1="176" x2="320" y2="176" stroke="#0B8478" stroke-opacity="0.2"/>
+<line x1="180" y1="36" x2="180" y2="316" stroke="#0B8478" stroke-opacity="0.2"/>
+<g><path d="M180 176L287.2 86.0A140 140 0 0 1 320 176Z" fill="#0B8478" fill-opacity="0.16"/><line x1="180" y1="176" x2="320" y2="176" stroke="#087F9F" stroke-width="1.5"/><animateTransform attributeName="transform" type="rotate" from="0 180 176" to="360 180 176" dur="6.0s" repeatCount="indefinite"/></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="5.77s" repeatCount="indefinite"/><circle cx="231.5" cy="163.2" r="4.5" fill="#138A46"></circle><text x="240.5" y="166.7" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">JCCS</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="2.25s" repeatCount="indefinite"/><circle cx="129.8" cy="226.2" r="4.5" fill="#9A6D00"></circle><text x="138.8" y="229.7" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">JTK</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="4.92s" repeatCount="indefinite"/><circle cx="211.2" cy="109.1" r="4.5" fill="#9A6D00"></circle><text x="220.2" y="112.6" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">JDE</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="0.58s" repeatCount="indefinite"/><circle cx="274.1" cy="241.9" r="4.5" fill="#9A6D00"></circle><text x="283.1" y="245.4" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">JE</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="4.55s" repeatCount="indefinite"/><circle cx="186.9" cy="43.5" r="4.5" fill="#7B2CBF"></circle><text x="195.9" y="47.0" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">JLA</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="5.42s" repeatCount="indefinite"/><circle cx="290.3" cy="98.8" r="4.5" fill="#9A6D00"></circle><text x="299.3" y="102.3" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">EB</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="3.27s" repeatCount="indefinite"/><circle cx="54.8" cy="140.1" r="4.5" fill="#C2510F"></circle><text x="63.8" y="143.6" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">BSCP</text></g>
+<g><animate attributeName="opacity" values="1;0.35;0.35" keyTimes="0;0.6;1" dur="6.0s" begin="3.77s" repeatCount="indefinite"/><circle cx="85.7" cy="78.4" r="4.5" fill="#7B2CBF"></circle><text x="94.7" y="81.9" font-size="9" font-weight="700" fill="#1A2130" fill-opacity="0.85">CGE</text></g>
+<text x="360" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#C9561A">TRAFFIC</text>
+<text x="362" y="64" font-size="11" letter-spacing="3" fill="#0B8478">RADAR · LAST PUSH PER PROJECT</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#C21C72">3 IN RANGE</text>
+<text x="932" y="64" text-anchor="end" font-size="10" letter-spacing="2" fill="#5E6B80">PUSHED WITHIN 30 DAYS</text>
+<rect x="360" y="74" width="572" height="2" rx="1" fill="url(#neon)"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.50s" fill="freeze"/><rect x="360" y="92" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="107.0" x2="424" y2="107.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="112" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">JCCS</text><text x="438" y="112" font-size="14" fill="#1A2130">Jarbin-C-Coding-Style</text><text x="690" y="112" font-size="13" fill="#5E6B80">16 DEC 26</text><text x="908" y="112" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">&lt; 7D</text><circle cx="926" cy="107" r="4.5" fill="#138A46"></circle></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.167;1" dur="0.60s" fill="freeze"/><rect x="360" y="130" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="145.0" x2="424" y2="145.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="150" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">JTK</text><text x="438" y="150" font-size="14" fill="#1A2130">jarbin-toolkit</text><text x="690" y="150" font-size="13" fill="#5E6B80">01 DEC 26</text><text x="908" y="150" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">&lt; 30D</text><circle cx="926" cy="145" r="4.5" fill="#9A6D00"></circle></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.286;1" dur="0.70s" fill="freeze"/><rect x="360" y="168" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="183.0" x2="424" y2="183.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="188" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">JDE</text><text x="438" y="188" font-size="14" fill="#1A2130">JarDiscordEngine</text><text x="690" y="188" font-size="13" fill="#5E6B80">21 NOV 26</text><text x="908" y="188" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">&lt; 30D</text><circle cx="926" cy="183" r="4.5" fill="#9A6D00"></circle></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.375;1" dur="0.80s" fill="freeze"/><rect x="360" y="206" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="221.0" x2="424" y2="221.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="226" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">JE</text><text x="438" y="226" font-size="14" fill="#1A2130">JarEngine</text><text x="690" y="226" font-size="13" fill="#5E6B80">16 OCT 26</text><text x="908" y="226" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">&lt; 90D</text><circle cx="926" cy="221" r="4.5" fill="#9A6D00"></circle></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.444;1" dur="0.90s" fill="freeze"/><rect x="360" y="244" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="259.0" x2="424" y2="259.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="264" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">JLA</text><text x="438" y="264" font-size="14" fill="#1A2130">JarbinLocalAPI</text><text x="690" y="264" font-size="13" fill="#5E6B80">14 SEP 26</text><text x="908" y="264" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">90D+</text><circle cx="926" cy="259" r="4.5" fill="#7B2CBF"></circle></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.500;1" dur="1.00s" fill="freeze"/><rect x="360" y="282" width="64" height="30" rx="4" fill="#EEF1F5"/><line x1="360" y1="297.0" x2="424" y2="297.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="392" y="302" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">EB</text><text x="438" y="302" font-size="14" fill="#1A2130">Epitech_Base</text><text x="690" y="302" font-size="13" fill="#5E6B80">24 JUL 26</text><text x="908" y="302" text-anchor="end" font-size="12" font-weight="700" fill="#0B8478">90D+</text><circle cx="926" cy="297" r="4.5" fill="#9A6D00"></circle></g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="339" rx="16" fill="none" stroke="#E2DED6"/>
+</svg>

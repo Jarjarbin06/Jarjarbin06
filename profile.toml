@@ -38,6 +38,50 @@ years = [
   { name = "Tek5", state = "upcoming" },
 ]
 
+# Off-duty panel, at most 6 entries.
+# kind: crew (communities) or hangar (simulators); status: active, occasional, paused or archived.
+[[offduty]]
+kind = "crew"
+code = "CAFE"
+name = "Jarjarbin's Café"
+role = "YouTube community · Owner / President"
+status = "active"
+
+[[offduty]]
+kind = "crew"
+code = "OTC"
+name = "OTC"
+role = "Online ATC · Co-Founder"
+status = "active"
+
+[[offduty]]
+kind = "crew"
+code = "CHRN"
+name = "ChernAir"
+role = "RP airline · Community Engagement Director"
+status = "active"
+
+[[offduty]]
+kind = "crew"
+code = "KMAX"
+name = "KILOMAX"
+role = "French RP trucking company · Driver"
+status = "active"
+
+[[offduty]]
+kind = "hangar"
+code = "MSFS"
+name = "Microsoft Flight Simulator"
+role = "2020 / 2024 · HOTAS and yoke"
+status = "active"
+
+[[offduty]]
+kind = "hangar"
+code = "ETS2"
+name = "Euro Truck Simulator 2"
+role = "Racing wheel · Trucky tracking"
+status = "active"
+
 # FLIGHT code overrides on the departures board, by repository name.
 # Without an override the code comes from the project badge (acronym, or the first 4 letters).
 [codes]

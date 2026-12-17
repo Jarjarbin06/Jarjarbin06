@@ -1,7 +1,7 @@
 """Fetch the public repositories of the configured owners and write generated/data.json.
 
 One GraphQL query per owner (and per page of 100 repositories) reads the repository
-fields and the VERSION, STATUS and BADGES files at once.
+fields and the VERSION, STATUS, BADGES and DEPENDS files at once.
 
 Token: GH_TOKEN, then GITHUB_TOKEN, then `gh auth token`. Locally:
     envchain github python3 scripts/fetch.py
@@ -23,7 +23,7 @@ from files import write_if_changed
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "profile.toml"
 OUTPUT = ROOT / "generated" / "data.json"
-FILES = ("VERSION", "STATUS", "BADGES")
+FILES = ("VERSION", "STATUS", "BADGES", "DEPENDS")
 
 QUERY = """
 query($login: String!, $after: String) {
@@ -43,6 +43,7 @@ query($login: String!, $after: String) {
         version: object(expression: "HEAD:VERSION") { ... on Blob { text } }
         status: object(expression: "HEAD:STATUS") { ... on Blob { text } }
         badges: object(expression: "HEAD:BADGES") { ... on Blob { text } }
+        depends: object(expression: "HEAD:DEPENDS") { ... on Blob { text } }
       }
     }
   }
@@ -105,7 +106,7 @@ def normalize(node: dict) -> dict:
         "archived": node["isArchived"],
         "pushed_at": node["pushedAt"],
         "language": (node["primaryLanguage"] or {}).get("name"),
-        "files": {name: (node[name.lower()] or {}).get("text") for name in FILES},
+        "files": {name: (node.get(name.lower()) or {}).get("text") for name in FILES},
     }
 
 

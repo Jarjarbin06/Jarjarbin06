@@ -10,6 +10,7 @@
       "description": "",
       "files": {
         "BADGES": "",
+        "DEPENDS": null,
         "STATUS": "",
         "VERSION": null
       },
@@ -24,6 +25,7 @@
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarDiscordEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v0.4.0"
       },
@@ -38,6 +40,7 @@
       "description": "JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development.",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v2.0.0"
       },
@@ -52,6 +55,7 @@
       "description": "",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -66,6 +70,7 @@
       "description": "",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -80,6 +85,7 @@
       "description": "BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game.",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-BSCP-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-WIP-orange?style=flat-square)",
         "VERSION": "v1.0.0"
       },
@@ -94,6 +100,7 @@
       "description": "CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. ",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-CGE-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![experimental](https://img.shields.io/badge/architecture-experimental-8E44AD?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
         "VERSION": "v0.1.1"
       },
@@ -108,6 +115,7 @@
       "description": "Epitech Libs, Tools & Templates",
       "files": {
         "BADGES": "![python](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibFlag-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibLList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewCSFML-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewError-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibPrint-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-core](https://img.shields.io/badge/type-core%20system-34495E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibTwoDList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibUtils-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-system](https://img.shields.io/badge/type-system%20utility-5D6D7E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v1.0.7"
       },
@@ -122,6 +130,7 @@
       "description": "Console tools (animation/colored printing/formating/etc)",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -136,6 +145,7 @@
       "description": "Tool to create and manipulate graphs",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -150,6 +160,7 @@
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
         "VERSION": "v3.6.0\n"
       },
@@ -164,6 +175,7 @@
       "description": "",
       "files": {
         "BADGES": "",
+        "DEPENDS": null,
         "STATUS": "",
         "VERSION": "v0.0.0"
       },
@@ -178,6 +190,7 @@
       "description": "Library containing home made tools/modules by Jarjarbin06",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-Jarbin--ToolKit-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Action-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Config-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Console-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Error-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:JarTest-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Log-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Time-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v2.0"
       },
@@ -192,6 +205,7 @@
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarbinLocalAPI-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)",
+        "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
         "VERSION": "v0.2.0"
       },
@@ -206,6 +220,7 @@
       "description": "",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -220,6 +235,7 @@
       "description": "tool to manipulate noise maps",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },
@@ -234,6 +250,7 @@
       "description": "",
       "files": {
         "BADGES": null,
+        "DEPENDS": null,
         "STATUS": null,
         "VERSION": null
       },

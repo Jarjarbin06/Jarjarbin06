@@ -42,7 +42,25 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 
 <!-- GENERATED:SECTIONS -->
 
+## 📡 Traffic
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg">
+  <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
+</picture>
+
+<!-- GENERATED:ECOSYSTEM -->
+
+## 🧑‍✈️ Off-duty
+
+<a href="EXTRA.md"><picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/offduty-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/offduty-light.svg">
+  <img src="assets/offduty-dark.svg" width="100%" alt="Off-duty: online communities and simulators">
+</picture></a>
+
 ## 🔗 Links
 
-- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md)
+- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md) · [Depends](standards/depends.md)
 - [Personal dashboard](EXTRA.md): games, hobbies, communities and setup

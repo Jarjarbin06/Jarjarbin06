@@ -161,3 +161,18 @@ def days_since(pushed_at: str, today: date) -> int | None:
     if len(pushed_at) < 10:
         return None
     return (today - date.fromisoformat(pushed_at[:10])).days
+
+
+# Radar rings: (upper bound in days, label). A project only moves when it crosses a ring,
+# so the radar changes a few times a month instead of every day.
+RINGS = ((1, "< 1D"), (7, "< 7D"), (30, "< 30D"), (90, "< 90D"), (None, "90D+"))
+
+
+def ring(pushed_at: str, today: date) -> int:
+    days = days_since(pushed_at, today)
+    if days is None:
+        return len(RINGS) - 1
+    for index, (limit, _) in enumerate(RINGS):
+        if limit is not None and days < limit:
+            return index
+    return len(RINGS) - 1
