@@ -5,16 +5,11 @@
   <img src="assets/banner-dark.svg" width="100%" alt="Jarjarbin06: EPITECH student, C / Python, builder of modular tools, libraries and game engines. Structured, Modular, Deterministic.">
 </picture>
 
-- 🧱 I build reusable pieces: C libraries ([Epitech_Base](https://github.com/Jarjarbin06/Epitech_Base)), a Python toolkit ([jarbin-toolkit](https://github.com/Jarjarbin06/jarbin-toolkit)), a C coding-style checker ([JCCS](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style)) and game engines with [Jarjarbin-Studio](https://github.com/Jarjarbin-Studio).
-- ⚙️ Low-level first: explicit memory and lifecycle control in C, modular design, reproducible environments.
-- 📐 Every repository carries machine-readable `VERSION`, `STATUS` and `BADGES` files ([standards](standards/)): this profile is generated from them.
-- ✈️ Off-duty: flight and truck simulation, and online ATC communities ([personal dashboard](EXTRA.md)).
-
-🎓 **EPITECH PGE** · Tek1 ✅ · **Tek2 🛫** · Tek3 ⬜ · Tek4 ⬜ · Tek5 ⬜
-
-![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D7A8C?style=flat-square&logo=gnu&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
-
-## 🛫 Departures
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/briefing-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/briefing-light.svg">
+  <img src="assets/briefing-dark.svg" width="100%" alt="Briefing: I build reusable C libraries, a Python toolkit, a C coding-style checker and game engines with Jarjarbin-Studio; low-level first; every repository carries VERSION, STATUS, BADGES and DEPENDS files; EPITECH PGE, Tek2 in progress; stack: C, Python, Bash, Make, Git, GitHub Actions, Fedora, Markdown.">
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
@@ -22,36 +17,15 @@
   <img src="assets/board-dark.svg" width="100%" alt="Departures board: every project with its version, language, last push and status">
 </picture>
 
-<details>
-<summary>How to read the board</summary>
-
-| Remark | STATUS |
-|---|---|
-| ON TIME | stable |
-| EN ROUTE | maintained |
-| BOARDING | development |
-| TAXIING | WIP |
-| TEST FLIGHT | testing |
-| PROTOTYPE | experimental |
-| PARKED | frozen |
-| CANCELLED | deprecated |
-| ARCHIVED | archived |
-
-Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit of N tools.
-
-</details>
-
-## 🧰 Kits
-
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/kits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/kits-light.svg"><img src="assets/sections/kits-dark.svg" width="100%" alt="Kits: 3 kits · 17 tools"></picture>
 <a href="https://github.com/Jarjarbin06/jarbin-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarbin-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarbin-toolkit-light.svg"><img src="assets/cards/jarbin-toolkit-dark.svg" width="100%" alt="jarbin-toolkit: Library containing home made tools/modules by Jarjarbin06"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarBot-light.svg"><img src="assets/cards/JarBot-dark.svg" width="100%" alt="JarBot: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/Epitech_Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Epitech_Base-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Epitech_Base-light.svg"><img src="assets/cards/Epitech_Base-dark.svg" width="100%" alt="Epitech_Base: Epitech Libs, Tools &amp; Templates"></picture></a>
 </p>
 
-## 🎮 Games & Engines
-
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/games-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/games-light.svg"><img src="assets/sections/games-dark.svg" width="100%" alt="Games &amp; Engines: 6 projects"></picture>
 <a href="https://github.com/Jarjarbin-Studio/JarSnake"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarSnake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarSnake-light.svg"><img src="assets/cards/JarSnake-dark.svg" width="49%" alt="JarSnake: no description"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarMineSwipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarMineSwipe-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarMineSwipe-light.svg"><img src="assets/cards/JarMineSwipe-dark.svg" width="49%" alt="JarMineSwipe: no description"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarEngine-light.svg"><img src="assets/cards/JarEngine-dark.svg" width="49%" alt="JarEngine: JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development."></picture></a>
@@ -60,16 +34,13 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 <a href="https://github.com/Jarjarbin06/CLI-Game-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/CLI-Game-Engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/CLI-Game-Engine-light.svg"><img src="assets/cards/CLI-Game-Engine-dark.svg" width="49%" alt="CLI-Game-Engine: CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. "></picture></a>
 </p>
 
-## 🔧 Tools
-
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/tools-light.svg"><img src="assets/sections/tools-dark.svg" width="100%" alt="Tools: 4 projects"></picture>
 <a href="https://github.com/OnlineTrafficControl/OTCBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/OTCBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/OTCBot-light.svg"><img src="assets/cards/OTCBot-dark.svg" width="49%" alt="OTCBot: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 <a href="https://github.com/Jarjarbin06/jarjarbin-cloud-flare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarjarbin-cloud-flare-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarjarbin-cloud-flare-light.svg"><img src="assets/cards/jarjarbin-cloud-flare-dark.svg" width="49%" alt="jarjarbin-cloud-flare: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/JarbinLocalAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarbinLocalAPI-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarbinLocalAPI-light.svg"><img src="assets/cards/JarbinLocalAPI-dark.svg" width="49%" alt="JarbinLocalAPI: no description"></picture></a>
 </p>
-
-## 📡 Traffic
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg">
@@ -77,12 +48,8 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
   <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
 </picture>
 
-## 🗺️ Ecosystem
-
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg"><img src="assets/ecosystem-dark.svg" width="100%" alt="Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"></picture>
 
-
-## ✈️ Off-duty
 
 <a href="EXTRA.md"><picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/offduty-dark.svg">
@@ -90,7 +57,11 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
   <img src="assets/offduty-dark.svg" width="100%" alt="Off-duty: online communities and simulators">
 </picture></a>
 
-## 🔗 Links
-
-- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md) · [Depends](standards/depends.md) · [Profile Sync](standards/profile_sync.md)
-- [Personal dashboard](EXTRA.md): games, hobbies, communities and setup
+<p align="center">
+<a href="standards/documentation.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/documentation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/documentation-light.svg"><img src="assets/links/documentation-dark.svg" width="32%" alt="Documentation: README and doc standard"></picture></a>
+<a href="standards/badges.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/badges-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/badges-light.svg"><img src="assets/links/badges-dark.svg" width="32%" alt="Badges: BADGES file standard"></picture></a>
+<a href="standards/status_and_versioning.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/status-versioning-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/status-versioning-light.svg"><img src="assets/links/status-versioning-dark.svg" width="32%" alt="Status &amp; Versioning: STATUS and VERSION files"></picture></a>
+<a href="standards/depends.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/depends-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/depends-light.svg"><img src="assets/links/depends-dark.svg" width="32%" alt="Depends: DEPENDS file standard"></picture></a>
+<a href="standards/profile_sync.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/profile-sync-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/profile-sync-light.svg"><img src="assets/links/profile-sync-dark.svg" width="32%" alt="Profile Sync: How a repository joins this page"></picture></a>
+<a href="EXTRA.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/personal-dashboard-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/personal-dashboard-light.svg"><img src="assets/links/personal-dashboard-dark.svg" width="32%" alt="Personal dashboard: Games, hobbies, communities, setup"></picture></a>
+</p>

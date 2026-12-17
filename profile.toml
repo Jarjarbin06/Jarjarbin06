@@ -38,6 +38,57 @@ years = [
   { name = "Tek5", state = "upcoming" },
 ]
 
+[briefing]
+# Lines of the briefing panel: a short tag and a text (two lines at most once wrapped).
+lines = [
+  { tag = "BUILD", text = "I build reusable pieces: C libraries (Epitech_Base), a Python toolkit (jarbin-toolkit), a C coding-style checker (JCCS) and game engines with Jarjarbin-Studio." },
+  { tag = "DOCTRINE", text = "Low-level first: explicit memory and lifecycle control in C, modular design, reproducible environments." },
+  { tag = "SYSTEM", text = "Every repository carries machine-readable VERSION, STATUS, BADGES and DEPENDS files: this profile is generated from them." },
+  { tag = "OFF-DUTY", text = "Flight and truck simulation, and online ATC communities." },
+]
+# Stack pills: name and brand color (adjusted automatically to stay readable on both themes).
+stack = [
+  { name = "C", color = "A8B9CC" },
+  { name = "Python", color = "3776AB" },
+  { name = "Bash", color = "4EAA25" },
+  { name = "Make", color = "6D7A8C" },
+  { name = "Git", color = "F05032" },
+  { name = "GitHub Actions", color = "2088FF" },
+  { name = "Fedora", color = "51A2DA" },
+  { name = "Markdown", color = "7C8AA5" },
+]
+
+# Link buttons at the bottom of the README, three per row.
+[[links]]
+label = "Documentation"
+note = "README and doc standard"
+href = "standards/documentation.md"
+
+[[links]]
+label = "Badges"
+note = "BADGES file standard"
+href = "standards/badges.md"
+
+[[links]]
+label = "Status & Versioning"
+note = "STATUS and VERSION files"
+href = "standards/status_and_versioning.md"
+
+[[links]]
+label = "Depends"
+note = "DEPENDS file standard"
+href = "standards/depends.md"
+
+[[links]]
+label = "Profile Sync"
+note = "How a repository joins this page"
+href = "standards/profile_sync.md"
+
+[[links]]
+label = "Personal dashboard"
+note = "Games, hobbies, communities, setup"
+href = "EXTRA.md"
+
 # Off-duty panel, at most 6 entries.
 # kind: crew (communities) or hangar (simulators); status: active, occasional, paused or archived.
 [[offduty]]

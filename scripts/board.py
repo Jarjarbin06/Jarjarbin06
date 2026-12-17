@@ -2,8 +2,8 @@
 
 from __future__ import annotations
 
-from projects import Project, flight_code, gate, push_date
-from svg import MONO_RATIO, document, esc, fade_in, flap, glow, led, truncate
+from projects import REMARKS, Project, flight_code, gate, push_date
+from svg import MONO_RATIO, document, esc, fade_in, flap, glow, led, text_width, truncate
 
 WIDTH = 960
 HEAD, COLS, ROW, FOOT = 78, 30, 44, 18
@@ -51,10 +51,37 @@ def board_row(index: int, project: Project, codes: dict, theme: dict) -> str:
     return "".join(out)
 
 
+def legend(top: float, theme: dict) -> tuple[str, float]:
+    """How to read the board: every remark with its STATUS, then the listing rules. Returns the SVG and its bottom."""
+    out = [f'<line x1="24" y1="{top - 14}" x2="{WIDTH - 24}" y2="{top - 14}" stroke="{theme["grid"]}"/>',
+           f'<text x="24" y="{top + 3}" font-size="9" letter-spacing="2" fill="{theme["muted"]}">LEGEND</text>']
+    x, y = 96.0, top
+    for state, (remark, _) in REMARKS.items():
+        if state is None:
+            continue
+        label = f"{remark} = {state}"
+        width = 12 + text_width(label, 9) + 16
+        if x + width > WIDTH - 24:
+            x, y = 96.0, y + 18
+        color = theme["status"][state]
+        out.append(f'<circle cx="{x + 4:.1f}" cy="{y}" r="3.5" fill="{color}"/>'
+                   f'<text x="{x + 12:.1f}" y="{y + 3}" font-size="9" font-weight="700" fill="{color}">'
+                   f'{esc(remark)}</text>'
+                   f'<text x="{x + 12 + text_width(remark + " ", 9):.1f}" y="{y + 3}" font-size="9" '
+                   f'fill="{theme["muted"]}">= {esc(state)}</text>')
+        x += width
+    y += 20
+    out.append(f'<text x="96" y="{y + 3}" font-size="9" letter-spacing="1" fill="{theme["muted"]}">'
+               f"ONLY REPOSITORIES WITH STATUS AND VERSION ARE LISTED · ×N = KIT OF N TOOLS · "
+               f"STUDIO = JARJARBIN-STUDIO</text>")
+    return "".join(out), y + 3
+
+
 def board_svg(projects: list[Project], config: dict, mode: str) -> str:
     theme = config["theme"][mode]
     codes = config.get("codes", {})
-    height = HEAD + COLS + ROW * len(projects) + FOOT
+    key, bottom = legend(HEAD + COLS + ROW * len(projects) + 30, theme)
+    height = int(bottom + FOOT)
     body = [
         f'<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" '
         f'fill="{theme["orange"]}"{glow(theme)}>DEPARTURES</text>',
@@ -71,5 +98,6 @@ def board_svg(projects: list[Project], config: dict, mode: str) -> str:
         body.append(f'<text x="{x}" y="{HEAD + 20}" font-size="10" letter-spacing="2" '
                     f'fill="{theme["muted"]}">{label}</text>')
     body += [board_row(i, p, codes, theme) for i, p in enumerate(projects)]
+    body.append(key)
     title = f"Departures board: {len(projects)} projects with version, language, last push and status"
     return document(WIDTH, height, title, body, theme)

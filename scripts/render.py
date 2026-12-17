@@ -20,12 +20,14 @@ from pathlib import Path
 
 from banner import banner_svg
 from board import board_svg
+from briefing import briefing_svg
 from cards import card_or_rack
 from ecosystem import ecosystem_svg
 from files import write_if_changed
 from offduty import offduty_svg
 from projects import SECTIONS, Project, by_last_push, load_projects, section_of
 from radar import radar_svg
+from strips import link_svg, plural, section_svg, slug
 
 ROOT = Path(__file__).resolve().parent.parent
 CONFIG = ROOT / "profile.toml"
@@ -34,8 +36,9 @@ TEMPLATE = ROOT / "README_template.md"
 README = ROOT / "README.md"
 ASSETS = ROOT / "assets"
 CARDS = ASSETS / "cards"
+SECTION_STRIPS = ASSETS / "sections"
+LINK_BUTTONS = ASSETS / "links"
 MODES = ("dark", "light")
-YEAR_ICONS = {"passed": "✅", "current": "🛫", "upcoming": "⬜"}
 
 
 # ---------------------------------------------------------------------------
@@ -50,19 +53,32 @@ def picture(path: str, alt: str, width: str) -> str:
             f'<img src="{path}-dark.svg" width="{width}" alt="{alt}"></picture>')
 
 
-def sections_markdown(projects: list[Project], overrides: dict) -> str:
-    """One README section per non-empty group; kits are full-width racks, the others two cards per row."""
-    blocks = []
+def section_groups(projects: list[Project], overrides: dict) -> list[tuple[str, str, list[Project], str]]:
+    """(key, title, members, counts) for every non-empty README section, in order."""
+    groups = []
     for key, heading in SECTIONS.items():
         members = [p for p in projects if section_of(p, overrides) == key]
         if not members:
             continue
-        items = []
+        title = heading.split(" ", 1)[1]  # Drop the emoji: the strip draws its own marker
+        if key == "kits":
+            counts = f"{plural(len(members), 'KIT')} · {plural(sum(len(p.meta.tools) for p in members), 'TOOL')}"
+        else:
+            counts = plural(len(members), "PROJECT")
+        groups.append((key, title, members, counts))
+    return groups
+
+
+def sections_markdown(projects: list[Project], overrides: dict) -> str:
+    """One block per non-empty section: its header strip, then full-width racks for kits or two cards per row."""
+    blocks = []
+    for key, title, members, counts in section_groups(projects, overrides):
+        items = [picture(f"assets/sections/{key}", f"{title}: {counts.lower()}", "100%")]
         for project in members:
             width = "100%" if project.meta.is_kit else "49%"
             alt = f"{project.name}: {project.description or 'no description'}"
             items.append(f'<a href="{project.url}">{picture(f"assets/cards/{project.name}", alt, width)}</a>')
-        blocks.append(f"## {heading}\n\n<p align=\"center\">\n" + "\n".join(items) + "\n</p>")
+        blocks.append('<p align="center">\n' + "\n".join(items) + "\n</p>")
     return "\n\n".join(blocks)
 
 
@@ -70,16 +86,17 @@ def ecosystem_markdown(has_map: bool) -> str:
     if not has_map:
         return ""
     alt = "Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"
-    return f"## 🗺️ Ecosystem\n\n{picture('assets/ecosystem', alt, '100%')}\n"
+    return picture("assets/ecosystem", alt, "100%") + "\n"
 
 
-def epitech_line(config: dict) -> str:
-    epitech = config["epitech"]
-    years = []
-    for year in epitech["years"]:
-        label = f"{year['name']} {YEAR_ICONS[year['state']]}"
-        years.append(f"**{label}**" if year["state"] == "current" else label)
-    return f"🎓 **{epitech['program']}** · " + " · ".join(years)
+def links_markdown(config: dict) -> str:
+    """Link buttons, three per row; each one is its own image inside its own link."""
+    items = []
+    for link in config.get("links", []):
+        alt = f"{link['label']}: {link.get('note', '')}"
+        path = "assets/links/" + slug(link["label"])
+        items.append(f'<a href="{link["href"]}">{picture(path, alt, "32%")}</a>')
+    return '<p align="center">\n' + "\n".join(items) + "\n</p>" if items else ""
 
 
 def render_readme(template: str, replacements: dict[str, str]) -> tuple[str, list[str]]:
@@ -98,7 +115,7 @@ def render_readme(template: str, replacements: dict[str, str]) -> tuple[str, lis
 # ---------------------------------------------------------------------------
 
 def sync_cards(files: dict[str, str], folder: Path = CARDS) -> list[Path]:
-    """Write the card files and delete the ones no project produces any more."""
+    """Write the files of a generated folder (cards, section strips, link buttons) and delete the stale ones."""
     changed = [folder / name for name, content in sorted(files.items()) if write_if_changed(folder / name, content)]
     if folder.exists():
         for stale in sorted(folder.glob("*.svg")):
@@ -165,6 +182,7 @@ def main(today: date | None = None) -> int:
 
     changed: list[Path] = []
     changed += sync_panel("banner", {m: banner_svg(shown, config, m, today) for m in MODES})
+    changed += sync_panel("briefing", {m: briefing_svg(config, m) if config.get("briefing") else None for m in MODES})
     changed += sync_panel("board", {m: board_svg(shown, config, m) for m in MODES})
     changed += sync_panel("radar", {m: radar_svg(shown, config, m, today) for m in MODES})
     changed += sync_panel("offduty", {m: offduty_svg(config, m) if config.get("offduty") else None for m in MODES})
@@ -173,13 +191,19 @@ def main(today: date | None = None) -> int:
     depends_issues = maps[MODES[0]][1]
     cards = {f"{p.name}-{mode}.svg": card_or_rack(p, config, mode) for p in shown for mode in MODES}
     changed += sync_cards(cards)
+    strips = {f"{key}-{mode}.svg": section_svg(title, counts, mode, config)
+              for key, title, _, counts in section_groups(shown, overrides) for mode in MODES}
+    changed += sync_cards(strips, SECTION_STRIPS)
+    buttons = {f"{slug(link['label'])}-{mode}.svg": link_svg(link, index, mode, config)
+               for index, link in enumerate(config.get("links", [])) for mode in MODES}
+    changed += sync_cards(buttons, LINK_BUTTONS)
 
     readme, missing = render_readme(
         TEMPLATE.read_text(encoding="utf-8"),
         {
-            "EPITECH": epitech_line(config),
             "SECTIONS": sections_markdown(shown, overrides),
             "ECOSYSTEM": ecosystem_markdown(maps[MODES[0]][0] is not None),
+            "LINKS": links_markdown(config),
         },
     )
     for marker in missing:
