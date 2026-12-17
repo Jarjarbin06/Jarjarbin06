@@ -12,6 +12,9 @@ on:
       - BADGES
       - DEPENDS
 
+# The job only calls the reusable workflow, which uses its own token: no GITHUB_TOKEN permission needed
+permissions: {}
+
 jobs:
   notify:
     # Only pushes to the default branch count: the profile reads HEAD
