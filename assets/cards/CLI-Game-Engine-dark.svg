@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="196" viewBox="0 0 470 196" role="img" aria-labelledby="title">
+<title id="title">CLI-Game-Engine: CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. </title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#3DE7FF"/></linearGradient>
+<clipPath id="frame"><rect width="470" height="196" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="470" height="196" fill="#0A0E17"/>
+<rect width="470" height="196" fill="url(#grid)"/>
+<rect width="470" height="196" fill="url(#scan)"/>
+<rect x="0" y="0" width="6" height="196" fill="#3776AB"/>
+<rect x="22" y="18" width="64" height="26" rx="4" fill="#151D2E"/><line x1="22" y1="31.0" x2="86" y2="31.0" stroke="#0A0E17" stroke-opacity="0.7"/>
+<text x="54" y="36" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#3DE7FF">CGE</text>
+<text x="100" y="37" font-size="17" font-weight="700" fill="#E8EEF8">CLI-Game-Engine</text>
+<text x="100" y="58" font-size="10" letter-spacing="1" fill="#7C8AA5">REV v0.1.1 · GATE PY · 12 JUN 26</text>
+<circle cx="371.6" cy="32" r="8.5" fill="#C77DFF" opacity="0.28" filter="url(#glow)"></circle><circle cx="371.6" cy="32" r="4.5" fill="#C77DFF"><animate attributeName="r" values="4.5;6.0;4.5" dur="1.6s" repeatCount="indefinite"/></circle>
+<text x="450" y="36" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1" fill="#C77DFF">PROTOTYPE</text>
+<line x1="22" y1="72" x2="450" y2="72" stroke="#1C2740"/>
+<text class="sans" x="22" y="96" font-size="13" fill="#E8EEF8" fill-opacity="0.9">CLI Game Engine (CGE) is a modular and extensible Python</text><text class="sans" x="22" y="114" font-size="13" fill="#E8EEF8" fill-opacity="0.9">command-line game engine. It allows you to create ASCII</text><text class="sans" x="22" y="132" font-size="13" fill="#E8EEF8" fill-opacity="0.9">games with real-time scene, entity, and event management. …</text>
+<rect x="22.0" y="159.0" width="50.0" height="18" rx="9" fill="#4B84B3" fill-opacity="0.12" stroke="#4B84B3" stroke-opacity="0.7"/><text x="47.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#4B84B3">PYTHON</text><rect x="78.0" y="159.0" width="80.0" height="18" rx="9" fill="#1ABC9C" fill-opacity="0.12" stroke="#1ABC9C" stroke-opacity="0.7"/><text x="118.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#1ABC9C">GAME/ENGINE</text><rect x="164.0" y="159.0" width="50.0" height="18" rx="9" fill="#E67E22" fill-opacity="0.12" stroke="#E67E22" stroke-opacity="0.7"/><text x="189.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#E67E22">ENGINE</text><rect x="220.0" y="159.0" width="86.0" height="18" rx="9" fill="#A569BD" fill-opacity="0.12" stroke="#A569BD" stroke-opacity="0.7"/><text x="263.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#A569BD">EXPERIMENTAL</text>
+</g>
+<rect x="0.5" y="0.5" width="469" height="195" rx="12" fill="none" stroke="#1C2740"/>
+</svg>

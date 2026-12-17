@@ -1,0 +1,75 @@
+"""Departures board: one row per visible project with its code, version, language, last push and status."""
+
+from __future__ import annotations
+
+from projects import Project, flight_code, gate, push_date
+from svg import MONO_RATIO, document, esc, fade_in, flap, glow, led, truncate
+
+WIDTH = 960
+HEAD, COLS, ROW, FOOT = 78, 30, 44, 18
+CHAR = 15 * MONO_RATIO
+
+
+def board_row(index: int, project: Project, codes: dict, theme: dict) -> str:
+    top = HEAD + COLS + index * ROW
+    cy = top + ROW / 2
+    base = cy + 5
+    remark, behavior = project.remark
+    color = theme["status"][project.meta.state or "unknown"]
+    out = [f"<g>{fade_in(0.12 * index)}"]
+    if index % 2:
+        out.append(f'<rect x="24" y="{top}" width="{WIDTH - 48}" height="{ROW}" fill="{theme["tile"]}" opacity="0.35"/>')
+    out.append(f'<line x1="24" y1="{top}" x2="{WIDTH - 24}" y2="{top}" stroke="{theme["grid"]}"/>')
+
+    out.append(flap(24, top + 7, 88, 30, theme))
+    out.append(f'<text x="68" y="{base}" text-anchor="middle" font-size="15" font-weight="700" letter-spacing="1" '
+               f'fill="{theme["cyan"]}">{esc(flight_code(project, codes))}</text>')
+
+    name = truncate(project.name, 24)
+    out.append(f'<text x="128" y="{base}" font-size="15" fill="{theme["text"]}">{esc(name)}</text>')
+    x = 128 + len(name) * CHAR + 10
+    if project.meta.is_kit:
+        units = f"×{len(project.meta.tools)}"
+        out.append(f'<text x="{x:.1f}" y="{base}" font-size="12" fill="{theme["muted"]}">{units}</text>')
+        x += len(units) * 7.5 + 10
+    if project.studio:
+        out.append(f'<rect x="{x:.1f}" y="{cy - 8}" width="50" height="16" rx="8" fill="none" '
+                   f'stroke="{theme["pink"]}" stroke-width="1"/>')
+        out.append(f'<text x="{x + 25:.1f}" y="{cy + 3.5}" text-anchor="middle" font-size="9" font-weight="700" '
+                   f'letter-spacing="1" fill="{theme["pink"]}">STUDIO</text>')
+
+    version = truncate(project.meta.version or "—", 10)
+    out.append(f'<text x="480" y="{base}" font-size="15" fill="{theme["teal"]}">{esc(version)}</text>')
+    out.append(f'<text x="590" y="{base}" font-size="15" fill="{theme["text"]}">{esc(gate(project))}</text>')
+    out.append(f'<text x="652" y="{base}" font-size="15" fill="{theme["muted"]}">{push_date(project.pushed_at)}</text>')
+
+    out.append(flap(776, top + 7, 160, 30, theme))
+    out.append(led(793, cy, color, behavior, theme))
+    out.append(f'<text x="808" y="{base - 0.5}" font-size="14" font-weight="700" letter-spacing="1" '
+               f'fill="{color}">{remark}</text>')
+    out.append("</g>")
+    return "".join(out)
+
+
+def board_svg(projects: list[Project], config: dict, mode: str) -> str:
+    theme = config["theme"][mode]
+    codes = config.get("codes", {})
+    height = HEAD + COLS + ROW * len(projects) + FOOT
+    body = [
+        f'<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" '
+        f'fill="{theme["orange"]}"{glow(theme)}>DEPARTURES</text>',
+        f'<text x="30" y="64" font-size="11" letter-spacing="3" fill="{theme["teal"]}">'
+        f"JARBIN CONTROL · FLIGHT INFORMATION</text>",
+        f'<text x="{WIDTH - 28}" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" '
+        f'fill="{theme["pink"]}">{len(projects)} FLIGHTS</text>',
+        f'<text x="{WIDTH - 28}" y="64" text-anchor="end" font-size="10" letter-spacing="2" '
+        f'fill="{theme["muted"]}">SYNCED FROM VERSION · STATUS · BADGES</text>',
+        f'<rect x="24" y="{HEAD - 4}" width="{WIDTH - 48}" height="2" rx="1" fill="url(#neon)"{glow(theme)}/>',
+    ]
+    for x, label in ((24, "FLIGHT"), (128, "DESTINATION"), (480, "VERSION"), (590, "GATE"), (652, "LAST PUSH"),
+                     (776, "REMARK")):
+        body.append(f'<text x="{x}" y="{HEAD + 20}" font-size="10" letter-spacing="2" '
+                    f'fill="{theme["muted"]}">{label}</text>')
+    body += [board_row(i, p, codes, theme) for i, p in enumerate(projects)]
+    title = f"Departures board: {len(projects)} projects with version, language, last push and status"
+    return document(WIDTH, height, title, body, theme)

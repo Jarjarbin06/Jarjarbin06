@@ -1,8 +1,8 @@
-# 🤓 Jarjarbin06
-
-> EPITECH student · C / Python · builder of modular tools, libraries and game engines
->
-> ***Structured · Modular · Deterministic***
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/banner-light.svg">
+  <img src="assets/banner-dark.svg" width="100%" alt="Jarjarbin06: EPITECH student, C / Python, builder of modular tools, libraries and game engines. Structured, Modular, Deterministic.">
+</picture>
 
 - 🧱 I build reusable pieces: C libraries ([Epitech_Base](https://github.com/Jarjarbin06/Epitech_Base)), a Python toolkit ([jarbin-toolkit](https://github.com/Jarjarbin06/jarbin-toolkit)), a C coding-style checker ([JCCS](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style)) and game engines with [Jarjarbin-Studio](https://github.com/Jarjarbin-Studio).
 - ⚙️ Low-level first: explicit memory and lifecycle control in C, modular design, reproducible environments.
@@ -20,8 +20,6 @@
   <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg">
   <img src="assets/board-dark.svg" width="100%" alt="Departures board: every project with its version, language, last push and status">
 </picture>
-
-<!-- GENERATED:FLIGHTS -->
 
 <details>
 <summary>How to read the board</summary>
@@ -41,6 +39,8 @@
 Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit of N tools.
 
 </details>
+
+<!-- GENERATED:SECTIONS -->
 
 ## 🔗 Links
 

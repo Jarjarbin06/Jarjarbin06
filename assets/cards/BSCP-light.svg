@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="470" height="196" viewBox="0 0 470 196" role="img" aria-labelledby="title">
+<title id="title">BSCP: BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game.</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9561A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#087F9F"/></linearGradient>
+<clipPath id="frame"><rect width="470" height="196" rx="12"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="470" height="196" fill="#F7F4EF"/>
+<rect width="470" height="196" fill="url(#grid)"/>
+<rect x="0" y="0" width="6" height="196" fill="#3776AB"/>
+<rect x="22" y="18" width="64" height="26" rx="4" fill="#EEF1F5"/><line x1="22" y1="31.0" x2="86" y2="31.0" stroke="#F7F4EF" stroke-opacity="0.7"/>
+<text x="54" y="36" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#087F9F">BSCP</text>
+<text x="100" y="37" font-size="17" font-weight="700" fill="#1A2130">BSCP</text>
+<text x="100" y="58" font-size="10" letter-spacing="1" fill="#5E6B80">REV v1.0.0 · GATE PY · 12 JUN 26</text>
+<circle cx="386.8" cy="32" r="4.5" fill="#C2510F"><animate attributeName="opacity" values="1;0.2;1" dur="0.8s" repeatCount="indefinite"/></circle>
+<text x="450" y="36" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1" fill="#C2510F">TAXIING</text>
+<line x1="22" y1="72" x2="450" y2="72" stroke="#E2DED6"/>
+<text class="sans" x="22" y="96" font-size="13" fill="#1A2130" fill-opacity="0.9">BSCP – Foundation Architect: Build, secure, and manage your</text><text class="sans" x="22" y="114" font-size="13" fill="#1A2130" fill-opacity="0.9">own SCP facility in this immersive strategy and management</text><text class="sans" x="22" y="132" font-size="13" fill="#1A2130" fill-opacity="0.9">game.</text>
+<rect x="22.0" y="159.0" width="50.0" height="18" rx="9" fill="#326A9A" fill-opacity="0.12" stroke="#326A9A" stroke-opacity="0.7"/><text x="47.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#326A9A">PYTHON</text><rect x="78.0" y="159.0" width="38.0" height="18" rx="9" fill="#786208" fill-opacity="0.12" stroke="#786208" stroke-opacity="0.7"/><text x="97.0" y="171.5" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="0" fill="#786208">GAME</text>
+</g>
+<rect x="0.5" y="0.5" width="469" height="195" rx="12" fill="none" stroke="#E2DED6"/>
+</svg>

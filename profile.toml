@@ -4,7 +4,20 @@
 
 [profile]
 name = "Jarjarbin06"
+tagline = "EPITECH student · C / Python · builder of modular tools, libraries and game engines"
 motto = "Structured · Modular · Deterministic"
+
+[banner]
+# The emblem is lit when a shown project was pushed within this many days.
+active_days = 7
+# Scrolling ticker; the latest push and the current EPITECH year are added in front.
+ticker = [
+  "C / Python",
+  "Low-level first",
+  "Kits, tools and game engines",
+  "Jarjarbin-Studio",
+  "Off-duty: ATC, flight and truck simulation",
+]
 
 [sources]
 # Owners whose public, non-fork repositories are fetched.
@@ -28,6 +41,10 @@ years = [
 # FLIGHT code overrides on the departures board, by repository name.
 # Without an override the code comes from the project badge (acronym, or the first 4 letters).
 [codes]
+
+# README section overrides, by repository name: "kits", "games" or "tools".
+# Without an override: several BADGES lines -> kits, domain game or engine -> games, otherwise tools.
+[sections]
 
 [theme.dark]
 bg = "#0A0E17"
