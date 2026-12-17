@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="460" viewBox="0 0 960 460" role="img" aria-labelledby="title">
+<title id="title">Status &amp; Versioning rules</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9561A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#087F9F"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="460" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="460" fill="#F7F4EF"/>
+<rect width="960" height="460" fill="url(#grid)"/>
+<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#C9561A">RULES</text>
+<text x="30" y="64" font-size="11" letter-spacing="3" fill="#0B8478">STATUS &amp; VERSIONING</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#C21C72">8 RULES</text>
+<rect x="24" y="74" width="912" height="2" rx="1" fill="url(#neon)"/>
+<text x="24" y="108" font-size="10" font-weight="700" letter-spacing="2" fill="#0B8478">STATUS</text><line x1="82.0" y1="104.5" x2="936" y2="104.5" stroke="#E2DED6"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.074;1" dur="0.54s" fill="freeze"/><rect x="24" y="116" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">01</text><text class="sans" x="80.0" y="131.0" font-size="14" fill="#1A2130">One line holding exactly one static shields.io badge: status-&lt;state&gt;-&lt;color&gt;.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.138;1" dur="0.58s" fill="freeze"/><rect x="24" y="147" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">02</text><text class="sans" x="80.0" y="162.0" font-size="14" fill="#1A2130">The state is one of the nine official states below, spelled as listed (WIP in capitals).</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.194;1" dur="0.62s" fill="freeze"/><rect x="24" y="178" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="193" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">03</text><text class="sans" x="80.0" y="193.0" font-size="14" fill="#1A2130">No comment, no metadata, nothing else in the file.</text></g>
+<text x="24" y="237" font-size="10" font-weight="700" letter-spacing="2" fill="#0B8478">VERSION</text><line x1="90.0" y1="233.5" x2="936" y2="233.5" stroke="#E2DED6"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.242;1" dur="0.66s" fill="freeze"/><rect x="24" y="245" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="260" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">04</text><text class="sans" x="80.0" y="260.0" font-size="14" fill="#1A2130">One line: vX.Y.Z or vX.Y (vX.Y means vX.Y.0); vX alone is rejected.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.286;1" dur="0.70s" fill="freeze"/><rect x="24" y="276" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="291" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">05</text><text class="sans" x="80.0" y="291.0" font-size="14" fill="#1A2130">MAJOR for breaking changes, MINOR for backward compatible features, PATCH for fixes only.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.324;1" dur="0.74s" fill="freeze"/><rect x="24" y="307" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">06</text><text class="sans" x="80.0" y="322.0" font-size="14" fill="#1A2130">Updated by hand with every release, never inferred.</text></g>
+<text x="24" y="366" font-size="10" font-weight="700" letter-spacing="2" fill="#0B8478">PROFILE</text><line x1="90.0" y1="362.5" x2="936" y2="362.5" stroke="#E2DED6"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.359;1" dur="0.78s" fill="freeze"/><rect x="24" y="374" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="389" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">07</text><text class="sans" x="80.0" y="389.0" font-size="14" fill="#1A2130">A repository is listed only when both files exist and are not empty.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.390;1" dur="0.82s" fill="freeze"/><rect x="24" y="405" width="40" height="22" rx="4" fill="#EEF1F5"/><text x="44" y="420" text-anchor="middle" font-size="11" font-weight="700" fill="#087F9F">08</text><text class="sans" x="80.0" y="420.0" font-size="14" fill="#1A2130">Every other deviation is reported by the profile lint, without blocking the update.</text></g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="459" rx="16" fill="none" stroke="#E2DED6"/>
+</svg>

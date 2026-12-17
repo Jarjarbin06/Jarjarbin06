@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="180" viewBox="0 0 960 180" role="img" aria-labelledby="title">
+<title id="title">Profile Sync standard: How a repository appears on the profile, and how a change of its metadata updates the profile right away.</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#3DE7FF"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="180" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="180" fill="#0A0E17"/>
+<rect width="960" height="180" fill="url(#grid)"/>
+<rect width="960" height="180" fill="url(#scan)"/>
+<text x="28" y="34" font-size="11" font-weight="700" letter-spacing="3" fill="#1FC8B8">JARJARBIN06 STANDARD</text>
+<text x="28" y="74" font-size="34" font-weight="800" letter-spacing="4" fill="#FF8A3D" filter="url(#glow)">PROFILE SYNC</text>
+<rect x="24" y="90" width="912" height="2" rx="1" fill="url(#neon)" filter="url(#glow)"/>
+<text class="sans" x="28.0" y="120.0" font-size="15" fill="#E8EEF8">How a repository appears on the profile, and how a change of its metadata updates the profile right away.</text>
+<rect x="28.0" y="143.0" width="205.4" height="18" rx="9" fill="#7C8AA5" fill-opacity="0.12" stroke="#7C8AA5" stroke-opacity="0.7"/><text x="130.7" y="155.8" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0" fill="#7C8AA5">NOTIFY-PROFILE.YML · OPTIONAL</text>
+<rect x="243.4" y="143.0" width="231.8" height="18" rx="9" fill="#7C8AA5" fill-opacity="0.12" stroke="#7C8AA5" stroke-opacity="0.7"/><text x="359.3" y="155.8" text-anchor="middle" font-size="11" font-weight="700" letter-spacing="0" fill="#7C8AA5">PROFILE_DISPATCH_TOKEN · OPTIONAL</text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="179" rx="16" fill="none" stroke="#1C2740"/>
+</svg>

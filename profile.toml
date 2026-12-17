@@ -60,11 +60,6 @@ stack = [
 
 # Link buttons at the bottom of the README, three per row.
 [[links]]
-label = "Documentation"
-note = "README and doc standard"
-href = "standards/documentation.md"
-
-[[links]]
 label = "Badges"
 note = "BADGES file standard"
 href = "standards/badges.md"

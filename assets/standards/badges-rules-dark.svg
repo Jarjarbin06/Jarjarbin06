@@ -1,0 +1,31 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="429" viewBox="0 0 960 429" role="img" aria-labelledby="title">
+<title id="title">Badges rules</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#3DE7FF"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="429" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="429" fill="#0A0E17"/>
+<rect width="960" height="429" fill="url(#grid)"/>
+<rect width="960" height="429" fill="url(#scan)"/>
+<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#FF8A3D" filter="url(#glow)">RULES</text>
+<text x="30" y="64" font-size="11" letter-spacing="3" fill="#1FC8B8">BADGES</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#FF3DA8">7 RULES</text>
+<rect x="24" y="74" width="912" height="2" rx="1" fill="url(#neon)" filter="url(#glow)"/>
+<text x="24" y="108" font-size="10" font-weight="700" letter-spacing="2" fill="#1FC8B8">LINES</text><line x1="74.0" y1="104.5" x2="936" y2="104.5" stroke="#1C2740"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.074;1" dur="0.54s" fill="freeze"/><rect x="24" y="116" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="131" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">01</text><text class="sans" x="80.0" y="131.0" font-size="14" fill="#E8EEF8">One line per component: a simple project has one line, a kit has one line per tool.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.138;1" dur="0.58s" fill="freeze"/><rect x="24" y="147" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="162" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">02</text><text class="sans" x="80.0" y="162.0" font-size="14" fill="#E8EEF8">A line is a sequence of static shields.io badges written one after the other.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.194;1" dur="0.62s" fill="freeze"/><rect x="24" y="178" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="193" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">03</text><text class="sans" x="80.0" y="193.0" font-size="14" fill="#E8EEF8">The first badge names the component: project-&lt;name&gt;; then language, type, domain, architecture, quality.</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.242;1" dur="0.66s" fill="freeze"/><rect x="24" y="209" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="224" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">04</text><text class="sans" x="80.0" y="224.0" font-size="14" fill="#E8EEF8">Shields escaping applies (-- is a dash, __ an underscore, %20 a space); the alt text is free.</text></g>
+<text x="24" y="268" font-size="10" font-weight="700" letter-spacing="2" fill="#1FC8B8">KITS</text><line x1="66.0" y1="264.5" x2="936" y2="264.5" stroke="#1C2740"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.286;1" dur="0.70s" fill="freeze"/><rect x="24" y="276" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="291" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">05</text><text class="sans" x="80.0" y="291.0" font-size="14" fill="#E8EEF8">With a kit line: one line names the kit, the others are named &lt;Kit&gt;:&lt;Tool&gt; (jarbin-toolkit).</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.324;1" dur="0.74s" fill="freeze"/><rect x="24" y="307" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="322" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">06</text><text class="sans" x="80.0" y="322.0" font-size="14" fill="#E8EEF8">Without a kit line: every line is a tool, the kit takes the repository name (Epitech_Base).</text></g>
+<text x="24" y="366" font-size="10" font-weight="700" letter-spacing="2" fill="#1FC8B8">SCOPE</text><line x1="74.0" y1="362.5" x2="936" y2="362.5" stroke="#1C2740"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.359;1" dur="0.78s" fill="freeze"/><rect x="24" y="374" width="40" height="22" rx="4" fill="#151D2E"/><text x="44" y="389" text-anchor="middle" font-size="11" font-weight="700" fill="#3DE7FF">07</text><text class="sans" x="80.0" y="389.0" font-size="14" fill="#E8EEF8">BADGES says what the project is; STATUS says how stable it is, VERSION which release it is.</text></g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="428" rx="16" fill="none" stroke="#1C2740"/>
+</svg>

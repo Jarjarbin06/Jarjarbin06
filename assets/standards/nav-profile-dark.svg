@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" role="img" aria-labelledby="title">
-<title id="title">Documentation: README and doc standard</title>
+<title id="title">Main profile: Back to the README</title>
 <style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
 <defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
@@ -13,8 +13,8 @@
 <rect width="300" height="60" fill="url(#grid)"/>
 <rect width="300" height="60" fill="url(#scan)"/>
 <rect x="0" y="0" width="5" height="60" fill="#FF8A3D" filter="url(#glow)"/>
-<text x="22" y="27" font-size="14" font-weight="700" fill="#E8EEF8">Documentation</text>
-<text class="sans" x="22" y="45" font-size="11" fill="#7C8AA5">README and doc standard</text>
+<text x="22" y="27" font-size="14" font-weight="700" fill="#E8EEF8">Main profile</text>
+<text class="sans" x="22" y="45" font-size="11" fill="#7C8AA5">Back to the README</text>
 <path d="M270 23L278 30L270 37" fill="none" stroke="#3DE7FF" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
 </g>
 <rect x="0.5" y="0.5" width="299" height="59" rx="10" fill="none" stroke="#1C2740"/>

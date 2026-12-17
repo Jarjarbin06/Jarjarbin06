@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="60" viewBox="0 0 300 60" role="img" aria-labelledby="title">
+<title id="title">Main profile: Back to the README</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#C9561A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#087F9F"/></linearGradient>
+<clipPath id="frame"><rect width="300" height="60" rx="10"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="300" height="60" fill="#F7F4EF"/>
+<rect width="300" height="60" fill="url(#grid)"/>
+<rect x="0" y="0" width="5" height="60" fill="#C9561A"/>
+<text x="22" y="27" font-size="14" font-weight="700" fill="#1A2130">Main profile</text>
+<text class="sans" x="22" y="45" font-size="11" fill="#5E6B80">Back to the README</text>
+<path d="M270 23L278 30L270 37" fill="none" stroke="#087F9F" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
+</g>
+<rect x="0.5" y="0.5" width="299" height="59" rx="10" fill="none" stroke="#E2DED6"/>
+</svg>

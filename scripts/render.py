@@ -28,6 +28,7 @@ from markup import picture
 from offduty import offduty_svg
 from projects import SECTIONS, Project, by_last_push, load_projects, section_of
 from radar import radar_svg
+from standards import standards_pages, standards_panels
 from strips import link_svg, plural, section_svg, slug
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -42,6 +43,9 @@ LINK_BUTTONS = ASSETS / "links"
 EXTRA_CONFIG = ROOT / "extra.toml"
 EXTRA = ROOT / "EXTRA.md"
 EXTRA_ASSETS = ASSETS / "extra"
+STANDARDS_CONFIG = ROOT / "standards.toml"
+STANDARDS = ROOT / "standards"
+STANDARDS_ASSETS = ASSETS / "standards"
 MODES = ("dark", "light")
 
 
@@ -212,6 +216,13 @@ def main(today: date | None = None) -> int:
         changed += sync_cards(extra_panels(config, extra), EXTRA_ASSETS)
         if write_if_changed(EXTRA, extra_markdown(extra)):
             changed.append(EXTRA)
+
+    if STANDARDS_CONFIG.exists():
+        standards = tomllib.loads(STANDARDS_CONFIG.read_text(encoding="utf-8"))
+        changed += sync_cards(standards_panels(config, standards), STANDARDS_ASSETS)
+        for name, markdown in standards_pages(standards).items():
+            if write_if_changed(STANDARDS / name, markdown):
+                changed.append(STANDARDS / name)
 
     text, markdown = lint(projects, depends_issues)
     print(text)

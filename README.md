@@ -58,7 +58,6 @@
 </picture></a>
 
 <p align="center">
-<a href="standards/documentation.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/documentation-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/documentation-light.svg"><img src="assets/links/documentation-dark.svg" width="32%" alt="Documentation: README and doc standard"></picture></a>
 <a href="standards/badges.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/badges-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/badges-light.svg"><img src="assets/links/badges-dark.svg" width="32%" alt="Badges: BADGES file standard"></picture></a>
 <a href="standards/status_and_versioning.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/status-versioning-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/status-versioning-light.svg"><img src="assets/links/status-versioning-dark.svg" width="32%" alt="Status &amp; Versioning: STATUS and VERSION files"></picture></a>
 <a href="standards/depends.md"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/links/depends-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/links/depends-light.svg"><img src="assets/links/depends-dark.svg" width="32%" alt="Depends: DEPENDS file standard"></picture></a>

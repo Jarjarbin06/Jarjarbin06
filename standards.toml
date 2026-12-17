@@ -1,0 +1,165 @@
+# Content of the standards pages (standards/*.md), rendered as SVG panels by scripts/render.py.
+# Each [[pages]] entry becomes standards/<id>.md. Snippets stay copyable code blocks under the panels.
+
+[[pages]]
+id = "status_and_versioning"
+title = "Status & Versioning"
+purpose = "Every repository declares its lifecycle state and its version in two root files, readable without parsing the README."
+files = [
+  { name = "STATUS", need = "required" },
+  { name = "VERSION", need = "required" },
+]
+rules = [
+  { group = "STATUS", items = [
+    "One line holding exactly one static shields.io badge: status-<state>-<color>.",
+    "The state is one of the nine official states below, spelled as listed (WIP in capitals).",
+    "No comment, no metadata, nothing else in the file.",
+  ] },
+  { group = "VERSION", items = [
+    "One line: vX.Y.Z or vX.Y (vX.Y means vX.Y.0); vX alone is rejected.",
+    "MAJOR for breaking changes, MINOR for backward compatible features, PATCH for fixes only.",
+    "Updated by hand with every release, never inferred.",
+  ] },
+  { group = "Profile", items = [
+    "A repository is listed only when both files exist and are not empty.",
+    "Every other deviation is reported by the profile lint, without blocking the update.",
+  ] },
+]
+# The state table itself is drawn from the profile code (same colors and remarks as the departures board).
+states = [
+  { name = "stable", shields = "brightgreen", use = "Production-ready, stable API, no breaking change expected." },
+  { name = "maintained", shields = "blue", use = "Updates and fixes, without strict API stability guarantees." },
+  { name = "development", shields = "yellow", use = "Active build phase: features incomplete, API may change." },
+  { name = "WIP", shields = "orange", use = "Incomplete, actively edited, may not work yet." },
+  { name = "testing", shields = "orange", use = "Validation, QA or internal checks only." },
+  { name = "experimental", shields = "purple", use = "Prototype validating a concept, not production-safe." },
+  { name = "frozen", shields = "blue", use = "Finalized and locked: no change, even if functional." },
+  { name = "deprecated", shields = "red", use = "Replaced by something newer, usage discouraged." },
+  { name = "archived", shields = "lightgrey", use = "No further activity, kept for reference." },
+]
+snippets = [
+  { label = "STATUS", lang = "md", code = "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)" },
+  { label = "VERSION", code = "v1.0.0" },
+]
+
+[[pages]]
+id = "badges"
+title = "Badges"
+purpose = "The BADGES file classifies what a repository is: one line per component, read by the profile for its cards, sections and tags."
+files = [{ name = "BADGES", need = "recommended" }]
+rules = [
+  { group = "Lines", items = [
+    "One line per component: a simple project has one line, a kit has one line per tool.",
+    "A line is a sequence of static shields.io badges written one after the other.",
+    "The first badge names the component: project-<name>; then language, type, domain, architecture, quality.",
+    "Shields escaping applies (-- is a dash, __ an underscore, %20 a space); the alt text is free.",
+  ] },
+  { group = "Kits", items = [
+    "With a kit line: one line names the kit, the others are named <Kit>:<Tool> (jarbin-toolkit).",
+    "Without a kit line: every line is a tool, the kit takes the repository name (Epitech_Base).",
+  ] },
+  { group = "Scope", items = [
+    "BADGES says what the project is; STATUS says how stable it is, VERSION which release it is.",
+  ] },
+]
+categories = [
+  { key = "project", values = [{ value = "<name>", color = "7c7c7c" }] },
+  { key = "language", values = [
+    { value = "python", color = "3776AB" }, { value = "c", color = "A8B9CC" }, { value = "javascript", color = "F7DF1E" },
+  ] },
+  { key = "type", values = [
+    { value = "python library", color = "2ECC71" }, { value = "python tool", color = "27AE60" },
+    { value = "game/engine", color = "1ABC9C" }, { value = "c library", color = "A8B9CC" },
+    { value = "system utility", color = "5D6D7E" }, { value = "core system", color = "34495E" },
+  ] },
+  { key = "domain", values = [
+    { value = "game", color = "F1C40F" }, { value = "tool", color = "F39C12" }, { value = "engine", color = "E67E22" },
+  ] },
+  { key = "architecture", values = [
+    { value = "wrapper", color = "9B59B6" }, { value = "core", color = "8E44AD" }, { value = "experimental", color = "8E44AD" },
+  ] },
+  { key = "quality", values = [
+    { value = "lightweight", color = "16A085" }, { value = "low-level", color = "2C3E50" }, { value = "secure", color = "2ECC71" },
+  ] },
+]
+snippets = [
+  { label = "Simple project", lang = "md", code = "![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)" },
+  { label = "Kit with a kit line", lang = "md", code = """![project](https://img.shields.io/badge/project-Jarbin--ToolKit-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)
+![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Console-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)""" },
+]
+
+[[pages]]
+id = "depends"
+title = "Depends"
+purpose = "The DEPENDS file lists the other Jarjarbin06 repositories, or kit components, a repository uses; the profile draws the ecosystem map from it."
+files = [{ name = "DEPENDS", need = "optional" }]
+rules = [
+  { group = "Format", items = [
+    "One dependency per line: <repo> for a whole repository, <repo>:<component> for one component.",
+    "The component is the project name from the BADGES of that repository.",
+    "For a kit with a kit line, the tool name alone is enough: jarbin-toolkit:Console.",
+    "Blank lines are ignored, lines starting with # are comments; repository names ignore case.",
+  ] },
+  { group = "Scope", items = [
+    "Internal repositories only: external packages stay in pyproject.toml, requirements.txt or the Makefile.",
+    "A dependency is listed once, and a repository never depends on itself.",
+  ] },
+]
+examples = [
+  { entry = "jarbin-toolkit:Error", reads = "jarbin-toolkit → Jarbin-ToolKit:Error" },
+  { entry = "Epitech_Base:LibStr", reads = "Epitech_Base → LibStr" },
+  { entry = "JarEngine", reads = "the whole JarEngine repository" },
+]
+behaviors = [
+  { case = "Target shown on the profile", effect = "Linked on the map, pulses run from provider to user", status = "stable" },
+  { case = "Target hidden (no STATUS or VERSION)", effect = "Greyed out on the map, reported by the lint", status = "archived" },
+  { case = "Unknown repository or component", effect = "Dashed box on the map, reported by the lint", status = "unknown" },
+  { case = "Dependency cycle", effect = "Reported by the lint, the cycle link is ignored for the layout", status = "deprecated" },
+]
+snippets = [
+  { label = "DEPENDS", code = """jarbin-toolkit:Error
+jarbin-toolkit:Log
+# tests
+jarbin-toolkit:JarTest""" },
+]
+
+[[pages]]
+id = "profile_sync"
+title = "Profile Sync"
+purpose = "How a repository appears on the profile, and how a change of its metadata updates the profile right away."
+files = [
+  { name = "notify-profile.yml", need = "optional" },
+  { name = "PROFILE_DISPATCH_TOKEN", need = "optional" },
+]
+rules = [
+  { group = "Appearing", items = [
+    "Every public, non-fork repository of the owners listed in profile.toml is read.",
+    "It is shown once STATUS and VERSION exist; BADGES, DEPENDS and the GitHub description fill its card.",
+  ] },
+  { group = "Updating", items = [
+    "Profile Sync runs every day, on pushes to its configuration or scripts, and on demand.",
+    "With the notify workflow, a push that changes VERSION, STATUS, BADGES or DEPENDS on the default branch syncs right away.",
+    "Without the token the notify job only leaves a notice; the daily run picks the change up.",
+  ] },
+  { group = "Setup", items = [
+    "Copy templates/notify-profile.yml to .github/workflows/notify-profile.yml in the repository.",
+    "Store the token as the PROFILE_DISPATCH_TOKEN secret of the repository.",
+  ] },
+]
+flow = [
+  { step = "Push", detail = "VERSION, STATUS, BADGES or DEPENDS on the default branch" },
+  { step = "Notify", detail = "notify-profile.yml calls the profile's reusable workflow" },
+  { step = "Dispatch", detail = "metadata-changed event, sent with the token" },
+  { step = "Profile Sync", detail = "fetch, render, commit only what changed" },
+  { step = "Profile", detail = "README.md and EXTRA.md up to date" },
+]
+token = [
+  { setting = "Type", value = "Fine-grained personal access token" },
+  { setting = "Resource owner", value = "Jarjarbin06" },
+  { setting = "Repository access", value = "Only Jarjarbin06/Jarjarbin06" },
+  { setting = "Permissions", value = "Contents: read and write (Metadata: read, set by GitHub)" },
+  { setting = "Expiration", value = "Your choice; replace the secrets before it expires" },
+]
+snippets = [
+  { label = "Secret, from envchain", lang = "bash", code = "envchain github sh -c 'printf %s \"$PROFILE_DISPATCH_TOKEN\" | gh secret set PROFILE_DISPATCH_TOKEN --repo <owner>/<repo>'" },
+]
