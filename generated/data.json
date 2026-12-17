@@ -9,15 +9,15 @@
       "archived": false,
       "description": "",
       "files": {
-        "BADGES": "",
-        "DEPENDS": null,
-        "STATUS": "",
-        "VERSION": null
+        "BADGES": "![project](https://img.shields.io/badge/project-JarBot-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n![project](https://img.shields.io/badge/project-JarBot:SCP-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n",
+        "DEPENDS": "JarDiscordEngine\n",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)\n",
+        "VERSION": "v0.1.0\n"
       },
       "language": "Python",
       "name": "JarBot",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-12-17T11:28:52Z",
+      "pushed_at": "2026-12-17T12:11:07Z",
       "url": "https://github.com/Jarjarbin-Studio/JarBot"
     },
     {
@@ -167,7 +167,7 @@
       "language": "Python",
       "name": "Jarbin-C-Coding-Style",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-17T11:39:04Z",
+      "pushed_at": "2026-12-17T12:06:18Z",
       "url": "https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"
     },
     {
@@ -197,7 +197,7 @@
       "language": "Python",
       "name": "jarbin-toolkit",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-17T11:29:06Z",
+      "pushed_at": "2026-12-17T12:08:05Z",
       "url": "https://github.com/Jarjarbin06/jarbin-toolkit"
     },
     {

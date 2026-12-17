@@ -44,6 +44,7 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 ## 🧰 Kits
 
 <p align="center">
+<a href="https://github.com/Jarjarbin-Studio/JarBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarBot-light.svg"><img src="assets/cards/JarBot-dark.svg" width="100%" alt="JarBot: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/jarbin-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarbin-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarbin-toolkit-light.svg"><img src="assets/cards/jarbin-toolkit-dark.svg" width="100%" alt="jarbin-toolkit: Library containing home made tools/modules by Jarjarbin06"></picture></a>
 <a href="https://github.com/Jarjarbin06/Epitech_Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Epitech_Base-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Epitech_Base-light.svg"><img src="assets/cards/Epitech_Base-dark.svg" width="100%" alt="Epitech_Base: Epitech Libs, Tools &amp; Templates"></picture></a>
 </p>
