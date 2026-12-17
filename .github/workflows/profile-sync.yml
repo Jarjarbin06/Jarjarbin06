@@ -1,23 +1,33 @@
-name: Profile Sync System
+name: Profile Sync
 
 on:
   push:
     branches:
       - main
     paths:
-      - "README.md"
-      - ".github/workflows/**"
-      - "scripts/profile_generator.py"
+      - "profile.toml"
+      - "README_template.md"
+      - "scripts/**"
+      - "tests/**"
+      - ".github/workflows/profile-sync.yml"
   schedule:
-    - cron: "0 */12 * * *"
+    - cron: "17 4 * * *" # once a day; the radar rings and the board only change with real activity
   workflow_dispatch:
 
+permissions:
+  contents: write
+
+concurrency:
+  group: profile-sync
+  cancel-in-progress: false
+
 jobs:
-  generate:
+  sync:
     runs-on: ubuntu-latest
+    timeout-minutes: 10
 
     steps:
-      - name: Checkout repo
+      - name: Checkout
         uses: actions/checkout@v4
 
       - name: Setup Python
@@ -25,20 +35,27 @@ jobs:
         with:
           python-version: "3.11"
 
-      - name: Install dependencies
-        run: pip install requests
+      - name: Run the tests
+        run: python -m unittest discover -s tests
 
-      - name: Run generator
+      - name: Fetch repository metadata
         env:
-          GH_TOKEN: ${{ secrets.GH_TOKEN }}
-          GH_IGNORED_REPO: ${{ vars.GH_IGNORED_REPO }}
-          USERNAME: Jarjarbin06
-        run: python scripts/profile_generator.py
+          GH_TOKEN: ${{ secrets.GH_TOKEN || github.token }}
+        run: python scripts/fetch.py
 
-      - name: Commit changes
+      - name: Render the profile
+        run: python scripts/render.py
+
+      - name: Commit the changes
         run: |
-          git config user.name "github-actions"
-          git config user.email "actions@github.com"
-          git add generated/ README.md
-          git commit -m "profile sync update" || exit 0
-          git push
+          set -euo pipefail
+          if [ -z "$(git status --porcelain -- README.md assets generated)" ]; then
+            echo "Profile unchanged"
+            exit 0
+          fi
+          git config user.name "github-actions[bot]"
+          git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
+          git add README.md assets generated
+          git commit -q -m "chore(profile): sync assets"
+          git pull -q --rebase origin "$GITHUB_REF_NAME"
+          git push -q origin "HEAD:$GITHUB_REF_NAME"

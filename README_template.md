@@ -1,114 +1,48 @@
 # 🤓 Jarjarbin06
 
-> Developer · EPITECH Student · C / Python · Systems-oriented builder of modular software ecosystems
+> EPITECH student · C / Python · builder of modular tools, libraries and game engines
+>
+> ***Structured · Modular · Deterministic***
 
----
+- 🧱 I build reusable pieces: C libraries ([Epitech_Base](https://github.com/Jarjarbin06/Epitech_Base)), a Python toolkit ([jarbin-toolkit](https://github.com/Jarjarbin06/jarbin-toolkit)), a C coding-style checker ([JCCS](https://github.com/Jarjarbin06/Jarbin-C-Coding-Style)) and game engines with [Jarjarbin-Studio](https://github.com/Jarjarbin-Studio).
+- ⚙️ Low-level first: explicit memory and lifecycle control in C, modular design, reproducible environments.
+- 📐 Every repository carries machine-readable `VERSION`, `STATUS` and `BADGES` files ([standards](standards/)): this profile is generated from them.
+- ✈️ Off-duty: flight and truck simulation, and online ATC communities ([personal dashboard](EXTRA.md)).
 
-## About
+<!-- GENERATED:EPITECH -->
 
-I am a software engineering student focused on low-level development, tooling design, and structured system architecture, primarily using C and Python within EPITECH-oriented engineering workflows.
+![C](https://img.shields.io/badge/C-A8B9CC?style=flat-square&logo=c&logoColor=black) ![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white) ![Bash](https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white) ![Make](https://img.shields.io/badge/Make-6D7A8C?style=flat-square&logo=gnu&logoColor=white) ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white) ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white) ![Fedora](https://img.shields.io/badge/Fedora-51A2DA?style=flat-square&logo=fedora&logoColor=white) ![Markdown](https://img.shields.io/badge/Markdown-000000?style=flat-square&logo=markdown&logoColor=white)
 
-I work with a strong emphasis on:
+## 🛫 Departures
 
-- modular software design
-- deterministic execution models
-- system-level thinking
-- reproducible development environments
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/board-dark.svg">
+  <source media="(prefers-color-scheme: light)" srcset="assets/board-light.svg">
+  <img src="assets/board-dark.svg" width="100%" alt="Departures board: every project with its version, language, last push and status">
+</picture>
 
-I am not defined by isolated projects, but by a coherent engineering approach applied across multiple tools, libraries, and systems.
-
----
-
-# 👤 Identity
-
-| | |
-|---|---|
-| Name | Nathan (known as "Jarjarbin06") |
-| Location | France (Bordeaux region) |
-| License | GPL v3 — applies to public repositories unless otherwise specified |
-
-I am a developer specialized in building structured and reusable software components, with a strong preference for explicit architecture and predictable behavior.
-
-## Status
-
-- EPITECH PGE Engineering Program
-- Active in software design, tooling, and library architecture development
-- Continuously developing reusable C-based ecosystems
+<!-- GENERATED:FLIGHTS -->
 
 <details>
-<summary>Passed years (click to expand)</summary>
+<summary>How to read the board</summary>
 
-Tek1 (year 1) • <span style="color:green">Passed</span>  
-Tek2 (year 2) • <span style="color:yellow">Started</span>  
-Tek3 (year 3) • <span style="color:red">Not Started</span>  
-Tek4 (year 4) • <span style="color:red">Not Started</span>  
-Tek5 (year 5) • <span style="color:red">Not Started</span>  
+| Remark | STATUS |
+|---|---|
+| ON TIME | stable |
+| EN ROUTE | maintained |
+| BOARDING | development |
+| TAXIING | WIP |
+| TEST FLIGHT | testing |
+| PROTOTYPE | experimental |
+| PARKED | frozen |
+| CANCELLED | deprecated |
+| ARCHIVED | archived |
+
+Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit of N tools.
 
 </details>
 
----
+## 🔗 Links
 
-# 💻 Technical Stack
-
-## Core Skills
-
-| Skill | Usage |
-|-------|-------|
-| C | Systems programming, libraries, engine design |
-| Python | Automation, tooling, analysis |
-| Bash | Workflow scripting |
-| Git | Version control and repository structuring |
-| Markdown | Technical documentation systems |
-
-## Supporting Tools & Concepts
-
-| Tool / Concept | Notes |
-|----------------|-------|
-| CI/CD pipelines | — |
-| Build systems | Makefile-based workflows |
-| API integrations | GitHub ecosystem |
-
----
-
-# 🧭 Engineering Philosophy
-
-My development follows a consistent set of principles:
-
-- deterministic execution over implicit behavior
-- modular systems over monolithic design
-- explicit memory and lifecycle control (especially in C)
-- reproducible environments across projects
-- separation of concerns between tools, libraries, and applications
-- documentation treated as a structural component of the system
-
----
-
-<!-- GENERATED:PROJECTS -->
-
----
-
-<!-- GENERATED:ACTIVITY -->
-
----
-
-<!-- GENERATED:METAS -->
-
----
-
-# 🔗 Links
-
-## Jarjarbin06 Standards
-
-- [Documentation](standards/documentation.md)
-- [Badges](standards/badges.md)
-- [Status & Versioning](standards/status_and_versioning.md)
-
-## Personal Dashboard
-
-For games, hobbies, statistics and personal trackers:
-
-➡️ [Personal Dashboard](EXTRA.md)
-
----
-
-*Jarjarbin06 — Structured. Modular. Deterministic.*
+- Standards: [Documentation](standards/documentation.md) · [Badges](standards/badges.md) · [Status & Versioning](standards/status_and_versioning.md)
+- [Personal dashboard](EXTRA.md): games, hobbies, communities and setup

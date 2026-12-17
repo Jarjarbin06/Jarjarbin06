@@ -1,0 +1,80 @@
+# Configuration of the profile README.
+# scripts/fetch.py reads [sources] and writes generated/data.json;
+# scripts/render.py reads this file and data.json, and writes README.md and assets/.
+
+[profile]
+name = "Jarjarbin06"
+motto = "Structured · Modular · Deterministic"
+
+[sources]
+# Owners whose public, non-fork repositories are fetched.
+owners = ["Jarjarbin06", "Jarjarbin-Studio", "OnlineTrafficControl"]
+# Repositories never fetched nor shown (the profile itself).
+ignore = ["Jarjarbin06"]
+# Owner whose repositories get the Studio tag.
+studio = "Jarjarbin-Studio"
+
+[epitech]
+program = "EPITECH PGE"
+# state: passed, current or upcoming
+years = [
+  { name = "Tek1", state = "passed" },
+  { name = "Tek2", state = "current" },
+  { name = "Tek3", state = "upcoming" },
+  { name = "Tek4", state = "upcoming" },
+  { name = "Tek5", state = "upcoming" },
+]
+
+# FLIGHT code overrides on the departures board, by repository name.
+# Without an override the code comes from the project badge (acronym, or the first 4 letters).
+[codes]
+
+[theme.dark]
+bg = "#0A0E17"
+panel = "#0F1522"
+tile = "#151D2E"
+grid = "#1C2740"
+text = "#E8EEF8"
+muted = "#7C8AA5"
+orange = "#FF8A3D"
+teal = "#1FC8B8"
+pink = "#FF3DA8"
+cyan = "#3DE7FF"
+glow = true
+
+[theme.dark.status]
+stable = "#3DFF8B"
+maintained = "#3DA9FF"
+development = "#FFD23D"
+WIP = "#FF8A3D"
+testing = "#FF8A3D"
+experimental = "#C77DFF"
+frozen = "#6FB7FF"
+deprecated = "#FF4D6D"
+archived = "#7C8AA5"
+unknown = "#7C8AA5"
+
+[theme.light]
+bg = "#F7F4EF"
+panel = "#FFFFFF"
+tile = "#EEF1F5"
+grid = "#E2DED6"
+text = "#1A2130"
+muted = "#5E6B80"
+orange = "#C9561A"
+teal = "#0B8478"
+pink = "#C21C72"
+cyan = "#087F9F"
+glow = false
+
+[theme.light.status]
+stable = "#138A46"
+maintained = "#1565C0"
+development = "#9A6D00"
+WIP = "#C2510F"
+testing = "#C2510F"
+experimental = "#7B2CBF"
+frozen = "#3B6EA8"
+deprecated = "#C1121F"
+archived = "#8A96A8"
+unknown = "#8A96A8"

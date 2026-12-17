@@ -60,10 +60,11 @@ VERSION
 
 ### Content:
 
-Single semantic version string:
+Single version string:
 
 ```
 vX.Y.Z
+vX.Y
 ```
 
 Examples:
@@ -72,12 +73,13 @@ Examples:
 v1.0.0
 v0.2.3
 v3.14.1
+v2.0
 ```
 
 Rules:
 
 * Must start with `v`
-* Must follow semantic versioning
+* Must be `vX.Y.Z` or `vX.Y` (`vX` alone is rejected)
 * No additional text allowed
 * One line only
 
@@ -230,18 +232,21 @@ Versioning MUST follow semantic structure:
 
 ```
 vMAJOR.MINOR.PATCH
+vMAJOR.MINOR
 ```
 
 Rules:
 
 * MAJOR → breaking changes
 * MINOR → feature additions (backward compatible)
-* PATCH → fixes only
+* PATCH → fixes only (optional: `vX.Y` means `vX.Y.0`)
 
 Additional constraints:
 
 * Version must always exist if STATUS exists
 * Version must be manually updated (no implicit inference)
+* An empty file counts as missing
+* The profile README lists a repository only when it has both a non-empty STATUS and a non-empty VERSION; the profile lint reports every other deviation without blocking the update
 
 ---
 

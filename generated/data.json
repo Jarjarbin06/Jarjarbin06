@@ -1,0 +1,247 @@
+{
+  "owners": [
+    "Jarjarbin06",
+    "Jarjarbin-Studio",
+    "OnlineTrafficControl"
+  ],
+  "repositories": [
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": "",
+        "STATUS": "",
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "JarBot",
+      "owner": "Jarjarbin-Studio",
+      "pushed_at": "2026-11-25T15:25:08Z",
+      "url": "https://github.com/Jarjarbin-Studio/JarBot"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-JarDiscordEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
+        "VERSION": "v0.4.0"
+      },
+      "language": "Python",
+      "name": "JarDiscordEngine",
+      "owner": "Jarjarbin-Studio",
+      "pushed_at": "2026-11-21T15:07:08Z",
+      "url": "https://github.com/Jarjarbin-Studio/JarDiscordEngine"
+    },
+    {
+      "archived": false,
+      "description": "JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development.",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
+        "VERSION": "v2.0.0"
+      },
+      "language": "Python",
+      "name": "JarEngine",
+      "owner": "Jarjarbin-Studio",
+      "pushed_at": "2026-10-16T12:50:18Z",
+      "url": "https://github.com/Jarjarbin-Studio/JarEngine"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "JarMineSwipe",
+      "owner": "Jarjarbin-Studio",
+      "pushed_at": "2026-10-14T10:05:12Z",
+      "url": "https://github.com/Jarjarbin-Studio/JarMineSwipe"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "JarSnake",
+      "owner": "Jarjarbin-Studio",
+      "pushed_at": "2026-07-16T11:38:05Z",
+      "url": "https://github.com/Jarjarbin-Studio/JarSnake"
+    },
+    {
+      "archived": false,
+      "description": "BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game.",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-BSCP-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-WIP-orange?style=flat-square)",
+        "VERSION": "v1.0.0"
+      },
+      "language": "Python",
+      "name": "BSCP",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-06-12T10:09:22Z",
+      "url": "https://github.com/Jarjarbin06/BSCP"
+    },
+    {
+      "archived": false,
+      "description": "CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. ",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-CGE-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![experimental](https://img.shields.io/badge/architecture-experimental-8E44AD?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
+        "VERSION": "v0.1.1"
+      },
+      "language": "Python",
+      "name": "CLI-Game-Engine",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-06-12T10:08:52Z",
+      "url": "https://github.com/Jarjarbin06/CLI-Game-Engine"
+    },
+    {
+      "archived": false,
+      "description": "Epitech Libs, Tools & Templates",
+      "files": {
+        "BADGES": "![python](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibFlag-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibLList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewCSFML-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewError-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibPrint-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-core](https://img.shields.io/badge/type-core%20system-34495E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibTwoDList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibUtils-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-system](https://img.shields.io/badge/type-system%20utility-5D6D7E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
+        "VERSION": "v1.0.7"
+      },
+      "language": "C",
+      "name": "Epitech_Base",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-07-24T07:45:22Z",
+      "url": "https://github.com/Jarjarbin06/Epitech_Base"
+    },
+    {
+      "archived": false,
+      "description": "Console tools (animation/colored printing/formating/etc)",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "epitech_console",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-01-19T18:55:19Z",
+      "url": "https://github.com/Jarjarbin06/epitech_console"
+    },
+    {
+      "archived": false,
+      "description": "Tool to create and manipulate graphs",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "Graph",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-02-18T11:01:56Z",
+      "url": "https://github.com/Jarjarbin06/Graph"
+    },
+    {
+      "archived": false,
+      "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
+        "VERSION": "v3.6.0\n"
+      },
+      "language": "Python",
+      "name": "Jarbin-C-Coding-Style",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-12-16T15:53:44Z",
+      "url": "https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": "",
+        "STATUS": "",
+        "VERSION": "v0.0.0"
+      },
+      "language": "Python",
+      "name": "Jarbin-GitHub-Template",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-10-01T10:45:32Z",
+      "url": "https://github.com/Jarjarbin06/Jarbin-GitHub-Template"
+    },
+    {
+      "archived": false,
+      "description": "Library containing home made tools/modules by Jarjarbin06",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-Jarbin--ToolKit-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Action-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Config-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Console-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Error-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:JarTest-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Log-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Time-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
+        "VERSION": "v2.0"
+      },
+      "language": "Python",
+      "name": "jarbin-toolkit",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-12-01T11:12:32Z",
+      "url": "https://github.com/Jarjarbin06/jarbin-toolkit"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": "![project](https://img.shields.io/badge/project-JarbinLocalAPI-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)",
+        "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
+        "VERSION": "v0.2.0"
+      },
+      "language": "Python",
+      "name": "JarbinLocalAPI",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-09-14T13:58:20Z",
+      "url": "https://github.com/Jarjarbin06/JarbinLocalAPI"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "JavaScript",
+      "name": "jarjarbin-cloud-flare",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2026-06-26T09:57:22Z",
+      "url": "https://github.com/Jarjarbin06/jarjarbin-cloud-flare"
+    },
+    {
+      "archived": false,
+      "description": "tool to manipulate noise maps",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "map_tool",
+      "owner": "Jarjarbin06",
+      "pushed_at": "2025-11-10T07:26:52Z",
+      "url": "https://github.com/Jarjarbin06/map_tool"
+    },
+    {
+      "archived": false,
+      "description": "",
+      "files": {
+        "BADGES": null,
+        "STATUS": null,
+        "VERSION": null
+      },
+      "language": "Python",
+      "name": "OTCBot",
+      "owner": "OnlineTrafficControl",
+      "pushed_at": "2026-11-12T13:56:32Z",
+      "url": "https://github.com/OnlineTrafficControl/OTCBot"
+    }
+  ]
+}

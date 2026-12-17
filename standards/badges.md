@@ -35,24 +35,44 @@ BADGES
 
 ### Content format:
 
-* Multiple lines allowed
-* Each line = one badge group or category tag
-* Each line MUST be a valid Shields.io badge
+* **One line per component**: a simple project has a single line, a kit has one line per tool
+* A line is a sequence of Shields.io badges written one after the other, with no separator
+* The **first badge of a line names the component**: `project-<name>`
 * No explanations inside file
 
 Example structure:
 
-![badge](https://img.shields.io/badge/<key>-<value>-<color>?style=flat-square)
-
 ```md
-![badge](https://img.shields.io/badge/<key>-<value>-<color>?style=flat-square)
+![project](https://img.shields.io/badge/project-<name>-7c7c7c?style=flat-square)![badge](https://img.shields.io/badge/<key>-<value>-<color>?style=flat-square)...
 ```
 
 Rules:
 
-* Unlimited number of lines (recommended: 1–6)
-* No empty lines inside logical grouping (except separation of groups)
+* Every badge is a static Shields.io badge: `https://img.shields.io/badge/<key>-<value>-<color>`
+* Shields escaping applies: `--` is a dash, `__` an underscore, `_` or `%20` a space
+* The alt text (`![alt]`) is free: tooling reads the badge URL only
+* Empty lines are ignored
 * Must be deterministic and machine-readable
+
+### Kits
+
+A repository with several lines is a **kit**. Two layouts are valid:
+
+* **With a kit line**: one line names the kit itself, and every other line is a tool whose name starts with the kit name and a colon (`jarbin-toolkit`)
+
+  ```md
+  ![project](https://img.shields.io/badge/project-Jarbin--ToolKit-7c7c7c?style=flat-square)...
+  ![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Console-7c7c7c?style=flat-square)...
+  ```
+
+* **Without a kit line**: every line is a tool, and the kit takes its name and description from the repository (`Epitech_Base`)
+
+  ```md
+  ![project](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)...
+  ![project](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)...
+  ```
+
+Detection rule: a line is the kit line when its name, followed by `:`, prefixes the name of every other line.
 
 ---
 
@@ -244,43 +264,36 @@ C-based libraries, system tools, or low-level components.
 
 ## 🔹 4.1 Structure Rules
 
-A repository BADGES file SHOULD follow ordering:
+The badges of a line SHOULD follow this order:
 
-1. Language
-2. Type
-3. Domain
-4. Architecture
-5. Quality
+1. Project (mandatory, always first)
+2. Language
+3. Type
+4. Domain
+5. Architecture
+6. Quality
 
 Example:
 
 ```
-(language)
-(type)
-(domain)
-(architecture)
-(quality)
+(project)(language)(type)(domain)(architecture)(quality)
 ```
 
 ---
 
 ## 🔹 4.2 Example BADGES File (C Library)
 
-![language](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)
-![type](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)
-![domain](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)
-![architecture](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)
-![quality](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)
+```md
+![project](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![language](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![type](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![domain](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![architecture](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![quality](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)
+```
 
 ---
 
 ## 🔹 4.3 Example BADGES File (Python Game Engine)
 
-![language](https://img.shields.io/badge/language-python-3776AB?style=flat-square)
-![type](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)
-![domain](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)
-![architecture](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)
-![quality](https://img.shields.io/badge/quality-lightweight-16A085?style=flat-square)
+```md
+![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![language](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![type](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![domain](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![architecture](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![quality](https://img.shields.io/badge/quality-lightweight-16A085?style=flat-square)
+```
 
 ---
 

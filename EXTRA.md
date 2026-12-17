@@ -30,7 +30,6 @@ It is intentionally separated from the main developer profile to keep technical 
 |----------|--------|
 | Location | Bordeaux Region, France • EPITECH student environment |
 | Education | 🟢 EPITECH PGE Engineering Program |
-| Career | 🟢 Looking for developer opportunities / internships |
 | Personal goals | 🟢 Building technical skills and personal software ecosystems |
 
 ---
