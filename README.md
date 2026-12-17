@@ -62,9 +62,9 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 ## 🔧 Tools
 
 <p align="center">
+<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 <a href="https://github.com/Jarjarbin06/jarjarbin-cloud-flare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarjarbin-cloud-flare-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarjarbin-cloud-flare-light.svg"><img src="assets/cards/jarjarbin-cloud-flare-dark.svg" width="49%" alt="jarjarbin-cloud-flare: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/JarbinLocalAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarbinLocalAPI-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarbinLocalAPI-light.svg"><img src="assets/cards/JarbinLocalAPI-dark.svg" width="49%" alt="JarbinLocalAPI: no description"></picture></a>
-<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 </p>
 
 ## 📡 Traffic
