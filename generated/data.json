@@ -17,7 +17,7 @@
       "language": "Python",
       "name": "JarBot",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-11-25T15:25:08Z",
+      "pushed_at": "2026-12-17T11:28:52Z",
       "url": "https://github.com/Jarjarbin-Studio/JarBot"
     },
     {
@@ -25,14 +25,14 @@
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarDiscordEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
-        "DEPENDS": null,
+        "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Time\njarbin-toolkit:Config\njarbin-toolkit:Log\njarbin-toolkit:Console\n",
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v0.4.0"
       },
       "language": "Python",
       "name": "JarDiscordEngine",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-11-21T15:07:08Z",
+      "pushed_at": "2026-12-17T11:28:56Z",
       "url": "https://github.com/Jarjarbin-Studio/JarDiscordEngine"
     },
     {
@@ -40,44 +40,44 @@
       "description": "JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development.",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
-        "DEPENDS": null,
+        "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Config\njarbin-toolkit:Time\njarbin-toolkit:Log\njarbin-toolkit:Console\n",
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
-        "VERSION": "v2.0.0"
+        "VERSION": "v2.0.1"
       },
       "language": "Python",
       "name": "JarEngine",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-10-16T12:50:18Z",
+      "pushed_at": "2026-12-17T11:28:59Z",
       "url": "https://github.com/Jarjarbin-Studio/JarEngine"
     },
     {
       "archived": false,
       "description": "",
       "files": {
-        "BADGES": null,
-        "DEPENDS": null,
-        "STATUS": null,
-        "VERSION": null
+        "BADGES": "![project](https://img.shields.io/badge/project-JarMineSwipe-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)\n",
+        "DEPENDS": "JarEngine\n",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)\n",
+        "VERSION": "v0.1.1\n"
       },
       "language": "Python",
       "name": "JarMineSwipe",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-10-14T10:05:12Z",
+      "pushed_at": "2026-12-17T11:29:02Z",
       "url": "https://github.com/Jarjarbin-Studio/JarMineSwipe"
     },
     {
       "archived": false,
       "description": "",
       "files": {
-        "BADGES": null,
-        "DEPENDS": null,
-        "STATUS": null,
-        "VERSION": null
+        "BADGES": "![project](https://img.shields.io/badge/project-JarSnake-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)\n",
+        "DEPENDS": "JarEngine\n",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)\n",
+        "VERSION": "v0.1.0\n"
       },
       "language": "Python",
       "name": "JarSnake",
       "owner": "Jarjarbin-Studio",
-      "pushed_at": "2026-07-16T11:38:05Z",
+      "pushed_at": "2026-12-17T11:29:05Z",
       "url": "https://github.com/Jarjarbin-Studio/JarSnake"
     },
     {
@@ -114,7 +114,7 @@
       "archived": false,
       "description": "Epitech Libs, Tools & Templates",
       "files": {
-        "BADGES": "![python](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibFlag-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibLList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewCSFML-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)\n![python](https://img.shields.io/badge/project-LibNewError-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibPrint-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-core](https://img.shields.io/badge/type-core%20system-34495E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibTwoDList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![python](https://img.shields.io/badge/project-LibUtils-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-system](https://img.shields.io/badge/type-system%20utility-5D6D7E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)",
+        "BADGES": "![project](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibFlag-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibLList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibNewCSFML-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)\n![project](https://img.shields.io/badge/project-LibNewError-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibPrint-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-core](https://img.shields.io/badge/type-core%20system-34495E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibTwoDList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibUtils-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-system](https://img.shields.io/badge/type-system%20utility-5D6D7E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)",
         "DEPENDS": null,
         "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)",
         "VERSION": "v1.0.7"
@@ -122,7 +122,7 @@
       "language": "C",
       "name": "Epitech_Base",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-07-24T07:45:22Z",
+      "pushed_at": "2026-12-17T11:28:26Z",
       "url": "https://github.com/Jarjarbin06/Epitech_Base"
     },
     {
@@ -175,14 +175,14 @@
       "description": "",
       "files": {
         "BADGES": "",
-        "DEPENDS": null,
+        "DEPENDS": "",
         "STATUS": "",
         "VERSION": "v0.0.0"
       },
       "language": "Python",
       "name": "Jarbin-GitHub-Template",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-10-01T10:45:32Z",
+      "pushed_at": "2026-12-17T11:29:23Z",
       "url": "https://github.com/Jarjarbin06/Jarbin-GitHub-Template"
     },
     {
@@ -197,7 +197,7 @@
       "language": "Python",
       "name": "jarbin-toolkit",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-01T11:12:32Z",
+      "pushed_at": "2026-12-17T11:29:06Z",
       "url": "https://github.com/Jarjarbin06/jarbin-toolkit"
     },
     {
@@ -205,29 +205,29 @@
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarbinLocalAPI-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)",
-        "DEPENDS": null,
+        "DEPENDS": "jarbin-toolkit:Config\njarbin-toolkit:Error\njarbin-toolkit:Log\njarbin-toolkit:Action\njarbin-toolkit:Time\njarbin-toolkit:Console\njarbin-toolkit:JarTest\n",
         "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
         "VERSION": "v0.2.0"
       },
       "language": "Python",
       "name": "JarbinLocalAPI",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-09-14T13:58:20Z",
+      "pushed_at": "2026-12-17T11:28:47Z",
       "url": "https://github.com/Jarjarbin06/JarbinLocalAPI"
     },
     {
       "archived": false,
       "description": "",
       "files": {
-        "BADGES": null,
+        "BADGES": "![project](https://img.shields.io/badge/project-Portfolio-7c7c7c?style=flat-square)![javascript](https://img.shields.io/badge/language-javascript-F7DF1E?style=flat-square)\n",
         "DEPENDS": null,
-        "STATUS": null,
-        "VERSION": null
+        "STATUS": "![status](https://img.shields.io/badge/status-maintained-blue?style=flat-square)\n",
+        "VERSION": "v1.0.0\n"
       },
       "language": "JavaScript",
       "name": "jarjarbin-cloud-flare",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-06-26T09:57:22Z",
+      "pushed_at": "2026-12-17T11:29:11Z",
       "url": "https://github.com/Jarjarbin06/jarjarbin-cloud-flare"
     },
     {
@@ -257,7 +257,7 @@
       "language": "Python",
       "name": "OTCBot",
       "owner": "OnlineTrafficControl",
-      "pushed_at": "2026-11-12T13:56:32Z",
+      "pushed_at": "2026-12-17T11:29:08Z",
       "url": "https://github.com/OnlineTrafficControl/OTCBot"
     }
   ]

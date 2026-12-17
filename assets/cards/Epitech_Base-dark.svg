@@ -17,7 +17,7 @@
 <rect x="36" y="18" width="64" height="26" rx="4" fill="#151D2E"/><line x1="36" y1="31.0" x2="100" y2="31.0" stroke="#0A0E17" stroke-opacity="0.7"/>
 <text x="68" y="36" text-anchor="middle" font-size="13" font-weight="700" letter-spacing="1" fill="#3DE7FF">EB</text>
 <text x="114" y="37" font-size="17" font-weight="700" fill="#E8EEF8">Epitech_Base</text>
-<text x="114" y="58" font-size="10" letter-spacing="1" fill="#7C8AA5">REV v1.0.7 · GATE C · 24 JUL 26</text>
+<text x="114" y="58" font-size="10" letter-spacing="1" fill="#7C8AA5">REV v1.0.7 · GATE C · 17 DEC 26</text>
 <circle cx="855.2" cy="32" r="8.5" fill="#FFD23D" opacity="0.28" filter="url(#glow)"><animate attributeName="opacity" values="0.28;0.04;0.28" dur="2s" repeatCount="indefinite"/></circle><circle cx="855.2" cy="32" r="4.5" fill="#FFD23D"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
 <text x="926" y="36" text-anchor="end" font-size="11" font-weight="700" letter-spacing="1" fill="#FFD23D">BOARDING</text>
 <line x1="36" y1="72" x2="926" y2="72" stroke="#1C2740"/>

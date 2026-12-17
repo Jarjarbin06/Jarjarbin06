@@ -51,8 +51,10 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 ## 🎮 Games & Engines
 
 <p align="center">
-<a href="https://github.com/Jarjarbin-Studio/JarDiscordEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarDiscordEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarDiscordEngine-light.svg"><img src="assets/cards/JarDiscordEngine-dark.svg" width="49%" alt="JarDiscordEngine: no description"></picture></a>
+<a href="https://github.com/Jarjarbin-Studio/JarSnake"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarSnake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarSnake-light.svg"><img src="assets/cards/JarSnake-dark.svg" width="49%" alt="JarSnake: no description"></picture></a>
+<a href="https://github.com/Jarjarbin-Studio/JarMineSwipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarMineSwipe-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarMineSwipe-light.svg"><img src="assets/cards/JarMineSwipe-dark.svg" width="49%" alt="JarMineSwipe: no description"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarEngine-light.svg"><img src="assets/cards/JarEngine-dark.svg" width="49%" alt="JarEngine: JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development."></picture></a>
+<a href="https://github.com/Jarjarbin-Studio/JarDiscordEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarDiscordEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarDiscordEngine-light.svg"><img src="assets/cards/JarDiscordEngine-dark.svg" width="49%" alt="JarDiscordEngine: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/BSCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/BSCP-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/BSCP-light.svg"><img src="assets/cards/BSCP-dark.svg" width="49%" alt="BSCP: BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game."></picture></a>
 <a href="https://github.com/Jarjarbin06/CLI-Game-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/CLI-Game-Engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/CLI-Game-Engine-light.svg"><img src="assets/cards/CLI-Game-Engine-dark.svg" width="49%" alt="CLI-Game-Engine: CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. "></picture></a>
 </p>
@@ -60,8 +62,9 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
 ## 🔧 Tools
 
 <p align="center">
-<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
+<a href="https://github.com/Jarjarbin06/jarjarbin-cloud-flare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarjarbin-cloud-flare-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarjarbin-cloud-flare-light.svg"><img src="assets/cards/jarjarbin-cloud-flare-dark.svg" width="49%" alt="jarjarbin-cloud-flare: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/JarbinLocalAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarbinLocalAPI-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarbinLocalAPI-light.svg"><img src="assets/cards/JarbinLocalAPI-dark.svg" width="49%" alt="JarbinLocalAPI: no description"></picture></a>
+<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 </p>
 
 ## 📡 Traffic
@@ -72,6 +75,9 @@ Only repositories with both `STATUS` and `VERSION` are listed. `×N` marks a kit
   <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
 </picture>
 
+## 🗺️ Ecosystem
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg"><img src="assets/ecosystem-dark.svg" width="100%" alt="Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"></picture>
 
 
 ## ✈️ Off-duty
