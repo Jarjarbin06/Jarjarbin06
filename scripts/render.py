@@ -10,7 +10,6 @@ Usage: python3 scripts/render.py   (no network: run scripts/fetch.py first to re
 
 from __future__ import annotations
 
-import html
 import json
 import os
 import sys
@@ -23,7 +22,9 @@ from board import board_svg
 from briefing import briefing_svg
 from cards import card_or_rack
 from ecosystem import ecosystem_svg
+from extra import extra_markdown, extra_panels
 from files import write_if_changed
+from markup import picture
 from offduty import offduty_svg
 from projects import SECTIONS, Project, by_last_push, load_projects, section_of
 from radar import radar_svg
@@ -38,20 +39,15 @@ ASSETS = ROOT / "assets"
 CARDS = ASSETS / "cards"
 SECTION_STRIPS = ASSETS / "sections"
 LINK_BUTTONS = ASSETS / "links"
+EXTRA_CONFIG = ROOT / "extra.toml"
+EXTRA = ROOT / "EXTRA.md"
+EXTRA_ASSETS = ASSETS / "extra"
 MODES = ("dark", "light")
 
 
 # ---------------------------------------------------------------------------
 # README
 # ---------------------------------------------------------------------------
-
-def picture(path: str, alt: str, width: str) -> str:
-    """<picture> switching between the -dark and -light variants of an asset."""
-    alt = html.escape(alt, quote=True)
-    return (f'<picture><source media="(prefers-color-scheme: dark)" srcset="{path}-dark.svg">'
-            f'<source media="(prefers-color-scheme: light)" srcset="{path}-light.svg">'
-            f'<img src="{path}-dark.svg" width="{width}" alt="{alt}"></picture>')
-
 
 def section_groups(projects: list[Project], overrides: dict) -> list[tuple[str, str, list[Project], str]]:
     """(key, title, members, counts) for every non-empty README section, in order."""
@@ -210,6 +206,12 @@ def main(today: date | None = None) -> int:
         print(f"warning: README_template.md has no <!-- GENERATED:{marker} --> marker", file=sys.stderr)
     if write_if_changed(README, readme):
         changed.append(README)
+
+    if EXTRA_CONFIG.exists():
+        extra = tomllib.loads(EXTRA_CONFIG.read_text(encoding="utf-8"))
+        changed += sync_cards(extra_panels(config, extra), EXTRA_ASSETS)
+        if write_if_changed(EXTRA, extra_markdown(extra)):
+            changed.append(EXTRA)
 
     text, markdown = lint(projects, depends_issues)
     print(text)

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="346" viewBox="0 0 960 346" role="img" aria-labelledby="title">
+<title id="title">Life: current situation and interests</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9521A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#176A9C"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="346" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="346" fill="#F7F4EF"/>
+<rect width="960" height="346" fill="url(#grid)"/>
+<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#A9521A">LIFE</text>
+<text x="30" y="64" font-size="11" letter-spacing="3" fill="#176A9C">CURRENT SITUATION · INTERESTS</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#C21C72"></text>
+<text x="932" y="64" text-anchor="end" font-size="10" letter-spacing="2" fill="#5E6B80"></text>
+<rect x="24" y="74" width="912" height="2" rx="1" fill="url(#neon)"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.50s" fill="freeze"/><rect x="24" y="102" width="120" height="28" rx="4" fill="#EEF1F5"/><line x1="24" y1="116.0" x2="144" y2="116.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="84" y="120" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.5" fill="#176A9C">LOCATION</text><text class="sans" x="160.0" y="121.0" font-size="14" fill="#1A2130">Bordeaux region, France · EPITECH student environment</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.138;1" dur="0.58s" fill="freeze"/><rect x="24" y="140" width="120" height="28" rx="4" fill="#EEF1F5"/><line x1="24" y1="154.0" x2="144" y2="154.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="84" y="158" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.5" fill="#176A9C">EDUCATION</text><text class="sans" x="160.0" y="159.0" font-size="14" fill="#1A2130">EPITECH PGE engineering program</text><circle cx="883.0" cy="154" r="4" fill="#138A46"></circle><text x="936" y="157.5" text-anchor="end" font-size="10" font-weight="700" letter-spacing="1" fill="#138A46">ACTIVE</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.242;1" dur="0.66s" fill="freeze"/><rect x="24" y="178" width="120" height="28" rx="4" fill="#EEF1F5"/><line x1="24" y1="192.0" x2="144" y2="192.0" stroke="#F7F4EF" stroke-opacity="0.7"/><text x="84" y="196" text-anchor="middle" font-size="10" font-weight="700" letter-spacing="1.5" fill="#176A9C">GOALS</text><text class="sans" x="160.0" y="197.0" font-size="14" fill="#1A2130">Building technical skills and personal software ecosystems</text><circle cx="883.0" cy="192" r="4" fill="#138A46"></circle><text x="936" y="195.5" text-anchor="end" font-size="10" font-weight="700" letter-spacing="1" fill="#138A46">ACTIVE</text></g>
+<text x="24" y="234" font-size="10" font-weight="700" letter-spacing="2" fill="#176A9C">INTERESTS</text><line x1="106.0" y1="230.5" x2="936" y2="230.5" stroke="#E2DED6"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.50s" fill="freeze"/><rect x="24.0" y="248" width="219.0" height="76" rx="6" fill="#EEF1F5"/><rect x="24.0" y="260" width="3" height="18" rx="1.5" fill="#A9521A"/><text x="38.0" y="274.0" font-size="13" font-weight="700" fill="#1A2130">AVIATION</text>
+<text class="sans" x="38.0" y="296.0" font-size="12" fill="#5E6B80">Flight simulation, aircraft</text>
+<text class="sans" x="38.0" y="312.0" font-size="12" fill="#5E6B80">systems</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.138;1" dur="0.58s" fill="freeze"/><rect x="255.0" y="248" width="219.0" height="76" rx="6" fill="#EEF1F5"/><rect x="255.0" y="260" width="3" height="18" rx="1.5" fill="#A9521A"/><text x="269.0" y="274.0" font-size="13" font-weight="700" fill="#1A2130">TRANSPORT</text>
+<text class="sans" x="269.0" y="296.0" font-size="12" fill="#5E6B80">Truck simulation, logistics</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.242;1" dur="0.66s" fill="freeze"/><rect x="486.0" y="248" width="219.0" height="76" rx="6" fill="#EEF1F5"/><rect x="486.0" y="260" width="3" height="18" rx="1.5" fill="#A9521A"/><text x="500.0" y="274.0" font-size="13" font-weight="700" fill="#1A2130">ENGINEERING</text>
+<text class="sans" x="500.0" y="296.0" font-size="12" fill="#5E6B80">Software architecture,</text>
+<text class="sans" x="500.0" y="312.0" font-size="12" fill="#5E6B80">systems</text>
+</g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.324;1" dur="0.74s" fill="freeze"/><rect x="717.0" y="248" width="219.0" height="76" rx="6" fill="#EEF1F5"/><rect x="717.0" y="260" width="3" height="18" rx="1.5" fill="#A9521A"/><text x="731.0" y="274.0" font-size="13" font-weight="700" fill="#1A2130">GAMING</text>
+<text class="sans" x="731.0" y="296.0" font-size="12" fill="#5E6B80">Simulation, management,</text>
+<text class="sans" x="731.0" y="312.0" font-size="12" fill="#5E6B80">tactical games</text>
+</g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="345" rx="16" fill="none" stroke="#E2DED6"/>
+</svg>

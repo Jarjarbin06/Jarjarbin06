@@ -1,0 +1,149 @@
+# Content of the personal dashboard (EXTRA.md), rendered as SVG panels by scripts/render.py.
+# status, everywhere: active, occasional, paused or archived (the LED); `label` overrides the text shown next to it.
+
+# Lists first: in TOML, keys written after a [table] header belong to that table.
+
+# score: 0 to 4, fills the gauge (Beginner 1, Intermediate 2, Intermediate / Advanced 2.5, Advanced 3)
+skills = [
+  { name = "C", level = "Advanced", score = 3, usage = "Systems programming" },
+  { name = "Python", level = "Advanced", score = 3, usage = "Tooling and automation" },
+  { name = "Linux", level = "Advanced", score = 3, usage = "Development environment" },
+  { name = "Git", level = "Intermediate / Advanced", score = 2.5, usage = "Project management" },
+  { name = "SQL", level = "Beginner", score = 1, usage = "Data projects" },
+  { name = "Web", level = "Beginner", score = 1, usage = "Portfolio" },
+]
+learning = [
+  { name = "C Programming", level = "Advanced", score = 3, usage = "EPITECH projects, personal libraries" },
+  { name = "Python", level = "Advanced", score = 3, usage = "Tooling, automation, applications" },
+  { name = "System Programming", level = "Intermediate / Advanced", score = 2.5, usage = "C projects and Linux development" },
+  { name = "Software Architecture", level = "Improving", score = 1.5, usage = "Personal ecosystems" },
+  { name = "Web Development", level = "Intermediate", score = 2, usage = "Portfolio and projects" },
+]
+
+focus = [
+  { area = "Development", text = "Improving C architecture and tooling" },
+  { area = "Projects", text = "Expanding the Jarbin ecosystem" },
+  { area = "Gaming", text = "Flight and truck simulation" },
+  { area = "Learning", text = "Software engineering concepts" },
+]
+
+projects = [
+  { group = "Software", name = "Epitech Base", type = "C libraries", status = "active" },
+  { group = "Software", name = "Jarbin C Coding Style", type = "Developer tooling", status = "active" },
+  { group = "Software", name = "Jarbin-ToolKit", type = "Python library", status = "active" },
+  { group = "Software", name = "IDF Browser", type = "Multimedia application", status = "occasional", label = "Development (private)" },
+  { group = "Game development", name = "Jarbin-Studio", type = "Game development organization", status = "active" },
+  { group = "Game development", name = "JarEngine", type = "Game engine", status = "occasional", label = "Development" },
+  { group = "Experiments", name = "Python calculator / parser", type = "Tooling", status = "occasional", label = "Experimental" },
+  { group = "Experiments", name = "Scratch projects", type = "Game development", status = "occasional", label = "Experimental" },
+  { group = "Experiments", name = "Pygame prototypes", type = "Game development", status = "occasional", label = "Experimental" },
+]
+
+communities = [
+  { kind = "YouTube community", name = "Jarjarbin's Café", role = "Owner / President", status = "active" },
+  { kind = "Chernarus RP airline", name = "ChernAir", role = "Director of Community Engagement", status = "active" },
+  { kind = "Online ATC", name = "OTC", role = "Co-Founder", status = "active" },
+  { kind = "Online ATC", name = "MSFS ATC Online", role = "Owner / President", status = "archived" },
+  { kind = "French RP trucking company", name = "KILOMAX", role = "Driver", status = "active" },
+]
+
+games = [
+  { name = "Microsoft Flight Simulator 2020", status = "occasional", progress = "—", last = "2026", notes = "Aviation simulation, flights and exploration" },
+  { name = "Microsoft Flight Simulator 2024", status = "occasional", progress = "—", last = "2026", notes = "Aviation simulation, flights and exploration" },
+  { name = "Euro Truck Simulator 2", status = "active", progress = "Ongoing", last = "2026", notes = "Truck simulation, using Trucky tracking" },
+  { name = "Planet Coaster 2", status = "paused", progress = "—", last = "2026", notes = "Theme park management" },
+  { name = "Rainbow Six Siege / Mobile", status = "active", progress = "Ongoing", last = "2026", notes = "Tactical / realistic FPS" },
+  { name = "Forza Horizon 6", status = "occasional", progress = "Ongoing", last = "2025", notes = "Open-world racing" },
+]
+
+setup = [
+  { group = "Machines", name = "Gaming laptop", detail = "MSI Katana · Windows", status = "active", label = "Main gaming" },
+  { group = "Machines", name = "Development laptop", detail = "ASUS Vivobook · Fedora Linux", status = "active", label = "Development" },
+  { group = "Operating systems", name = "Fedora Linux", detail = "Development, programming, daily usage", status = "active" },
+  { group = "Operating systems", name = "Windows", detail = "Gaming and compatibility", status = "active" },
+  { group = "Simulation hardware", name = "HOTAS", detail = "Turtle Beach · MSFS 2020/2024", status = "active" },
+  { group = "Simulation hardware", name = "Racing wheel", detail = "Thrustmaster · ETS2, Forza Horizon 5, F1 19/20", status = "occasional" },
+  { group = "Simulation hardware", name = "Yoke", detail = "Turtle Beach · MSFS 2020/2024", status = "occasional" },
+  { group = "Peripherals", name = "Mouse", detail = "UGreen", status = "active" },
+  { group = "Peripherals", name = "Mouse", detail = "GLab", status = "active" },
+  { group = "Peripherals", name = "Keyboard", detail = "GLab", status = "active" },
+  { group = "Peripherals", name = "Graphing calculator", detail = "TI-83 Premium CE Python Edition", status = "occasional", label = "Advanced maths" },
+]
+
+stats = [
+  { label = "Programming", value = "Since 2018" },
+  { label = "Main languages", value = "C, Python" },
+  { label = "Education", value = "EPITECH PGE" },
+  { label = "Environment", value = "Linux" },
+  { label = "Organization", value = "Jarbin-Studio" },
+]
+timeline = [
+  { year = "2018", event = "Started programming" },
+  { year = "2025", event = "Joined EPITECH" },
+  { year = "2026", event = "Developing personal software ecosystems" },
+]
+
+achievements = [
+  { name = "Completed EPITECH Tek1", date = "2026", category = "Education" },
+  { name = "Created first reusable C libraries", date = "2026", category = "Development" },
+  { name = "Built personal GitHub ecosystem", date = "2026", category = "Open-source" },
+  { name = "Created JarEngine foundation", date = "2026", category = "Game development" },
+  { name = "Managed online communities", date = "2026", category = "Community" },
+]
+
+# Live images served by other sites: they stay plain images below the panels.
+feeds = [
+  { title = "GitHub contribution stats", image = "https://streak-stats.demolab.com/?user=Jarjarbin06", link = "https://github.com/Jarjarbin06" },
+  { title = "Wakapi coding activity", image = "https://wakapi.dev/api/compat/shields/v1/Jarjarbin06/month" },
+  { title = "Wakapi languages", image = "https://wakapi.dev/api/compat/shields/v1/Jarjarbin06/all-time/languages" },
+  { title = "Trucky VTC Hub profile", image = "https://e.truckyapp.com/user/279327/badge", link = "https://hub.truckyapp.com/user/279327" },
+  { title = "Portfolio status", image = "https://img.shields.io/website?url=https%3A%2F%2Fnathanamaraggi.pages.dev", link = "https://nathanamaraggi.pages.dev" },
+]
+
+[page]
+title = "Personal Dashboard"
+subtitle = "Off-duty log · Jarjarbin06"
+about = "Non-professional information, personal statistics, hobbies and status trackers, kept apart from the developer profile."
+
+# Palette of this page: the orange of the profile picture as primary color, the robe blue as secondary.
+# Keys not listed here come from the main profile theme (profile.toml).
+[theme.dark]
+orange = "#E89241"
+teal = "#3AA7E4"
+cyan = "#5EC6EF"
+
+[theme.light]
+orange = "#A9521A"
+teal = "#176A9C"
+cyan = "#176A9C"
+
+[life]
+situation = [
+  { topic = "LOCATION", text = "Bordeaux region, France · EPITECH student environment" },
+  { topic = "EDUCATION", text = "EPITECH PGE engineering program", status = "active" },
+  { topic = "GOALS", text = "Building technical skills and personal software ecosystems", status = "active" },
+]
+interests = [
+  { name = "Aviation", topics = "Flight simulation, aircraft systems" },
+  { name = "Transport", topics = "Truck simulation, logistics" },
+  { name = "Engineering", topics = "Software architecture, systems" },
+  { name = "Gaming", topics = "Simulation, management, tactical games" },
+]
+
+[goals]
+short = [
+  "Improve software engineering skills",
+  "Continue developing personal tools and libraries",
+  "Gain professional developer experience",
+  "Improve Linux and system-level development knowledge",
+]
+medium = [
+  "Build a stronger developer portfolio",
+  "Expand reusable software ecosystems",
+  "Improve architecture and project management skills",
+]
+long = [
+  "Become a software engineer specialized in structured systems",
+  "Create large-scale modular software projects",
+  "Continue developing technical expertise",
+]

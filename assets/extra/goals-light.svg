@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="329" viewBox="0 0 960 329" role="img" aria-labelledby="title">
+<title id="title">Goals: short, medium and long term</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#E2DED6" stroke-width="1" opacity="0.8"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#A9521A"/><stop offset="0.5" stop-color="#C21C72"/><stop offset="1" stop-color="#176A9C"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="329" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="329" fill="#F7F4EF"/>
+<rect width="960" height="329" fill="url(#grid)"/>
+<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#A9521A">GOALS</text>
+<text x="30" y="64" font-size="11" letter-spacing="3" fill="#176A9C">FLIGHT PLAN · SHORT, MEDIUM AND LONG TERM</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#C21C72"></text>
+<text x="932" y="64" text-anchor="end" font-size="10" letter-spacing="2" fill="#5E6B80"></text>
+<rect x="24" y="74" width="912" height="2" rx="1" fill="url(#neon)"/>
+<rect x="24.0" y="100" width="296.0" height="26" rx="4" fill="#EEF1F5"/><text x="36.0" y="117" font-size="11" font-weight="700" letter-spacing="2" fill="#A9521A">SHORT TERM</text>
+<line x1="34.0" y1="146" x2="34.0" y2="267" stroke="#176A9C" stroke-opacity="0.4" stroke-width="2"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.50s" fill="freeze"/><circle cx="34.0" cy="146" r="4.5" fill="#176A9C"/><text class="sans" x="50.0" y="150.0" font-size="13" fill="#1A2130">Improve software engineering skills</text><circle cx="34.0" cy="175" r="4.5" fill="#176A9C"/><text class="sans" x="50.0" y="179.0" font-size="13" fill="#1A2130">Continue developing personal tools</text><text class="sans" x="50.0" y="196.0" font-size="13" fill="#1A2130">and libraries</text><circle cx="34.0" cy="221" r="4.5" fill="#176A9C"/><text class="sans" x="50.0" y="225.0" font-size="13" fill="#1A2130">Gain professional developer</text><text class="sans" x="50.0" y="242.0" font-size="13" fill="#1A2130">experience</text><circle cx="34.0" cy="267" r="4.5" fill="#176A9C"/><text class="sans" x="50.0" y="271.0" font-size="13" fill="#1A2130">Improve Linux and system-level</text><text class="sans" x="50.0" y="288.0" font-size="13" fill="#1A2130">development knowledge</text></g>
+<rect x="332.0" y="100" width="296.0" height="26" rx="4" fill="#EEF1F5"/><text x="344.0" y="117" font-size="11" font-weight="700" letter-spacing="2" fill="#A9521A">MEDIUM TERM</text>
+<line x1="342.0" y1="146" x2="342.0" y2="204" stroke="#176A9C" stroke-opacity="0.4" stroke-width="2"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.231;1" dur="0.65s" fill="freeze"/><circle cx="342.0" cy="146" r="4.5" fill="#176A9C"/><text class="sans" x="358.0" y="150.0" font-size="13" fill="#1A2130">Build a stronger developer portfolio</text><circle cx="342.0" cy="175" r="4.5" fill="#176A9C"/><text class="sans" x="358.0" y="179.0" font-size="13" fill="#1A2130">Expand reusable software ecosystems</text><circle cx="342.0" cy="204" r="4.5" fill="#176A9C"/><text class="sans" x="358.0" y="208.0" font-size="13" fill="#1A2130">Improve architecture and project</text><text class="sans" x="358.0" y="225.0" font-size="13" fill="#1A2130">management skills</text></g>
+<rect x="640.0" y="100" width="296.0" height="26" rx="4" fill="#EEF1F5"/><text x="652.0" y="117" font-size="11" font-weight="700" letter-spacing="2" fill="#A9521A">LONG TERM</text>
+<line x1="650.0" y1="146" x2="650.0" y2="238" stroke="#176A9C" stroke-opacity="0.4" stroke-width="2"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.375;1" dur="0.80s" fill="freeze"/><circle cx="650.0" cy="146" r="4.5" fill="#176A9C"/><text class="sans" x="666.0" y="150.0" font-size="13" fill="#1A2130">Become a software engineer</text><text class="sans" x="666.0" y="167.0" font-size="13" fill="#1A2130">specialized in structured systems</text><circle cx="650.0" cy="192" r="4.5" fill="#176A9C"/><text class="sans" x="666.0" y="196.0" font-size="13" fill="#1A2130">Create large-scale modular software</text><text class="sans" x="666.0" y="213.0" font-size="13" fill="#1A2130">projects</text><circle cx="650.0" cy="238" r="4.5" fill="#176A9C"/><text class="sans" x="666.0" y="242.0" font-size="13" fill="#1A2130">Continue developing technical</text><text class="sans" x="666.0" y="259.0" font-size="13" fill="#1A2130">expertise</text></g>
+</g>
+<rect x="0.5" y="0.5" width="959" height="328" rx="16" fill="none" stroke="#E2DED6"/>
+</svg>

@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="328" viewBox="0 0 960 328" role="img" aria-labelledby="title">
+<title id="title">Logbook: statistics and timeline</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E89241"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#5EC6EF"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="328" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="328" fill="#0A0E17"/>
+<rect width="960" height="328" fill="url(#grid)"/>
+<rect width="960" height="328" fill="url(#scan)"/>
+<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#E89241" filter="url(#glow)">LOGBOOK</text>
+<text x="30" y="64" font-size="11" letter-spacing="3" fill="#3AA7E4">STATISTICS · TIMELINE</text>
+<text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#FF3DA8"></text>
+<text x="932" y="64" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5"></text>
+<rect x="24" y="74" width="912" height="2" rx="1" fill="url(#neon)" filter="url(#glow)"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.000;1" dur="0.50s" fill="freeze"/><rect x="24.0" y="100" width="172.8" height="64" rx="6" fill="#151D2E"/><text x="38.0" y="122" font-size="9" letter-spacing="2" fill="#7C8AA5">PROGRAMMING</text><text x="38.0" y="148.0" font-size="15" font-weight="700" fill="#5EC6EF">Since 2018</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.138;1" dur="0.58s" fill="freeze"/><rect x="208.8" y="100" width="172.8" height="64" rx="6" fill="#151D2E"/><text x="222.8" y="122" font-size="9" letter-spacing="2" fill="#7C8AA5">MAIN LANGUAGES</text><text x="222.8" y="148.0" font-size="15" font-weight="700" fill="#5EC6EF">C, Python</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.242;1" dur="0.66s" fill="freeze"/><rect x="393.6" y="100" width="172.8" height="64" rx="6" fill="#151D2E"/><text x="407.6" y="122" font-size="9" letter-spacing="2" fill="#7C8AA5">EDUCATION</text><text x="407.6" y="148.0" font-size="15" font-weight="700" fill="#5EC6EF">EPITECH PGE</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.324;1" dur="0.74s" fill="freeze"/><rect x="578.4" y="100" width="172.8" height="64" rx="6" fill="#151D2E"/><text x="592.4" y="122" font-size="9" letter-spacing="2" fill="#7C8AA5">ENVIRONMENT</text><text x="592.4" y="148.0" font-size="15" font-weight="700" fill="#5EC6EF">Linux</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.390;1" dur="0.82s" fill="freeze"/><rect x="763.2" y="100" width="172.8" height="64" rx="6" fill="#151D2E"/><text x="777.2" y="122" font-size="9" letter-spacing="2" fill="#7C8AA5">ORGANIZATION</text><text x="777.2" y="148.0" font-size="15" font-weight="700" fill="#5EC6EF">Jarbin-Studio</text></g>
+<text x="24" y="200" font-size="10" font-weight="700" letter-spacing="2" fill="#3AA7E4">TIMELINE</text><line x1="98.0" y1="196.5" x2="936" y2="196.5" stroke="#1C2740"/>
+<line x1="170.0" y1="250" x2="480.0" y2="250" stroke="#E89241" stroke-width="3"/>
+<line x1="480.0" y1="250" x2="790.0" y2="250" stroke="#E89241" stroke-width="3"/>
+<circle cx="170.0" cy="250" r="7" fill="#E89241"/>
+<text x="170.0" y="232" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="1" fill="#E89241">2018</text>
+<text class="sans" x="170.0" y="280.0" font-size="12" text-anchor="middle" fill="#E8EEF8">Started programming</text>
+<circle cx="480.0" cy="250" r="7" fill="#E89241"/>
+<text x="480.0" y="232" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="1" fill="#E89241">2025</text>
+<text class="sans" x="480.0" y="280.0" font-size="12" text-anchor="middle" fill="#E8EEF8">Joined EPITECH</text>
+<circle cx="790.0" cy="250" r="13" fill="#E89241" opacity="0.25" filter="url(#glow)"><animate attributeName="r" values="11;15;11" dur="1.8s" repeatCount="indefinite"/></circle><circle cx="790.0" cy="250" r="8" fill="#E89241"/><path d="M7 0L1 2L-2 8L-4 8L-2 2L-6 1.5L-7.5 4L-9 4L-8 0L-9 -4L-7.5 -4L-6 -1.5L-2 -2L-4 -8L-2 -8L1 -2Z" transform="translate(790.0 250) scale(0.75)" fill="#0A0E17"/>
+<text x="790.0" y="232" text-anchor="middle" font-size="13" font-weight="800" letter-spacing="1" fill="#E89241">2026</text>
+<text class="sans" x="790.0" y="280.0" font-size="12" text-anchor="middle" fill="#E8EEF8">Developing personal software</text>
+<text class="sans" x="790.0" y="296.0" font-size="12" text-anchor="middle" fill="#E8EEF8">ecosystems</text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="327" rx="16" fill="none" stroke="#1C2740"/>
+</svg>

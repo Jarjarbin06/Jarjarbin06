@@ -6,6 +6,7 @@ on:
       - main
     paths:
       - "profile.toml"
+      - "extra.toml"
       - "README_template.md"
       - "scripts/**"
       - "tests/**"
@@ -58,13 +59,13 @@ jobs:
       - name: Commit the changes
         run: |
           set -euo pipefail
-          if [ -z "$(git status --porcelain -- README.md assets generated)" ]; then
+          if [ -z "$(git status --porcelain -- README.md EXTRA.md assets generated)" ]; then
             echo "Profile unchanged"
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898283+github-actions[bot]@users.noreply.github.com"
-          git add README.md assets generated
+          git add README.md EXTRA.md assets generated
           git commit -q -m "chore(profile): sync assets"
           git pull -q --rebase origin "$GITHUB_REF_NAME"
           git push -q origin "HEAD:$GITHUB_REF_NAME"
