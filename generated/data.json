@@ -249,15 +249,15 @@
       "archived": false,
       "description": "",
       "files": {
-        "BADGES": null,
-        "DEPENDS": null,
-        "STATUS": null,
-        "VERSION": null
+        "BADGES": "![project](https://img.shields.io/badge/project-OTCBot-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n",
+        "DEPENDS": "JarDiscordEngine\n",
+        "STATUS": "![status](https://img.shields.io/badge/status-development-yellow?style=flat-square)\n",
+        "VERSION": "v2.0.0\n"
       },
       "language": "Python",
       "name": "OTCBot",
       "owner": "OnlineTrafficControl",
-      "pushed_at": "2026-12-17T12:12:14Z",
+      "pushed_at": "2026-12-17T12:13:17Z",
       "url": "https://github.com/OnlineTrafficControl/OTCBot"
     }
   ]
