@@ -19,9 +19,9 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/kits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/kits-light.svg"><img src="assets/sections/kits-dark.svg" width="100%" alt="Kits: 3 kits · 17 tools"></picture>
+<a href="https://github.com/Jarjarbin06/Epitech_Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Epitech_Base-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Epitech_Base-light.svg"><img src="assets/cards/Epitech_Base-dark.svg" width="100%" alt="Epitech_Base: Epitech Libs, Tools &amp; Templates"></picture></a>
 <a href="https://github.com/Jarjarbin06/jarbin-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarbin-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarbin-toolkit-light.svg"><img src="assets/cards/jarbin-toolkit-dark.svg" width="100%" alt="jarbin-toolkit: Library containing home made tools/modules by Jarjarbin06"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarBot-light.svg"><img src="assets/cards/JarBot-dark.svg" width="100%" alt="JarBot: no description"></picture></a>
-<a href="https://github.com/Jarjarbin06/Epitech_Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Epitech_Base-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Epitech_Base-light.svg"><img src="assets/cards/Epitech_Base-dark.svg" width="100%" alt="Epitech_Base: Epitech Libs, Tools &amp; Templates"></picture></a>
 </p>
 
 <p align="center">
@@ -36,10 +36,10 @@
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/tools-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/tools-light.svg"><img src="assets/sections/tools-dark.svg" width="100%" alt="Tools: 4 projects"></picture>
-<a href="https://github.com/OnlineTrafficControl/OTCBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/OTCBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/OTCBot-light.svg"><img src="assets/cards/OTCBot-dark.svg" width="49%" alt="OTCBot: no description"></picture></a>
-<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 <a href="https://github.com/Jarjarbin06/jarjarbin-cloud-flare"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarjarbin-cloud-flare-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarjarbin-cloud-flare-light.svg"><img src="assets/cards/jarjarbin-cloud-flare-dark.svg" width="49%" alt="jarjarbin-cloud-flare: no description"></picture></a>
 <a href="https://github.com/Jarjarbin06/JarbinLocalAPI"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarbinLocalAPI-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarbinLocalAPI-light.svg"><img src="assets/cards/JarbinLocalAPI-dark.svg" width="49%" alt="JarbinLocalAPI: no description"></picture></a>
+<a href="https://github.com/OnlineTrafficControl/OTCBot"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/OTCBot-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/OTCBot-light.svg"><img src="assets/cards/OTCBot-dark.svg" width="49%" alt="OTCBot: no description"></picture></a>
+<a href="https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Jarbin-C-Coding-Style-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Jarbin-C-Coding-Style-light.svg"><img src="assets/cards/Jarbin-C-Coding-Style-dark.svg" width="49%" alt="Jarbin-C-Coding-Style: Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)"></picture></a>
 </p>
 
 <picture>
