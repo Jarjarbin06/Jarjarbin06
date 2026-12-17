@@ -9,7 +9,8 @@ on:
     secrets:
       token:
         description: Fine-grained token limited to Jarjarbin06/Jarjarbin06, with Contents read and write
-        required: true
+        # Optional: without it the job only leaves a notice, and the daily run picks the change up
+        required: false
 
 permissions: {}
 
@@ -25,6 +26,10 @@ jobs:
           SOURCE: ${{ github.repository }}
         run: |
           set -euo pipefail
+          if [ -z "$TOKEN" ]; then
+            echo "::notice::PROFILE_DISPATCH_TOKEN is not set: the profile will pick the change up at its daily run"
+            exit 0
+          fi
           body=$(printf '{"event_type":"metadata-changed","client_payload":{"repository":"%s"}}' "$SOURCE")
           curl -fsS -X POST \
             -H "Authorization: Bearer $TOKEN" \
