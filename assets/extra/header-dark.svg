@@ -1,0 +1,30 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="208" viewBox="0 0 960 208" role="img" aria-labelledby="title">
+<title id="title">Personal Dashboard: Non-professional information, personal statistics, hobbies and status trackers, kept apart from the developer profile.</title>
+<style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
+<defs>
+<filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+<pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
+<pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
+<linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#E89241"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#5EC6EF"/></linearGradient>
+<clipPath id="frame"><rect width="960" height="208" rx="16"/></clipPath>
+</defs>
+<g clip-path="url(#frame)">
+<rect width="960" height="208" fill="#0A0E17"/>
+<rect width="960" height="208" fill="url(#grid)"/>
+<rect width="960" height="208" fill="url(#scan)"/>
+<circle cx="120" cy="104" r="72" fill="#0F1522" fill-opacity="0.85" stroke="url(#neon)" stroke-width="4" filter="url(#glow)"/><g><circle cx="120" cy="104" r="62" fill="none" stroke="#3AA7E4" stroke-width="1.2" stroke-dasharray="4 6" opacity="0.8"/><animateTransform attributeName="transform" type="rotate" from="0 120 104" to="360 120 104" dur="24s" repeatCount="indefinite"/></g><path d="M86 74H154A18 18 0 0 1 172 92L176 112A12 12 0 0 1 154 118L146 108H94L86 118A12 12 0 0 1 64 112L68 92A18 18 0 0 1 86 74Z" fill="#151D2E" stroke="#E89241" stroke-width="2.5" stroke-linejoin="round"/><rect x="90" y="83" width="8" height="20" rx="1.5" fill="#5EC6EF"/><rect x="84" y="89" width="20" height="8" rx="1.5" fill="#5EC6EF"/><circle cx="146" cy="85" r="3.6" fill="#FF3DA8"/><circle cx="154" cy="93" r="3.6" fill="#E89241"/><circle cx="146" cy="101" r="3.6" fill="#3AA7E4"/><circle cx="138" cy="93" r="3.6" fill="#5EC6EF"/><text x="122" y="152" text-anchor="middle" font-size="24" font-weight="800" letter-spacing="4" fill="#E8EEF8">JJB</text>
+<text x="232" y="70" font-size="36" font-weight="800" letter-spacing="3" fill="#E89241" filter="url(#glow)">PERSONAL DASHBOARD</text>
+<text x="234" y="96" font-size="12" letter-spacing="3" fill="#3AA7E4">OFF-DUTY LOG · JARJARBIN06</text>
+<text class="sans" x="234.0" y="124.0" font-size="13" fill="#E8EEF8">Non-professional information, personal statistics, hobbies and status trackers, kept apart from</text>
+<text class="sans" x="234.0" y="142.0" font-size="13" fill="#E8EEF8">the developer profile.</text>
+<circle cx="239" cy="176" r="8.5" fill="#3DFF8B" opacity="0.28" filter="url(#glow)"></circle><circle cx="239" cy="176" r="4.5" fill="#3DFF8B"></circle>
+<text x="250" y="180" font-size="10" font-weight="700" letter-spacing="1" fill="#7C8AA5">ACTIVE</text>
+<circle cx="319.0" cy="176" r="8.5" fill="#FFD23D" opacity="0.28" filter="url(#glow)"><animate attributeName="opacity" values="0.28;0.04;0.28" dur="2s" repeatCount="indefinite"/></circle><circle cx="319.0" cy="176" r="4.5" fill="#FFD23D"><animate attributeName="opacity" values="1;0.2;1" dur="2s" repeatCount="indefinite"/></circle>
+<text x="330.0" y="180" font-size="10" font-weight="700" letter-spacing="1" fill="#7C8AA5">OCCASIONAL / IN PROGRESS</text>
+<circle cx="525.0" cy="176" r="8.5" fill="#FF8A3D" opacity="0.28" filter="url(#glow)"></circle><circle cx="525.0" cy="176" r="4.5" fill="#FF8A3D" opacity="0.45"></circle>
+<text x="536.0" y="180" font-size="10" font-weight="700" letter-spacing="1" fill="#7C8AA5">PAUSED</text>
+<circle cx="605.0" cy="176" r="4.5" fill="none" stroke="#7C8AA5" stroke-width="1.5"/>
+<text x="616.0" y="180" font-size="10" font-weight="700" letter-spacing="1" fill="#7C8AA5">ABANDONED / ARCHIVED</text>
+</g>
+<rect x="0.5" y="0.5" width="959" height="207" rx="16" fill="none" stroke="#1C2740"/>
+</svg>
