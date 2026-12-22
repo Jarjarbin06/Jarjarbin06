@@ -13,7 +13,7 @@ from metadata import parse_depends  # noqa: E402
 from offduty import offduty_svg  # noqa: E402
 from projects import by_last_push, load_projects, ring  # noqa: E402
 from radar import blip_position, radar_svg  # noqa: E402
-from render import ecosystem_markdown, lint, sync_panel  # noqa: E402
+from render import lint, sync_panel  # noqa: E402
 
 SHIELDS = "https://img.shields.io/badge/"
 CONFIG = tomllib.loads((ROOT / "profile.toml").read_text(encoding="utf-8"))
@@ -75,7 +75,6 @@ class DependsTest(unittest.TestCase):
         svg, issues = ecosystem_svg(projects(repo("A"), repo("B")), CONFIG, "dark")
         self.assertIsNone(svg)
         self.assertEqual(issues, {})
-        self.assertEqual(ecosystem_markdown(False), "")
 
     def test_lint_includes_depends_issues(self):
         items = projects(repo("App", depends="missing"))

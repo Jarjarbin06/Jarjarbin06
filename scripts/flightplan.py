@@ -214,7 +214,7 @@ def flightplan_svg(projects: list[Project], config: dict, mode: str, today: date
     log, end = release_log(found, bottom + 44, latest, codes, theme)
     body += log
     title = (f"Flight plan: {in_window} releases in the last {WINDOW} days, {count} releases of {len(found)} "
-             f"repositories since {releases_start(found)}, latest {latest_tag}")
+             f"repositor{'y' if len(found) == 1 else 'ies'} since {releases_start(found)}, latest {latest_tag}")
     return document(WIDTH, int(end + 20), title, body, theme)
 
 

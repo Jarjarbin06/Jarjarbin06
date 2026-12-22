@@ -9,6 +9,28 @@ motto = "Structured · Modular · Deterministic"
 # Timezone of the commit clock (IANA name).
 timezone = "Europe/Paris"
 
+[readme]
+# Blocks of README.md, top to bottom. A block with nothing to show is skipped.
+# Blocks: banner, briefing, board, fleet (health + fuel mix), sections (kits, games, tools),
+# radar, logbook, operations (shift clock + holding), flightplan, cargo, radio, ecosystem,
+# offduty, links. { panel = "name", href = "..." } links a block; { markdown = "..." } adds text.
+order = [
+  "banner",
+  "briefing",
+  "board",
+  "fleet",
+  "sections",
+  "radar",
+  "logbook",
+  "operations",
+  "flightplan",
+  "cargo",
+  "radio",
+  "ecosystem",
+  { panel = "offduty", href = "EXTRA.md" },
+  "links",
+]
+
 [banner]
 # The emblem is lit when a shown project was pushed within this many days.
 active_days = 7

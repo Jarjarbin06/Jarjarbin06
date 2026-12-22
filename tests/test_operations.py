@@ -20,7 +20,6 @@ from health import health_svg, status_counts  # noqa: E402
 from holding import holding_svg, waiting  # noqa: E402
 from projects import load_projects  # noqa: E402
 from radio import radio_svg, transmissions  # noqa: E402
-from render import pair_markdown, panel_markdown  # noqa: E402
 
 CONFIG = tomllib.loads((ROOT / "profile.toml").read_text(encoding="utf-8"))
 SHIELDS = "https://img.shields.io/badge/"
@@ -204,11 +203,6 @@ class PanelTest(unittest.TestCase):
         svg = rack_svg(self.items[0], CONFIG, "dark", used)
         self.assertIn("USED BY 2 PROJECTS", svg)
         self.assertIn("×1</text>", svg)
-
-    def test_markdown(self):
-        self.assertEqual(panel_markdown("x", "X", False), "")
-        self.assertEqual(pair_markdown([("a", "A", False), ("b", "B", False)]), "")
-        self.assertEqual(pair_markdown([("a", "A", True), ("b", "B", False)]).count("<picture>"), 1)
 
 
 if __name__ == "__main__":

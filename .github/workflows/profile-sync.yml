@@ -8,7 +8,6 @@ on:
       - "profile.toml"
       - "extra.toml"
       - "standards.toml"
-      - "README_template.md"
       - "scripts/**"
       - "tests/**"
       - ".github/workflows/profile-sync.yml"

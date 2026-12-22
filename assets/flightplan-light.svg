@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" width="960" height="392" viewBox="0 0 960 392" role="img" aria-labelledby="title">
-<title id="title">Flight plan: 14 releases in the last 30 days, 14 releases of 1 repositories since 2026-12-03, latest v3.8.0</title>
+<title id="title">Flight plan: 14 releases in the last 30 days, 14 releases of 1 repository since 2026-12-03, latest v3.8.0</title>
 <style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
 <defs>
 <filter id="glow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="3" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
