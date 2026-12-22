@@ -2106,12 +2106,17 @@
           "3.8.0",
           "2026-12-22",
           false
+        ],
+        [
+          "3.9.0",
+          "2026-12-22",
+          false
         ]
       ],
       "repository": "Jarjarbin06/Jarbin-C-Coding-Style",
       "summary": "Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases.",
       "url": "https://pypi.org/project/jarbin-c-coding-style/",
-      "version": "3.8.0"
+      "version": "3.9.0"
     },
     {
       "component": null,
@@ -2839,6 +2844,12 @@
       "2026-12-22",
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.9.0"
+    ],
+    [
+      "2026-12-22",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.8.0"
     ],
     [
@@ -3008,12 +3019,6 @@
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "v2.2.0"
-    ],
-    [
-      "2026-12-04",
-      "RELEASE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "v2.1.0"
     ]
   ],
   "repositories": [
@@ -3246,7 +3251,7 @@
     },
     {
       "archived": false,
-      "ci": "PENDING",
+      "ci": "SUCCESS",
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -3291,8 +3296,12 @@
       "open_issues": 0,
       "open_prs": 0,
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-22T20:10:15Z",
+      "pushed_at": "2026-12-22T20:31:33Z",
       "releases": [
+        [
+          "v3.9.0",
+          "2026-12-22"
+        ],
         [
           "v3.8.0",
           "2026-12-22"
