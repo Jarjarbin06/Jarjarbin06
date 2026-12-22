@@ -3,7 +3,7 @@
 from __future__ import annotations
 
 import re
-from dataclasses import dataclass
+from dataclasses import dataclass, field
 from datetime import date
 
 from metadata import Component, RepoMeta, read_repo
@@ -41,6 +41,11 @@ class Project:
     language: str | None
     studio: bool
     meta: RepoMeta
+    languages: list[tuple[str, str | None, int]] = field(default_factory=list)  # (name, color, bytes)
+    open_issues: int = 0
+    open_prs: int = 0
+    ci: str | None = None  # Status check rollup of the default branch head: SUCCESS, FAILURE, PENDING...
+    releases: list[tuple[str, str]] = field(default_factory=list)  # (tag, YYYY-MM-DD), newest first
 
     @property
     def visible(self) -> bool:
@@ -72,6 +77,11 @@ def load_projects(data: dict, config: dict) -> list[Project]:
             language=repo["language"],
             studio=repo["owner"] == studio,
             meta=read_repo(repo["files"], archived=repo["archived"]),
+            languages=[(name, color, int(size)) for name, color, size in repo.get("languages", [])],
+            open_issues=int(repo.get("open_issues", 0)),
+            open_prs=int(repo.get("open_prs", 0)),
+            ci=repo.get("ci"),
+            releases=[(tag, when) for tag, when in repo.get("releases", [])],
         )
         for repo in data["repositories"]
     ]

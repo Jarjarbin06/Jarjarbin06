@@ -1,4 +1,4 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="960" height="300" viewBox="0 0 960 300" role="img" aria-labelledby="title">
+<svg xmlns="http://www.w3.org/2000/svg" width="960" height="430" viewBox="0 0 960 430" role="img" aria-labelledby="title">
 <title id="title">Contribution logbook: 772 contributions in the last year, 142 active days, best streak 10 days, current streak 2 days</title>
 <style>text{font-family:ui-monospace,'JetBrains Mono','Fira Code',Menlo,Consolas,monospace} .sans{font-family:-apple-system,'Segoe UI',Ubuntu,'Noto Sans',Helvetica,Arial,sans-serif}</style>
 <defs>
@@ -6,14 +6,14 @@
 <pattern id="grid" width="24" height="24" patternUnits="userSpaceOnUse"><path d="M24 0H0V24" fill="none" stroke="#1C2740" stroke-width="1" opacity="0.45"/></pattern>
 <pattern id="scan" width="4" height="4" patternUnits="userSpaceOnUse"><rect width="4" height="1" fill="#000" opacity="0.18"/></pattern>
 <linearGradient id="neon" x1="0" y1="0" x2="1" y2="0"><stop offset="0" stop-color="#FF8A3D"/><stop offset="0.5" stop-color="#FF3DA8"/><stop offset="1" stop-color="#3DE7FF"/></linearGradient>
-<clipPath id="frame"><rect width="960" height="300" rx="16"/></clipPath>
+<clipPath id="frame"><rect width="960" height="430" rx="16"/></clipPath>
 </defs>
 <g clip-path="url(#frame)">
-<rect width="960" height="300" fill="#0A0E17"/>
-<rect width="960" height="300" fill="url(#grid)"/>
-<rect width="960" height="300" fill="url(#scan)"/>
+<rect width="960" height="430" fill="#0A0E17"/>
+<rect width="960" height="430" fill="url(#grid)"/>
+<rect width="960" height="430" fill="url(#scan)"/>
 <text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" fill="#FF8A3D" filter="url(#glow)">LOGBOOK</text>
-<text x="30" y="64" font-size="11" letter-spacing="3" fill="#1FC8B8">CONTRIBUTIONS · LAST 12 MONTHS</text>
+<text x="30" y="64" font-size="11" letter-spacing="4" fill="#1FC8B8">CONTRIBUTIONS · LAST 12 MONTHS</text>
 <text x="932" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" fill="#FF3DA8">772 CONTRIBUTIONS</text>
 <text x="932" y="64" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5">2025-12-21 → 2026-12-22</text>
 <rect x="28" y="74" width="904" height="2" rx="1" fill="url(#neon)" filter="url(#glow)"/>
@@ -85,17 +85,41 @@
 <text x="62" y="144" text-anchor="end" font-size="9" letter-spacing="1" fill="#7C8AA5">MON</text>
 <text x="62" y="176" text-anchor="end" font-size="9" letter-spacing="1" fill="#7C8AA5">WED</text>
 <text x="62" y="208" text-anchor="end" font-size="9" letter-spacing="1" fill="#7C8AA5">FRI</text>
-<rect x="28.0" y="250" width="39.2" height="26" rx="4" fill="#151D2E"/><line x1="28.0" y1="263.0" x2="67.2" y2="263.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="47.6" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">142</text><text x="75.2" y="267" font-size="10" letter-spacing="2" fill="#7C8AA5">ACTIVE DAYS</text>
-<rect x="187.2" y="250" width="39.2" height="26" rx="4" fill="#151D2E"/><line x1="187.2" y1="263.0" x2="226.39999999999998" y2="263.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="206.8" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">10D</text><text x="234.4" y="267" font-size="10" letter-spacing="2" fill="#7C8AA5">BEST STREAK</text>
-<rect x="346.4" y="250" width="30.8" height="26" rx="4" fill="#151D2E"/><line x1="346.4" y1="263.0" x2="377.2" y2="263.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="361.8" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">2D</text><text x="385.2" y="267" font-size="10" letter-spacing="2" fill="#7C8AA5">CURRENT</text>
-<rect x="465.2" y="250" width="30.8" height="26" rx="4" fill="#151D2E"/><line x1="465.2" y1="263.0" x2="496.0" y2="263.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="480.6" y="268" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">60</text><text x="504.0" y="267" font-size="10" letter-spacing="2" fill="#7C8AA5">BEST DAY · 2026-06-11</text>
-<text x="810" y="269" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5">LESS</text>
-<rect x="818" y="258" width="13" height="13" rx="3" fill="#151D2E" stroke="#1C2740" stroke-opacity="0.6"></rect>
-<rect x="834" y="258" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.3"></rect>
-<rect x="850" y="258" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.55"></rect>
-<rect x="866" y="258" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.8"></rect>
-<rect x="882" y="258" width="13" height="13" rx="3" fill="#3DE7FF" fill-opacity="1" filter="url(#glow)"></rect>
-<text x="932" y="269" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5">MORE</text>
+<text x="28" y="256" font-size="10" letter-spacing="2" fill="#7C8AA5">PER MONTH</text>
+<text x="660" y="256" font-size="10" letter-spacing="2" fill="#7C8AA5">PER WEEKDAY</text>
+<line x1="28" y1="338.5" x2="628" y2="338.5" stroke="#1C2740"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.727;1" dur="1.10s" fill="freeze"/><rect x="33.0" y="336.5" width="36.2" height="1.5" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="51.1" y="332.5" text-anchor="middle" font-size="9" fill="#7C8AA5">6</text><text x="51.1" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">DEC</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.739;1" dur="1.15s" fill="freeze"/><rect x="79.2" y="322.5" width="36.2" height="15.5" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="97.2" y="318.5" text-anchor="middle" font-size="9" fill="#7C8AA5">60</text><text x="97.2" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">JAN</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.750;1" dur="1.20s" fill="freeze"/><rect x="125.3" y="296.7" width="36.2" height="41.3" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="143.4" y="292.7" text-anchor="middle" font-size="9" fill="#7C8AA5">160</text><text x="143.4" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">FEB</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.760;1" dur="1.25s" fill="freeze"/><rect x="171.5" y="322.0" width="36.2" height="16.0" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="189.5" y="318.0" text-anchor="middle" font-size="9" fill="#7C8AA5">62</text><text x="189.5" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">MAR</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.769;1" dur="1.30s" fill="freeze"/><rect x="217.6" y="327.4" width="36.2" height="10.6" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="235.7" y="323.4" text-anchor="middle" font-size="9" fill="#7C8AA5">41</text><text x="235.7" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">APR</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.778;1" dur="1.35s" fill="freeze"/><rect x="263.8" y="328.2" width="36.2" height="9.8" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="281.8" y="324.2" text-anchor="middle" font-size="9" fill="#7C8AA5">38</text><text x="281.8" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">MAY</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.786;1" dur="1.40s" fill="freeze"/><rect x="309.9" y="274.0" width="36.2" height="64.0" rx="2" fill="#3DE7FF" fill-opacity="1" filter="url(#glow)"/><text x="328.0" y="270.0" text-anchor="middle" font-size="9" fill="#E8EEF8">248</text><text x="328.0" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">JUN</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.793;1" dur="1.45s" fill="freeze"/><rect x="356.1" y="322.3" width="36.2" height="15.7" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="374.2" y="318.3" text-anchor="middle" font-size="9" fill="#7C8AA5">61</text><text x="374.2" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">JUL</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.800;1" dur="1.50s" fill="freeze"/><rect x="402.2" y="336.5" width="36.2" height="1.5" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="420.3" y="332.5" text-anchor="middle" font-size="9" fill="#7C8AA5">6</text><text x="420.3" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">AUG</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.806;1" dur="1.55s" fill="freeze"/><rect x="448.4" y="337.2" width="36.2" height="1.0" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="466.5" y="333.2" text-anchor="middle" font-size="9" fill="#7C8AA5">3</text><text x="466.5" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">SEP</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.812;1" dur="1.60s" fill="freeze"/><rect x="494.5" y="334.9" width="36.2" height="3.1" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="512.6" y="330.9" text-anchor="middle" font-size="9" fill="#7C8AA5">12</text><text x="512.6" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">OCT</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.818;1" dur="1.65s" fill="freeze"/><rect x="540.7" y="330.0" width="36.2" height="8.0" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="558.8" y="326.0" text-anchor="middle" font-size="9" fill="#7C8AA5">31</text><text x="558.8" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">NOV</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.824;1" dur="1.70s" fill="freeze"/><rect x="586.8" y="326.6" width="36.2" height="11.4" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="604.9" y="322.6" text-anchor="middle" font-size="9" fill="#7C8AA5">44</text><text x="604.9" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">DEC</text></g>
+<line x1="660" y1="338.5" x2="932" y2="338.5" stroke="#1C2740"/>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.800;1" dur="1.50s" fill="freeze"/><rect x="665.0" y="297.8" width="28.9" height="40.2" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="679.4" y="293.8" text-anchor="middle" font-size="9" fill="#7C8AA5">154</text><text x="679.4" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">MON</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.806;1" dur="1.55s" fill="freeze"/><rect x="703.9" y="316.3" width="28.9" height="21.7" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="718.3" y="312.3" text-anchor="middle" font-size="9" fill="#7C8AA5">83</text><text x="718.3" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">TUE</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.812;1" dur="1.60s" fill="freeze"/><rect x="742.7" y="308.0" width="28.9" height="30.0" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="757.1" y="304.0" text-anchor="middle" font-size="9" fill="#7C8AA5">115</text><text x="757.1" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">WED</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.818;1" dur="1.65s" fill="freeze"/><rect x="781.6" y="274.0" width="28.9" height="64.0" rx="2" fill="#3DE7FF" fill-opacity="1" filter="url(#glow)"/><text x="796.0" y="270.0" text-anchor="middle" font-size="9" fill="#E8EEF8">245</text><text x="796.0" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">THU</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.824;1" dur="1.70s" fill="freeze"/><rect x="820.4" y="304.6" width="28.9" height="33.4" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="834.9" y="300.6" text-anchor="middle" font-size="9" fill="#7C8AA5">128</text><text x="834.9" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">FRI</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.829;1" dur="1.75s" fill="freeze"/><rect x="859.3" y="332.0" width="28.9" height="6.0" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="873.7" y="328.0" text-anchor="middle" font-size="9" fill="#7C8AA5">23</text><text x="873.7" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">SAT</text></g>
+<g><animate attributeName="opacity" values="0;0;1" keyTimes="0;0.833;1" dur="1.80s" fill="freeze"/><rect x="898.1" y="331.7" width="28.9" height="6.3" rx="2" fill="#1FC8B8" fill-opacity="0.7"/><text x="912.6" y="327.7" text-anchor="middle" font-size="9" fill="#7C8AA5">24</text><text x="912.6" y="352.0" text-anchor="middle" font-size="9" letter-spacing="1" fill="#7C8AA5">SUN</text></g>
+<rect x="28.0" y="382" width="39.2" height="26" rx="4" fill="#151D2E"/><line x1="28.0" y1="395.0" x2="67.2" y2="395.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="47.6" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">142</text><text x="75.2" y="399" font-size="10" letter-spacing="2" fill="#7C8AA5">ACTIVE DAYS</text>
+<rect x="187.2" y="382" width="39.2" height="26" rx="4" fill="#151D2E"/><line x1="187.2" y1="395.0" x2="226.39999999999998" y2="395.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="206.8" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">10D</text><text x="234.4" y="399" font-size="10" letter-spacing="2" fill="#7C8AA5">BEST STREAK</text>
+<rect x="346.4" y="382" width="30.8" height="26" rx="4" fill="#151D2E"/><line x1="346.4" y1="395.0" x2="377.2" y2="395.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="361.8" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">2D</text><text x="385.2" y="399" font-size="10" letter-spacing="2" fill="#7C8AA5">CURRENT</text>
+<rect x="465.2" y="382" width="30.8" height="26" rx="4" fill="#151D2E"/><line x1="465.2" y1="395.0" x2="496.0" y2="395.0" stroke="#0A0E17" stroke-opacity="0.7"/><text x="480.6" y="400" text-anchor="middle" font-size="14" font-weight="700" fill="#3DE7FF">60</text><text x="504.0" y="399" font-size="10" letter-spacing="2" fill="#7C8AA5">BEST DAY · 2026-06-11</text>
+<text x="810" y="399" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5">LESS</text>
+<rect x="818" y="388" width="13" height="13" rx="3" fill="#151D2E" stroke="#1C2740" stroke-opacity="0.6"></rect>
+<rect x="834" y="388" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.3"></rect>
+<rect x="850" y="388" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.55"></rect>
+<rect x="866" y="388" width="13" height="13" rx="3" fill="#1FC8B8" fill-opacity="0.8"></rect>
+<rect x="882" y="388" width="13" height="13" rx="3" fill="#3DE7FF" fill-opacity="1" filter="url(#glow)"></rect>
+<text x="932" y="399" text-anchor="end" font-size="10" letter-spacing="2" fill="#7C8AA5">MORE</text>
 </g>
-<rect x="0.5" y="0.5" width="959" height="299" rx="16" fill="none" stroke="#1C2740"/>
+<rect x="0.5" y="0.5" width="959" height="429" rx="16" fill="none" stroke="#1C2740"/>
 </svg>

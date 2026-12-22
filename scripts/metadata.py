@@ -58,6 +58,7 @@ class RepoMeta:
     has_version: bool = False
     has_status: bool = False
     has_badges: bool = False
+    has_depends: bool = False
     issues: list[str] = field(default_factory=list)
 
     @property
@@ -192,6 +193,7 @@ def read_repo(files: dict[str, str | None], archived: bool = False) -> RepoMeta:
         has_version=bool((files.get("VERSION") or "").strip()),
         has_status=bool((files.get("STATUS") or "").strip()),
         has_badges=bool((files.get("BADGES") or "").strip()),
+        has_depends=bool((files.get("DEPENDS") or "").strip()),
     )
     meta.version, issues = parse_version(files.get("VERSION"))
     meta.issues += issues

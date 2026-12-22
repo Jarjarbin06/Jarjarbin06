@@ -16,6 +16,8 @@
   <img src="assets/board-dark.svg" width="100%" alt="Departures board: every project with its version, language, last push and status">
 </picture>
 
+<!-- GENERATED:FLEET -->
+
 <!-- GENERATED:SECTIONS -->
 
 <picture>
@@ -25,6 +27,14 @@
 </picture>
 
 <!-- GENERATED:CONTRIBUTIONS -->
+
+<!-- GENERATED:OPERATIONS -->
+
+<!-- GENERATED:FLIGHTPLAN -->
+
+<!-- GENERATED:CARGO -->
+
+<!-- GENERATED:RADIO -->
 
 <!-- GENERATED:ECOSYSTEM -->
 

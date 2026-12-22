@@ -104,8 +104,10 @@ def rack_ears(height: int, theme: dict) -> str:
     return "".join(out)
 
 
-def rack_svg(project: Project, config: dict, mode: str) -> str:
+def rack_svg(project: Project, config: dict, mode: str, used: dict[str | None, int] | None = None) -> str:
+    """used: projects using the kit (None) and each of its tools, from the DEPENDS files."""
     theme = config["theme"][mode]
+    used = used or {}
     tools = project.meta.tools
     tags = {tool.name: tool_tags(project, tool) for tool in tools}
     # Slots shrink to one line when no tool has tags of its own
@@ -120,27 +122,35 @@ def rack_svg(project: Project, config: dict, mode: str) -> str:
     body.append(f'<line x1="{x0}" y1="72" x2="{RACK_W - 34}" y2="72" stroke="{theme["grid"]}"/>')
     body.append(description(project, x0, 96, inner, 2, theme))
     body.append(pills(project_tags(project), x0, 136, RACK_W - 34, theme))
+    inventory = f"{len(tools)} TOOLS"
+    if used.get(None):
+        inventory += f" · USED BY {used[None]} PROJECT{'' if used[None] == 1 else 'S'}"
     body.append(f'<text x="{x0}" y="{top - 10}" font-size="10" letter-spacing="2" fill="{theme["muted"]}">'
-                f"{len(tools)} TOOLS</text>")
+                f"{inventory}</text>")
 
     slot_w = (inner - (SLOT_COLS - 1) * SLOT_GAP) / SLOT_COLS
     for index, tool in enumerate(tools):
         col, row = index % SLOT_COLS, index // SLOT_COLS
         x = x0 + col * (slot_w + SLOT_GAP)
         y = top + row * (slot_h + SLOT_GAP)
-        label = truncate(tool_label(project, tool), int((slot_w - 40) / (14 * MONO_RATIO)))
+        users = used.get(tool.name, 0)
+        room = slot_w - 40 - (34 if users else 0)
+        label = truncate(tool_label(project, tool), int(room / (14 * MONO_RATIO)))
         line = y + 16 if slot_h == SLOT_H else y + slot_h / 2
+        gauge = (f'<text x="{x + slot_w - 10:.1f}" y="{line + 4}" text-anchor="end" font-size="11" '
+                 f'font-weight="700" fill="{theme["pink"]}"><title>used by {users} project'
+                 f'{"" if users == 1 else "s"}</title>×{users}</text>') if users else ""
         body.append(
             f"<g>{fade_in(0.08 * index)}"
             f'<rect x="{x:.1f}" y="{y}" width="{slot_w:.1f}" height="{slot_h}" rx="6" fill="{theme["tile"]}"/>'
             f'<circle cx="{x + 14:.1f}" cy="{line}" r="3" fill="{theme["teal"]}"/>'
             f'<text x="{x + 26:.1f}" y="{line + 5}" font-size="14" font-weight="700" fill="{theme["text"]}">'
-            f"{esc(label)}</text>"
+            f"{esc(label)}</text>{gauge}"
             f"{pills(tags[tool.name], x + 26, y + 38, x + slot_w - 8, theme, 9)}</g>"
         )
     title = f"{project.name} kit: {len(tools)} tools"
     return document(RACK_W, height, title, body, theme, radius=12)
 
 
-def card_or_rack(project: Project, config: dict, mode: str) -> str:
-    return rack_svg(project, config, mode) if project.meta.is_kit else card_svg(project, config, mode)
+def card_or_rack(project: Project, config: dict, mode: str, used: dict[str | None, int] | None = None) -> str:
+    return rack_svg(project, config, mode, used) if project.meta.is_kit else card_svg(project, config, mode)

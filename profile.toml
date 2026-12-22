@@ -6,6 +6,8 @@
 name = "Jarjarbin06"
 tagline = "EPITECH student · C / Python · builder of modular tools, libraries and game engines"
 motto = "Structured · Modular · Deterministic"
+# Timezone of the commit clock (IANA name).
+timezone = "Europe/Paris"
 
 [banner]
 # The emblem is lit when a shown project was pushed within this many days.
@@ -23,9 +25,15 @@ ticker = [
 # Owners whose public, non-fork repositories are fetched.
 owners = ["Jarjarbin06", "Jarjarbin-Studio", "OnlineTrafficControl"]
 # Repositories never fetched nor shown (the profile itself).
-ignore = ["Jarjarbin06"]
+ignore = ["Jarjarbin06", "epitech_console", "BSCP", "CLI-Game-Engine"]
 # Owner whose repositories get the Studio tag.
 studio = "Jarjarbin-Studio"
+
+[pypi]
+# Packages are found from the repositories (a PyPI package whose URLs point to one of the owners).
+# user: a PyPI account whose packages are all listed too; packages: extra names to always list.
+user = ""
+packages = []
 
 [epitech]
 program = "EPITECH PGE"

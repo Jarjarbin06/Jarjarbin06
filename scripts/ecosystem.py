@@ -105,6 +105,23 @@ def resolve(projects: list[Project]) -> tuple[dict[str, Box], list[Link], dict[s
     return boxes, links, issues
 
 
+def usage(projects: list[Project]) -> dict[str, dict[str | None, int]]:
+    """full name -> {component (None for the whole repository): number of projects using it}.
+
+    The None entry counts every project that uses the repository or any of its components.
+    """
+    _, links, _ = resolve(projects)
+    users: dict[str, dict[str | None, set[str]]] = {}
+    for link in links:
+        if not link.target.known:
+            continue
+        entry = users.setdefault(link.target.key, {})
+        entry.setdefault(None, set()).add(link.source.key)
+        if link.row:
+            entry.setdefault(link.row, set()).add(link.source.key)
+    return {key: {row: len(sources) for row, sources in rows.items()} for key, rows in users.items()}
+
+
 def assign_layers(boxes: dict[str, Box], links: list[Link]) -> list[str]:
     """Layer = 1 + deepest dependency; returns the cycles found (a cycle edge is ignored)."""
     uses: dict[str, list[str]] = {key: [] for key in boxes}

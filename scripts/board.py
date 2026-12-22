@@ -8,6 +8,20 @@ from svg import MONO_RATIO, document, esc, fade_in, flap, glow, led, text_width,
 WIDTH = 960
 HEAD, COLS, ROW, FOOT = 78, 30, 44, 18
 CHAR = 15 * MONO_RATIO
+# Status check rollup of the default branch head -> (status color key, LED behavior, legend label)
+CHECKS = {
+    "SUCCESS": ("stable", "fixed", "PASSED"),
+    "FAILURE": ("deprecated", "fast", "FAILED"),
+    "ERROR": ("deprecated", "fast", "FAILED"),
+    "PENDING": ("development", "slow", "RUNNING"),
+    "EXPECTED": ("development", "slow", "RUNNING"),
+    None: ("unknown", "off", "NO CI"),
+}
+
+
+def check_led(project: Project, cy: float, theme: dict) -> str:
+    key, behavior, _ = CHECKS.get(project.ci, CHECKS[None])
+    return led(752, cy, theme["status"][key], behavior, theme, r=4.5)
 
 
 def board_row(index: int, project: Project, codes: dict, theme: dict) -> str:
@@ -40,8 +54,9 @@ def board_row(index: int, project: Project, codes: dict, theme: dict) -> str:
 
     version = truncate(project.meta.version or "—", 10)
     out.append(f'<text x="480" y="{base}" font-size="15" fill="{theme["teal"]}">{esc(version)}</text>')
-    out.append(f'<text x="590" y="{base}" font-size="15" fill="{theme["text"]}">{esc(gate(project))}</text>')
-    out.append(f'<text x="652" y="{base}" font-size="15" fill="{theme["muted"]}">{push_date(project.pushed_at)}</text>')
+    out.append(f'<text x="580" y="{base}" font-size="15" fill="{theme["text"]}">{esc(gate(project))}</text>')
+    out.append(f'<text x="632" y="{base}" font-size="15" fill="{theme["muted"]}">{push_date(project.pushed_at)}</text>')
+    out.append(check_led(project, cy, theme))
 
     out.append(flap(776, top + 7, 160, 30, theme))
     out.append(led(793, cy, color, behavior, theme))
@@ -71,6 +86,17 @@ def legend(top: float, theme: dict) -> tuple[str, float]:
                    f'fill="{theme["muted"]}">= {esc(state)}</text>')
         x += width
     y += 20
+    x = 96.0
+    out.append(f'<text x="{x}" y="{y + 3}" font-size="9" letter-spacing="1" fill="{theme["muted"]}">CI</text>')
+    x += 24
+    for state in ("SUCCESS", "FAILURE", "PENDING", None):
+        key, behavior, label = CHECKS[state]
+        color = theme["status"][key]
+        out.append(led(x + 4, y, color, "off" if behavior == "off" else "fixed", {**theme, "glow": False}, r=3.5))
+        out.append(f'<text x="{x + 12:.1f}" y="{y + 3}" font-size="9" font-weight="700" fill="{color}">'
+                   f"{label}</text>")
+        x += 12 + text_width(label, 9) + 16
+    y += 20
     out.append(f'<text x="96" y="{y + 3}" font-size="9" letter-spacing="1" fill="{theme["muted"]}">'
                f"ONLY REPOSITORIES WITH STATUS AND VERSION ARE LISTED · ×N = KIT OF N TOOLS · "
                f"STUDIO = JARJARBIN-STUDIO</text>")
@@ -93,8 +119,8 @@ def board_svg(projects: list[Project], config: dict, mode: str) -> str:
         f'fill="{theme["muted"]}">SYNCED FROM VERSION · STATUS · BADGES</text>',
         f'<rect x="24" y="{HEAD - 4}" width="{WIDTH - 48}" height="2" rx="1" fill="url(#neon)"{glow(theme)}/>',
     ]
-    for x, label in ((24, "FLIGHT"), (128, "DESTINATION"), (480, "VERSION"), (590, "GATE"), (652, "LAST PUSH"),
-                     (776, "REMARK")):
+    for x, label in ((24, "FLIGHT"), (128, "DESTINATION"), (480, "VERSION"), (580, "GATE"), (632, "LAST PUSH"),
+                     (742, "CI"), (776, "REMARK")):
         body.append(f'<text x="{x}" y="{HEAD + 20}" font-size="10" letter-spacing="2" '
                     f'fill="{theme["muted"]}">{label}</text>')
     body += [board_row(i, p, codes, theme) for i, p in enumerate(projects)]

@@ -8,15 +8,17 @@ from __future__ import annotations
 
 from datetime import date
 
-from svg import document, esc, fade_in, flap, glow, text_width
+from svg import bars, document, fade_in, glow, heading, stat_tile
 
-WIDTH, HEIGHT = 960, 300
+WIDTH, HEIGHT = 960, 430
 GRID_X, GRID_Y = 72, 118  # Top-left corner of the first cell
 CELL, GAP = 13, 3
 PITCH = CELL + GAP
 OPACITY = (0, 0.3, 0.55, 0.8, 1)  # Fill opacity of the teal cells, by level
 MONTHS = ("JAN", "FEB", "MAR", "APR", "MAY", "JUN", "JUL", "AUG", "SEP", "OCT", "NOV", "DEC")
 DAY_LABELS = {1: "MON", 3: "WED", 5: "FRI"}
+WEEKDAYS = ("MON", "TUE", "WED", "THU", "FRI", "SAT", "SUN")
+EXTRAS_Y, EXTRAS_H = 274, 64  # Top and height of the monthly and weekday bars
 
 
 def parse(data: dict) -> list[tuple[date, int, int]]:
@@ -99,17 +101,6 @@ def grid(weeks: list[list[tuple[date, int, int]]], theme: dict) -> list[str]:
     return out
 
 
-def stat(x: float, y: float, label: str, value: str, theme: dict) -> tuple[str, float]:
-    """Flap tile holding a value, its label on the right; returns the SVG and its total width."""
-    width = 14 + text_width(value, 14)
-    svg = (f"{flap(x, y, width, 26, theme)}"
-           f'<text x="{x + width / 2:.1f}" y="{y + 18}" text-anchor="middle" font-size="14" font-weight="700" '
-           f'fill="{theme["cyan"]}">{esc(value)}</text>'
-           f'<text x="{x + width + 8:.1f}" y="{y + 17}" font-size="10" letter-spacing="2" '
-           f'fill="{theme["muted"]}">{esc(label)}</text>')
-    return svg, width + 8 + text_width(label, 10, spacing=2)
-
-
 def legend(theme: dict) -> list[str]:
     right = WIDTH - 28
     x = right - 5 * PITCH - 34
@@ -119,6 +110,36 @@ def legend(theme: dict) -> list[str]:
         out.append(cell(x + level * PITCH, HEIGHT - 42, level, theme))
     out.append(f'<text x="{right}" y="{HEIGHT - 31}" text-anchor="end" font-size="10" letter-spacing="2" '
                f'fill="{theme["muted"]}">MORE</text>')
+    return out
+
+
+def monthly(days: list[tuple[date, int, int]]) -> list[tuple[str, int]]:
+    """(month name, contributions) for every calendar month the days touch, oldest first."""
+    totals: dict[tuple[int, int], int] = {}
+    for day, count, _ in days:
+        key = (day.year, day.month)
+        totals[key] = totals.get(key, 0) + count
+    return [(MONTHS[month - 1], total) for (_, month), total in totals.items()]
+
+
+def weekdays(days: list[tuple[date, int, int]]) -> list[int]:
+    """Contributions per weekday, Monday first."""
+    totals = [0] * 7
+    for day, count, _ in days:
+        totals[day.weekday()] += count
+    return totals
+
+
+def extras(days: list[tuple[date, int, int]], theme: dict) -> list[str]:
+    months = monthly(days)
+    split = weekdays(days)
+    out = [f'<text x="28" y="{EXTRAS_Y - 18}" font-size="10" letter-spacing="2" fill="{theme["muted"]}">'
+           f"PER MONTH</text>",
+           f'<text x="660" y="{EXTRAS_Y - 18}" font-size="10" letter-spacing="2" fill="{theme["muted"]}">'
+           f"PER WEEKDAY</text>"]
+    out += bars([total for _, total in months], [name for name, _ in months], 28, EXTRAS_Y, 600, EXTRAS_H, theme,
+                delay=0.8)
+    out += bars(split, list(WEEKDAYS), 660, EXTRAS_Y, WIDTH - 28 - 660, EXTRAS_H, theme, delay=1.2)
     return out
 
 
@@ -134,23 +155,15 @@ def contributions_svg(data: dict | None, config: dict, mode: str) -> str | None:
     active = sum(1 for _, count, _ in days if count)
     best_day, best = max(((d, count) for d, count, _ in days), key=lambda item: item[1])
 
-    body = [
-        f'<text x="28" y="44" font-size="26" font-weight="800" letter-spacing="6" '
-        f'fill="{theme["orange"]}"{glow(theme)}>LOGBOOK</text>',
-        f'<text x="30" y="64" font-size="11" letter-spacing="3" fill="{theme["teal"]}">'
-        f"CONTRIBUTIONS · LAST 12 MONTHS</text>",
-        f'<text x="{WIDTH - 28}" y="44" text-anchor="end" font-size="13" font-weight="700" letter-spacing="3" '
-        f'fill="{theme["pink"]}">{total} CONTRIBUTIONS</text>',
-        f'<text x="{WIDTH - 28}" y="64" text-anchor="end" font-size="10" letter-spacing="2" '
-        f'fill="{theme["muted"]}">{days[0][0].isoformat()} → {days[-1][0].isoformat()}</text>',
-        f'<rect x="28" y="74" width="{WIDTH - 56}" height="2" rx="1" fill="url(#neon)"{glow(theme)}/>',
-    ]
+    body = heading(WIDTH, "LOGBOOK", "CONTRIBUTIONS · LAST 12 MONTHS", f"{total} CONTRIBUTIONS",
+                   f"{days[0][0].isoformat()} → {days[-1][0].isoformat()}", theme)
     body += grid(weeks, theme)
-    y = HEIGHT - 50
+    body += extras(days, theme)
+    y = HEIGHT - 48
     x = 28.0
     for label, value in (("ACTIVE DAYS", str(active)), ("BEST STREAK", f"{longest}D"),
                          ("CURRENT", f"{current}D"), (f"BEST DAY · {best_day.isoformat()}", str(best))):
-        svg, width = stat(x, y, label, value, theme)
+        svg, width = stat_tile(x, y, label, value, theme)
         body.append(svg)
         x += width + 24
     body += legend(theme)

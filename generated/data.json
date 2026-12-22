@@ -1,4 +1,192 @@
 {
+  "clock": {
+    "commits": 410,
+    "grid": [
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        1,
+        5,
+        3,
+        0,
+        1,
+        1,
+        4,
+        3,
+        3,
+        0
+      ],
+      [
+        3,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        1,
+        7,
+        2,
+        2,
+        5,
+        9,
+        10,
+        7,
+        7,
+        0,
+        1,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        3,
+        1,
+        4,
+        2,
+        1,
+        3,
+        0,
+        7,
+        3,
+        3,
+        0,
+        0,
+        2,
+        3,
+        0
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        4,
+        10,
+        7,
+        3,
+        3,
+        5,
+        0,
+        6,
+        5,
+        4,
+        0,
+        3,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        9,
+        13,
+        9,
+        12,
+        22,
+        9,
+        15,
+        9,
+        20,
+        18,
+        1,
+        1,
+        11,
+        9,
+        1
+      ],
+      [
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        2,
+        0,
+        16,
+        12,
+        1,
+        6,
+        9,
+        8,
+        10,
+        4,
+        1,
+        0,
+        0,
+        2,
+        2
+      ],
+      [
+        1,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        0,
+        4,
+        0,
+        0,
+        2,
+        1,
+        1,
+        2,
+        2,
+        0,
+        1,
+        0,
+        0,
+        1,
+        0
+      ]
+    ],
+    "timezone": "Europe/Paris"
+  },
   "contributions": {
     "days": [
       [
@@ -1844,9 +2032,994 @@
     "Jarjarbin-Studio",
     "OnlineTrafficControl"
   ],
+  "pypi": [
+    {
+      "component": null,
+      "name": "jarbin-c-coding-style",
+      "releases": [
+        [
+          "2.0.0",
+          "2026-12-03",
+          false
+        ],
+        [
+          "2.1.0",
+          "2026-12-04",
+          false
+        ],
+        [
+          "2.2.0",
+          "2026-12-10",
+          false
+        ],
+        [
+          "3.0.0",
+          "2026-12-11",
+          false
+        ],
+        [
+          "3.1.0",
+          "2026-12-11",
+          false
+        ],
+        [
+          "3.2.0",
+          "2026-12-12",
+          false
+        ],
+        [
+          "3.3.0",
+          "2026-12-12",
+          false
+        ],
+        [
+          "3.4.0",
+          "2026-12-13",
+          false
+        ],
+        [
+          "3.5.0",
+          "2026-12-15",
+          false
+        ],
+        [
+          "3.5.1",
+          "2026-12-16",
+          false
+        ],
+        [
+          "3.6.0",
+          "2026-12-16",
+          false
+        ],
+        [
+          "3.6.1",
+          "2026-12-17",
+          false
+        ],
+        [
+          "3.7.0",
+          "2026-12-21",
+          false
+        ],
+        [
+          "3.8.0",
+          "2026-12-22",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/Jarbin-C-Coding-Style",
+      "summary": "Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases.",
+      "url": "https://pypi.org/project/jarbin-c-coding-style/",
+      "version": "3.8.0"
+    },
+    {
+      "component": null,
+      "name": "jarbin-toolkit",
+      "releases": [
+        [
+          "0.1.0",
+          "2026-01-22",
+          false
+        ],
+        [
+          "0.2",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.3",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.4",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.5",
+          "2026-02-12",
+          false
+        ],
+        [
+          "1.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "1.1",
+          "2026-06-11",
+          false
+        ],
+        [
+          "1.2",
+          "2026-06-11",
+          false
+        ],
+        [
+          "1.3",
+          "2026-06-15",
+          false
+        ],
+        [
+          "1.4",
+          "2026-06-15",
+          false
+        ],
+        [
+          "1.5",
+          "2026-07-02",
+          false
+        ],
+        [
+          "1.6",
+          "2026-07-08",
+          false
+        ],
+        [
+          "1.6.1",
+          "2026-09-04",
+          false
+        ],
+        [
+          "1.8",
+          "2026-09-07",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Tools by Jarjarbin06 (Action / Config / Console / Error /JarTest / Log / Time)",
+      "url": "https://pypi.org/project/jarbin-toolkit/",
+      "version": "1.8"
+    },
+    {
+      "component": "JarTest",
+      "name": "jarbin-toolkit-jartest",
+      "releases": [
+        [
+          "0.0.1.0",
+          "2026-04-10",
+          false
+        ],
+        [
+          "0.0.1.2",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.0.1.3",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.0.1.4",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.4",
+          "2026-06-15",
+          false
+        ],
+        [
+          "0.1.4.1",
+          "2026-07-08",
+          false
+        ],
+        [
+          "0.1.5.0",
+          "2026-09-03",
+          false
+        ],
+        [
+          "0.1.5.1",
+          "2026-09-03",
+          false
+        ],
+        [
+          "0.1.5.2",
+          "2026-09-04",
+          false
+        ],
+        [
+          "0.1.5.3",
+          "2026-09-04",
+          false
+        ],
+        [
+          "0.1.5.4",
+          "2026-09-04",
+          false
+        ],
+        [
+          "0.2.0.0",
+          "2026-09-07",
+          false
+        ],
+        [
+          "0.2.1.0",
+          "2026-09-10",
+          false
+        ],
+        [
+          "0.2.2.0",
+          "2026-09-11",
+          false
+        ],
+        [
+          "0.2.2.1",
+          "2026-09-11",
+          false
+        ],
+        [
+          "0.2.2.2",
+          "2026-09-11",
+          false
+        ],
+        [
+          "0.3.0.0",
+          "2026-12-01",
+          false
+        ],
+        [
+          "0.3.0.1",
+          "2026-12-01",
+          false
+        ],
+        [
+          "0.3.0.2",
+          "2026-12-01",
+          false
+        ],
+        [
+          "0.3.0.3",
+          "2026-12-01",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Test tool (Benchmark / Test / Assertion / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-jartest/",
+      "version": "0.3.0.3"
+    },
+    {
+      "component": "Action",
+      "name": "jarbin-toolkit-action",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-21",
+          false
+        ],
+        [
+          "0.1.1.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.1.2.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.1.2.1",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.2.2",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.2.3",
+          "2026-07-08",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.0.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.0.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Action tool (Save / Call / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-action/",
+      "version": "1.0.0.2"
+    },
+    {
+      "component": "Config",
+      "name": "jarbin-toolkit-config",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-22",
+          false
+        ],
+        [
+          "0.1.1.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.1.2.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.1.2.1",
+          "2026-03-13",
+          false
+        ],
+        [
+          "0.1.2.2",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.2.3",
+          "2026-07-08",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.0.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.0.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Config tool (Create / Set / Read / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-config/",
+      "version": "1.0.0.2"
+    },
+    {
+      "component": "Console",
+      "name": "jarbin-toolkit-console",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-21",
+          false
+        ],
+        [
+          "0.1.1.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.1.2.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.1.2.1",
+          "2026-02-13",
+          false
+        ],
+        [
+          "0.1.2.2",
+          "2026-03-16",
+          false
+        ],
+        [
+          "0.1.2.3",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.2.4",
+          "2026-06-15",
+          false
+        ],
+        [
+          "0.1.2.5",
+          "2026-07-08",
+          false
+        ],
+        [
+          "0.1.3.0",
+          "2026-09-11",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.0.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.0.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Console tool (Animate / Print with color / Format / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-console/",
+      "version": "1.0.0.2"
+    },
+    {
+      "component": "Error",
+      "name": "jarbin-toolkit-error",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-22",
+          false
+        ],
+        [
+          "0.1.1.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.1.2.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.1.2.1",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.3",
+          "2026-06-15",
+          false
+        ],
+        [
+          "0.1.4",
+          "2026-06-15",
+          false
+        ],
+        [
+          "0.1.5",
+          "2026-06-15",
+          false
+        ],
+        [
+          "0.1.6",
+          "2026-06-16",
+          false
+        ],
+        [
+          "0.1.6.1",
+          "2026-07-08",
+          false
+        ],
+        [
+          "0.1.6.2",
+          "2026-07-22",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.1.0",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.1.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.1.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Error tool (Formated error / Better visual / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-error/",
+      "version": "1.0.1.2"
+    },
+    {
+      "component": "Log",
+      "name": "jarbin-toolkit-log",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-22",
+          false
+        ],
+        [
+          "0.2.0.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.2.1.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.2.1.1",
+          "2026-02-13",
+          false
+        ],
+        [
+          "0.2.1.2",
+          "2026-03-13",
+          false
+        ],
+        [
+          "0.2.1.3",
+          "2026-03-14",
+          false
+        ],
+        [
+          "0.2.1.4",
+          "2026-03-16",
+          false
+        ],
+        [
+          "0.2.1.5",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.2.2.1",
+          "2026-07-08",
+          false
+        ],
+        [
+          "0.2.3.0",
+          "2026-07-21",
+          false
+        ],
+        [
+          "0.2.3.1",
+          "2026-07-23",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.1.0",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.1.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.1.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Log tool (Create / Log / Read / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-log/",
+      "version": "1.0.1.2"
+    },
+    {
+      "component": "Time",
+      "name": "jarbin-toolkit-time",
+      "releases": [
+        [
+          "0.1.0.0",
+          "2026-01-22",
+          false
+        ],
+        [
+          "0.1.1.0",
+          "2026-02-05",
+          false
+        ],
+        [
+          "0.1.2.0",
+          "2026-02-12",
+          false
+        ],
+        [
+          "0.1.2.1",
+          "2026-06-11",
+          false
+        ],
+        [
+          "0.1.2.2",
+          "2026-07-08",
+          false
+        ],
+        [
+          "1.0.0.0",
+          "2026-10-12",
+          false
+        ],
+        [
+          "1.0.0.1",
+          "2026-10-14",
+          false
+        ],
+        [
+          "1.0.0.2",
+          "2026-10-20",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin06/jarbin-toolkit",
+      "summary": "Time tool (Stop-Watch / Sleep / Pause / etc...)",
+      "url": "https://pypi.org/project/jarbin-toolkit-time/",
+      "version": "1.0.0.2"
+    },
+    {
+      "component": null,
+      "name": "jardiscordengine",
+      "releases": [
+        [
+          "0.1.0",
+          "2026-11-02",
+          false
+        ],
+        [
+          "0.2.0",
+          "2026-11-02",
+          false
+        ],
+        [
+          "0.3.0",
+          "2026-11-03",
+          false
+        ],
+        [
+          "0.3.1",
+          "2026-11-03",
+          false
+        ],
+        [
+          "0.3.2",
+          "2026-11-03",
+          false
+        ],
+        [
+          "0.3.3",
+          "2026-11-09",
+          false
+        ],
+        [
+          "0.3.4",
+          "2026-11-09",
+          false
+        ],
+        [
+          "0.3.5",
+          "2026-11-10",
+          false
+        ],
+        [
+          "0.4.0",
+          "2026-11-18",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin-Studio/JarDiscordEngine",
+      "summary": "Wrapper over PyCord providing simple and easy-to-use API.",
+      "url": "https://pypi.org/project/jardiscordengine/",
+      "version": "0.4.0"
+    },
+    {
+      "component": null,
+      "name": "jarengine",
+      "releases": [
+        [
+          "1.4",
+          "2026-07-02",
+          false
+        ],
+        [
+          "1.4.1",
+          "2026-07-02",
+          false
+        ],
+        [
+          "1.4.2",
+          "2026-07-02",
+          false
+        ],
+        [
+          "1.5",
+          "2026-07-08",
+          false
+        ],
+        [
+          "1.6",
+          "2026-07-09",
+          false
+        ],
+        [
+          "1.7.0",
+          "2026-07-16",
+          false
+        ],
+        [
+          "1.7.1",
+          "2026-07-16",
+          false
+        ],
+        [
+          "1.7.2",
+          "2026-07-16",
+          false
+        ],
+        [
+          "1.7.3",
+          "2026-07-16",
+          false
+        ],
+        [
+          "1.7.4",
+          "2026-07-16",
+          false
+        ],
+        [
+          "1.10.1",
+          "2026-07-23",
+          false
+        ],
+        [
+          "1.10.3",
+          "2026-07-24",
+          false
+        ],
+        [
+          "2.0.0",
+          "2026-10-14",
+          false
+        ],
+        [
+          "2.0.1",
+          "2026-10-14",
+          false
+        ]
+      ],
+      "repository": "Jarjarbin-Studio/JarEngine",
+      "summary": "Wrapper over PyGame providing simple ECS and easy-to-use API.",
+      "url": "https://pypi.org/project/jarengine/",
+      "version": "2.0.1"
+    }
+  ],
+  "radio": [
+    [
+      "2026-12-22",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.8.0"
+    ],
+    [
+      "2026-12-22",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "1 commit"
+    ],
+    [
+      "2026-12-22",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#15 Release/3.8.0"
+    ],
+    [
+      "2026-12-21",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.7.0"
+    ],
+    [
+      "2026-12-21",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "1 commit"
+    ],
+    [
+      "2026-12-21",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#14 Release/3.7.0"
+    ],
+    [
+      "2026-12-17",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.6.1"
+    ],
+    [
+      "2026-12-17",
+      "PUSH",
+      "Jarjarbin06/jarbin-toolkit",
+      "3 commits"
+    ],
+    [
+      "2026-12-17",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "3 commits"
+    ],
+    [
+      "2026-12-17",
+      "PUSH",
+      "Jarjarbin-Studio/JarBot",
+      "2 commits"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "OnlineTrafficControl/OTCBot",
+      "#13 Merge develop into main"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "Jarjarbin06/jarbin-toolkit",
+      "#6 status update"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "Jarjarbin06/jarbin-toolkit",
+      "#5 Merge develop into main"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#13 chore(JCCS-38): Documentation, exception and constants cleaning"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#12 Merge develop into main"
+    ],
+    [
+      "2026-12-17",
+      "MERGE",
+      "Jarjarbin-Studio/JarBot",
+      "#9 Merge develop into main"
+    ],
+    [
+      "2026-12-16",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.6.0"
+    ],
+    [
+      "2026-12-16",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.5.1"
+    ],
+    [
+      "2026-12-16",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "2 commits"
+    ],
+    [
+      "2026-12-16",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#11 Release/3.6.0"
+    ],
+    [
+      "2026-12-16",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#10 Release/3.5.1"
+    ],
+    [
+      "2026-12-15",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.5.0"
+    ],
+    [
+      "2026-12-15",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "1 commit"
+    ],
+    [
+      "2026-12-13",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.4.0"
+    ],
+    [
+      "2026-12-12",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.3.0"
+    ],
+    [
+      "2026-12-12",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.2.0"
+    ],
+    [
+      "2026-12-12",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.1.0"
+    ],
+    [
+      "2026-12-11",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.0.0"
+    ],
+    [
+      "2026-12-10",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v2.2.0"
+    ],
+    [
+      "2026-12-04",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v2.1.0"
+    ]
+  ],
   "repositories": [
     {
       "archived": false,
+      "ci": "FAILURE",
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarBot-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n![project](https://img.shields.io/badge/project-JarBot:SCP-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n",
@@ -1855,13 +3028,34 @@
         "VERSION": "v0.1.0\n"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          21703
+        ],
+        [
+          "Shell",
+          "#89e051",
+          2889
+        ],
+        [
+          "Makefile",
+          "#427819",
+          908
+        ]
+      ],
       "name": "JarBot",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin-Studio",
       "pushed_at": "2026-12-17T12:11:07Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin-Studio/JarBot"
     },
     {
       "archived": false,
+      "ci": "SUCCESS",
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarDiscordEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -1870,13 +3064,34 @@
         "VERSION": "v0.4.0"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          371017
+        ],
+        [
+          "Makefile",
+          "#427819",
+          3719
+        ],
+        [
+          "Shell",
+          "#89e051",
+          216
+        ]
+      ],
       "name": "JarDiscordEngine",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin-Studio",
       "pushed_at": "2026-12-17T12:15:50Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin-Studio/JarDiscordEngine"
     },
     {
       "archived": false,
+      "ci": null,
       "description": "JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development.",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarEngine-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -1885,13 +3100,34 @@
         "VERSION": "v2.0.1"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          497800
+        ],
+        [
+          "Makefile",
+          "#427819",
+          3714
+        ],
+        [
+          "Shell",
+          "#89e051",
+          202
+        ]
+      ],
       "name": "JarEngine",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin-Studio",
       "pushed_at": "2026-12-17T12:15:53Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin-Studio/JarEngine"
     },
     {
       "archived": false,
+      "ci": null,
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarMineSwipe-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)\n",
@@ -1900,13 +3136,24 @@
         "VERSION": "v0.1.1\n"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          11293
+        ]
+      ],
       "name": "JarMineSwipe",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin-Studio",
       "pushed_at": "2026-12-17T12:15:56Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin-Studio/JarMineSwipe"
     },
     {
       "archived": false,
+      "ci": null,
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarSnake-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)\n",
@@ -1915,43 +3162,24 @@
         "VERSION": "v0.1.0\n"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          7994
+        ]
+      ],
       "name": "JarSnake",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin-Studio",
       "pushed_at": "2026-12-17T12:15:59Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin-Studio/JarSnake"
     },
     {
       "archived": false,
-      "description": "BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game.",
-      "files": {
-        "BADGES": "![project](https://img.shields.io/badge/project-BSCP-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![game](https://img.shields.io/badge/domain-game-F1C40F?style=flat-square)",
-        "DEPENDS": null,
-        "STATUS": "![status](https://img.shields.io/badge/status-WIP-orange?style=flat-square)",
-        "VERSION": "v1.0.0"
-      },
-      "language": "Python",
-      "name": "BSCP",
-      "owner": "Jarjarbin06",
-      "pushed_at": "2026-06-12T10:09:22Z",
-      "url": "https://github.com/Jarjarbin06/BSCP"
-    },
-    {
-      "archived": false,
-      "description": "CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. ",
-      "files": {
-        "BADGES": "![project](https://img.shields.io/badge/project-CGE-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-game](https://img.shields.io/badge/type-game%2Fengine-1ABC9C?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![experimental](https://img.shields.io/badge/architecture-experimental-8E44AD?style=flat-square)",
-        "DEPENDS": null,
-        "STATUS": "![status](https://img.shields.io/badge/status-experimental-purple?style=flat-square)",
-        "VERSION": "v0.1.1"
-      },
-      "language": "Python",
-      "name": "CLI-Game-Engine",
-      "owner": "Jarjarbin06",
-      "pushed_at": "2026-06-12T10:08:52Z",
-      "url": "https://github.com/Jarjarbin06/CLI-Game-Engine"
-    },
-    {
-      "archived": false,
+      "ci": "FAILURE",
       "description": "Epitech Libs, Tools & Templates",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-LibFile-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibFlag-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibLList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibNewCSFML-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![engine](https://img.shields.io/badge/domain-engine-E67E22?style=flat-square)![wrapper](https://img.shields.io/badge/architecture-wrapper-9B59B6?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)\n![project](https://img.shields.io/badge/project-LibNewError-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibPrint-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-core](https://img.shields.io/badge/type-core%20system-34495E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibStr-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibTwoDList-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-lib](https://img.shields.io/badge/type-c%20library-A8B9CC?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)\n![project](https://img.shields.io/badge/project-LibUtils-7c7c7c?style=flat-square)![c](https://img.shields.io/badge/language-c-A8B9CC?style=flat-square)![c-system](https://img.shields.io/badge/type-system%20utility-5D6D7E?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)![lowlevel](https://img.shields.io/badge/quality-low--level-2C3E50?style=flat-square)",
@@ -1960,28 +3188,39 @@
         "VERSION": "v1.0.7"
       },
       "language": "C",
+      "languages": [
+        [
+          "C",
+          "#555555",
+          367779
+        ],
+        [
+          "Makefile",
+          "#427819",
+          52497
+        ],
+        [
+          "Shell",
+          "#89e051",
+          7212
+        ],
+        [
+          "CMake",
+          "#DA3434",
+          3494
+        ]
+      ],
       "name": "Epitech_Base",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-17T12:15:37Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/Epitech_Base"
     },
     {
       "archived": false,
-      "description": "Console tools (animation/colored printing/formating/etc)",
-      "files": {
-        "BADGES": null,
-        "DEPENDS": null,
-        "STATUS": null,
-        "VERSION": null
-      },
-      "language": "Python",
-      "name": "epitech_console",
-      "owner": "Jarjarbin06",
-      "pushed_at": "2026-01-19T18:55:19Z",
-      "url": "https://github.com/Jarjarbin06/epitech_console"
-    },
-    {
-      "archived": false,
+      "ci": null,
       "description": "Tool to create and manipulate graphs",
       "files": {
         "BADGES": null,
@@ -1990,13 +3229,24 @@
         "VERSION": null
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          31031
+        ]
+      ],
       "name": "Graph",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-02-18T11:01:56Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/Graph"
     },
     {
       "archived": false,
+      "ci": "SUCCESS",
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -2005,13 +3255,106 @@
         "VERSION": "v3.8.0\n"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          14571366
+        ],
+        [
+          "TypeScript",
+          "#3178c6",
+          14623
+        ],
+        [
+          "C++",
+          "#f34b7d",
+          14572
+        ],
+        [
+          "Makefile",
+          "#427819",
+          9505
+        ],
+        [
+          "Shell",
+          "#89e051",
+          4417
+        ],
+        [
+          "C",
+          "#555555",
+          488
+        ]
+      ],
       "name": "Jarbin-C-Coding-Style",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-22T11:46:46Z",
+      "releases": [
+        [
+          "v3.8.0",
+          "2026-12-22"
+        ],
+        [
+          "v3.7.0",
+          "2026-12-21"
+        ],
+        [
+          "v3.6.1",
+          "2026-12-17"
+        ],
+        [
+          "v3.6.0",
+          "2026-12-16"
+        ],
+        [
+          "v3.5.1",
+          "2026-12-16"
+        ],
+        [
+          "v3.5.0",
+          "2026-12-15"
+        ],
+        [
+          "v3.4.0",
+          "2026-12-13"
+        ],
+        [
+          "v3.3.0",
+          "2026-12-12"
+        ],
+        [
+          "v3.2.0",
+          "2026-12-12"
+        ],
+        [
+          "v3.1.0",
+          "2026-12-12"
+        ],
+        [
+          "v3.0.0",
+          "2026-12-11"
+        ],
+        [
+          "v2.2.0",
+          "2026-12-10"
+        ],
+        [
+          "v2.1.0",
+          "2026-12-04"
+        ],
+        [
+          "v2.0.0",
+          "2026-12-03"
+        ]
+      ],
       "url": "https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"
     },
     {
       "archived": false,
+      "ci": "SUCCESS",
       "description": "",
       "files": {
         "BADGES": "",
@@ -2020,13 +3363,24 @@
         "VERSION": "v0.0.0"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          18914
+        ]
+      ],
       "name": "Jarbin-GitHub-Template",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-17T12:15:40Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/Jarbin-GitHub-Template"
     },
     {
       "archived": false,
+      "ci": "FAILURE",
       "description": "Library containing home made tools/modules by Jarjarbin06",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-Jarbin--ToolKit-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Action-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Config-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Console-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Error-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:JarTest-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Log-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)\n![project](https://img.shields.io/badge/project-Jarbin--ToolKit:Time-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)",
@@ -2035,13 +3389,29 @@
         "VERSION": "v2.0"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          712918
+        ],
+        [
+          "Makefile",
+          "#427819",
+          36036
+        ]
+      ],
       "name": "jarbin-toolkit",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-17T16:51:21Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/jarbin-toolkit"
     },
     {
       "archived": false,
+      "ci": null,
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JarbinLocalAPI-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![core](https://img.shields.io/badge/architecture-core-8E44AD?style=flat-square)",
@@ -2050,13 +3420,44 @@
         "VERSION": "v0.2.0"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          62846
+        ],
+        [
+          "HTML",
+          "#e34c26",
+          37612
+        ],
+        [
+          "JavaScript",
+          "#f1e05a",
+          15197
+        ],
+        [
+          "CSS",
+          "#663399",
+          13679
+        ],
+        [
+          "Makefile",
+          "#427819",
+          3505
+        ]
+      ],
       "name": "JarbinLocalAPI",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-17T12:15:44Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/JarbinLocalAPI"
     },
     {
       "archived": false,
+      "ci": "SUCCESS",
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-Portfolio-7c7c7c?style=flat-square)![javascript](https://img.shields.io/badge/language-javascript-F7DF1E?style=flat-square)\n",
@@ -2065,13 +3466,34 @@
         "VERSION": "v1.0.0\n"
       },
       "language": "JavaScript",
+      "languages": [
+        [
+          "JavaScript",
+          "#f1e05a",
+          14596
+        ],
+        [
+          "HTML",
+          "#e34c26",
+          9669
+        ],
+        [
+          "CSS",
+          "#663399",
+          7463
+        ]
+      ],
       "name": "jarjarbin-cloud-flare",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2026-12-17T12:15:47Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/jarjarbin-cloud-flare"
     },
     {
       "archived": false,
+      "ci": null,
       "description": "tool to manipulate noise maps",
       "files": {
         "BADGES": null,
@@ -2080,13 +3502,29 @@
         "VERSION": null
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          84280
+        ],
+        [
+          "Shell",
+          "#89e051",
+          381
+        ]
+      ],
       "name": "map_tool",
+      "open_issues": 0,
+      "open_prs": 0,
       "owner": "Jarjarbin06",
       "pushed_at": "2025-11-10T07:26:52Z",
+      "releases": [],
       "url": "https://github.com/Jarjarbin06/map_tool"
     },
     {
       "archived": false,
+      "ci": "SUCCESS",
       "description": "",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-OTCBot-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)\n",
@@ -2095,9 +3533,34 @@
         "VERSION": "v2.0.0\n"
       },
       "language": "Python",
+      "languages": [
+        [
+          "Python",
+          "#3572A5",
+          39922
+        ],
+        [
+          "PowerShell",
+          "#012456",
+          3686
+        ],
+        [
+          "Shell",
+          "#89e051",
+          2850
+        ],
+        [
+          "Makefile",
+          "#427819",
+          887
+        ]
+      ],
       "name": "OTCBot",
+      "open_issues": 1,
+      "open_prs": 0,
       "owner": "OnlineTrafficControl",
       "pushed_at": "2026-12-17T12:13:17Z",
+      "releases": [],
       "url": "https://github.com/OnlineTrafficControl/OTCBot"
     }
   ]

@@ -204,3 +204,90 @@ def flap(x: float, y: float, width: float, height: float, theme: dict) -> str:
     mid = y + height / 2
     return (f'<rect x="{x}" y="{y}" width="{width}" height="{height}" rx="4" fill="{theme["tile"]}"/>'
             f'<line x1="{x}" y1="{mid}" x2="{x + width}" y2="{mid}" stroke="{theme["bg"]}" stroke-opacity="0.7"/>')
+
+
+def stat_tile(x: float, y: float, label: str, value: str, theme: dict) -> tuple[str, float]:
+    """Flap tile holding a value, its label on the right; returns the SVG and its total width."""
+    width = 14 + text_width(value, 14)
+    svg = (f"{flap(x, y, width, 26, theme)}"
+           f'<text x="{x + width / 2:.1f}" y="{y + 18}" text-anchor="middle" font-size="14" font-weight="700" '
+           f'fill="{theme["cyan"]}">{esc(value)}</text>'
+           f'<text x="{x + width + 8:.1f}" y="{y + 17}" font-size="10" letter-spacing="2" '
+           f'fill="{theme["muted"]}">{esc(label)}</text>')
+    return svg, width + 8 + text_width(label, 10, spacing=2)
+
+
+def heading(width: int, title: str, subtitle: str, count: str, note: str, theme: dict,
+            compact: bool = False) -> list[str]:
+    """Panel header: glowing title, subtitle, count and note on the right, neon rule.
+
+    compact: the smaller header of a half-width panel.
+    """
+    if compact:
+        margin, size, spacing, base, gap, rule, small = 24, 20, 4, 40, 18, 68, 10
+    else:
+        margin, size, spacing, base, gap, rule, small = 28, 26, 6, 44, 20, 74, 11
+    right = width - margin
+    return [
+        f'<text x="{margin}" y="{base}" font-size="{size}" font-weight="800" letter-spacing="{spacing}" '
+        f'fill="{theme["orange"]}"{glow(theme)}>{esc(title)}</text>',
+        f'<text x="{margin + 2}" y="{base + gap}" font-size="{small}" letter-spacing="{spacing // 2 + 1}" '
+        f'fill="{theme["teal"]}">{esc(subtitle)}</text>',
+        f'<text x="{right}" y="{base}" text-anchor="end" font-size="{small + 2}" font-weight="700" '
+        f'letter-spacing="{spacing // 2}" fill="{theme["pink"]}">{esc(count)}</text>',
+        f'<text x="{right}" y="{base + gap}" text-anchor="end" font-size="{small - 1}" letter-spacing="2" '
+        f'fill="{theme["muted"]}">{esc(note)}</text>',
+        f'<rect x="{margin}" y="{rule}" width="{width - 2 * margin}" height="2" rx="1" fill="url(#neon)"{glow(theme)}/>',
+    ]
+
+
+def bars(values: list[int], labels: list[str], x: float, y: float, width: float, height: float, theme: dict,
+         delay: float = 0) -> list[str]:
+    """Vertical bars sharing a baseline at y + height; the highest one glows in cyan, values on top."""
+    if not values:
+        return []
+    top = max(values) or 1
+    slot = width / len(values)
+    bar = max(4.0, slot - 10)
+    out = [f'<line x1="{x}" y1="{y + height + 0.5}" x2="{x + width}" y2="{y + height + 0.5}" '
+           f'stroke="{theme["grid"]}"/>']
+    for index, (value, label) in enumerate(zip(values, labels)):
+        left = x + index * slot + (slot - bar) / 2
+        tall = height * value / top
+        peak = value == top and value > 0
+        color = theme["cyan"] if peak else theme["teal"]
+        out.append(
+            f"<g>{fade_in(delay + 0.05 * index, 0.3)}"
+            f'<rect x="{left:.1f}" y="{y + height - tall:.1f}" width="{bar:.1f}" height="{max(tall, 1):.1f}" rx="2" '
+            f'fill="{color}" fill-opacity="{1 if peak else 0.7}"{glow(theme) if peak else ""}/>'
+            f'<text x="{left + bar / 2:.1f}" y="{y + height - tall - 4:.1f}" text-anchor="middle" font-size="9" '
+            f'fill="{theme["text"] if peak else theme["muted"]}">{value}</text>'
+            f'<text x="{left + bar / 2:.1f}" y="{y + height + 14:.1f}" text-anchor="middle" font-size="9" '
+            f'letter-spacing="1" fill="{theme["muted"]}">{esc(label)}</text></g>'
+        )
+    return out
+
+
+def version_tiles(items: list[tuple[str, str, str, bool]], x0: float, y: float, width: float, theme: dict,
+                  cols: int = 5, height: float = 24, gap: float = 8) -> tuple[list[str], float]:
+    """Grid of version tiles, left to right then top to bottom.
+
+    items: (version, note on the right, color, outlined). Returns the SVG and the height used.
+    """
+    tile_w = (width - (cols - 1) * gap) / cols
+    out = []
+    for position, (label, note, tone, outlined) in enumerate(items):
+        col, row = position % cols, position // cols
+        x = x0 + col * (tile_w + gap)
+        top = y + row * (height + 6)
+        stroke = f' stroke="{tone}" stroke-opacity="0.7"' if outlined else ""
+        out.append(f'<rect x="{x:.1f}" y="{top}" width="{tile_w:.1f}" height="{height}" rx="5" '
+                   f'fill="{theme["tile"]}"{stroke}/>'
+                   f'<rect x="{x + 8:.1f}" y="{top + height / 2 - 3}" width="6" height="6" fill="{tone}" '
+                   f'transform="rotate(45 {x + 11:.1f} {top + height / 2})"/>'
+                   f'<text x="{x + 22:.1f}" y="{top + 16}" font-size="12" font-weight="700" fill="{tone}">'
+                   f"{esc(truncate(label, 11))}</text>"
+                   f'<text x="{x + tile_w - 8:.1f}" y="{top + 16}" text-anchor="end" font-size="10" '
+                   f'fill="{theme["muted"]}">{esc(note)}</text>')
+    rows = (len(items) + cols - 1) // cols
+    return out, rows * (height + 6) - 6 if rows else 0

@@ -18,6 +18,12 @@
 </picture>
 
 <p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/health-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/health-light.svg"><img src="assets/health-dark.svg" width="49%" alt="Fleet health: STATUS of the listed projects and standard files of every repository"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/fuel-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/fuel-light.svg"><img src="assets/fuel-dark.svg" width="49%" alt="Fuel mix: code of the listed projects by language"></picture>
+</p>
+
+
+<p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/kits-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/kits-light.svg"><img src="assets/sections/kits-dark.svg" width="100%" alt="Kits: 3 kits · 17 tools"></picture>
 <a href="https://github.com/Jarjarbin06/jarbin-toolkit"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/jarbin-toolkit-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/jarbin-toolkit-light.svg"><img src="assets/cards/jarbin-toolkit-dark.svg" width="100%" alt="jarbin-toolkit: Library containing home made tools/modules by Jarjarbin06"></picture></a>
 <a href="https://github.com/Jarjarbin06/Epitech_Base"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/Epitech_Base-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/Epitech_Base-light.svg"><img src="assets/cards/Epitech_Base-dark.svg" width="100%" alt="Epitech_Base: Epitech Libs, Tools &amp; Templates"></picture></a>
@@ -25,13 +31,11 @@
 </p>
 
 <p align="center">
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/games-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/games-light.svg"><img src="assets/sections/games-dark.svg" width="100%" alt="Games &amp; Engines: 6 projects"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/sections/games-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/sections/games-light.svg"><img src="assets/sections/games-dark.svg" width="100%" alt="Games &amp; Engines: 4 projects"></picture>
 <a href="https://github.com/Jarjarbin-Studio/JarSnake"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarSnake-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarSnake-light.svg"><img src="assets/cards/JarSnake-dark.svg" width="49%" alt="JarSnake: no description"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarMineSwipe"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarMineSwipe-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarMineSwipe-light.svg"><img src="assets/cards/JarMineSwipe-dark.svg" width="49%" alt="JarMineSwipe: no description"></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarEngine-light.svg"><img src="assets/cards/JarEngine-dark.svg" width="49%" alt="JarEngine: JarEngine is a lightweight Python wrapper over pygame for building modular game systems. It is currently in early development."></picture></a>
 <a href="https://github.com/Jarjarbin-Studio/JarDiscordEngine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/JarDiscordEngine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/JarDiscordEngine-light.svg"><img src="assets/cards/JarDiscordEngine-dark.svg" width="49%" alt="JarDiscordEngine: no description"></picture></a>
-<a href="https://github.com/Jarjarbin06/BSCP"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/BSCP-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/BSCP-light.svg"><img src="assets/cards/BSCP-dark.svg" width="49%" alt="BSCP: BSCP – Foundation Architect: Build, secure, and manage your own SCP facility in this immersive strategy and management game."></picture></a>
-<a href="https://github.com/Jarjarbin06/CLI-Game-Engine"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/cards/CLI-Game-Engine-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cards/CLI-Game-Engine-light.svg"><img src="assets/cards/CLI-Game-Engine-dark.svg" width="49%" alt="CLI-Game-Engine: CLI Game Engine (CGE) is a modular and extensible Python command-line game engine. It allows you to create ASCII games with real-time scene, entity, and event management. The engine provides optimized text rendering, responsive keyboard input, and configuration tools. "></picture></a>
 </p>
 
 <p align="center">
@@ -48,7 +52,22 @@
   <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
 </picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions-dark.svg" width="100%" alt="Contribution logbook: GitHub contributions per day over the last year"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions-dark.svg" width="100%" alt="Contribution logbook: GitHub contributions per day, month and weekday over the last year"></picture>
+
+
+<p align="center">
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/clock-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/clock-light.svg"><img src="assets/clock-dark.svg" width="49%" alt="Shift clock: commits of the last year by weekday and hour"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/holding-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/holding-light.svg"><img src="assets/holding-dark.svg" width="49%" alt="Holding pattern: projects with failing CI, open issues or open pull requests"></picture>
+</p>
+
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flightplan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/flightplan-light.svg"><img src="assets/flightplan-dark.svg" width="100%" alt="Flight plan: every release of every repository, on a timeline and in a full release log"></picture>
+
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cargo-light.svg"><img src="assets/cargo-dark.svg" width="100%" alt="Cargo manifest: Python packages on PyPI, latest versions and every version"></picture>
+
+
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/radio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/radio-light.svg"><img src="assets/radio-dark.svg" width="100%" alt="Radio log: the latest public contributions"></picture>
 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg"><img src="assets/ecosystem-dark.svg" width="100%" alt="Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"></picture>

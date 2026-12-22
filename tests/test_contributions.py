@@ -52,3 +52,11 @@ class ContributionsTest(unittest.TestCase):
 
 if __name__ == "__main__":
     unittest.main()
+
+
+class ExtrasTest(unittest.TestCase):
+    def test_monthly_and_weekdays(self):
+        from contributions import monthly, weekdays
+        days = parse(calendar([1] * 14, start=date(2026, 1, 25)))  # Sunday 25 Jan to Saturday 7 Feb
+        self.assertEqual(monthly(days), [("JAN", 7), ("FEB", 7)])
+        self.assertEqual(weekdays(days), [2] * 7)

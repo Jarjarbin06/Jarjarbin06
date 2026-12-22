@@ -21,14 +21,21 @@ from banner import banner_svg
 from board import board_svg
 from briefing import briefing_svg
 from cards import card_or_rack
+from cargo import cargo_svg
+from clock import clock_svg
 from contributions import contributions_svg
-from ecosystem import ecosystem_svg
+from ecosystem import ecosystem_svg, usage
 from extra import extra_markdown, extra_panels
 from files import write_if_changed
+from flightplan import flightplan_svg
+from fuel import fuel_svg
+from health import health_svg
+from holding import holding_svg
 from markup import picture
 from offduty import offduty_svg
 from projects import SECTIONS, Project, by_last_push, load_projects, section_of
 from radar import radar_svg
+from radio import radio_svg
 from standards import standards_pages, standards_panels
 from strips import link_svg, plural, section_svg, slug
 
@@ -93,8 +100,19 @@ def ecosystem_markdown(has_map: bool) -> str:
 def contributions_markdown(has_log: bool) -> str:
     if not has_log:
         return ""
-    alt = "Contribution logbook: GitHub contributions per day over the last year"
+    alt = "Contribution logbook: GitHub contributions per day, month and weekday over the last year"
     return picture("assets/contributions", alt, "100%") + "\n"
+
+
+def panel_markdown(name: str, alt: str, present: bool) -> str:
+    """A full-width panel, or nothing when it has nothing to show."""
+    return picture(f"assets/{name}", alt, "100%") + "\n" if present else ""
+
+
+def pair_markdown(panels: list[tuple[str, str, bool]]) -> str:
+    """Half-width panels side by side; the ones with nothing to show are left out."""
+    items = [picture(f"assets/{name}", alt, "49%") for name, alt, present in panels if present]
+    return '<p align="center">\n' + "\n".join(items) + "\n</p>\n" if items else ""
 
 
 def links_markdown(config: dict) -> str:
@@ -199,7 +217,24 @@ def main(today: date | None = None) -> int:
     maps = {m: ecosystem_svg(projects, config, m) for m in MODES}
     changed += sync_panel("ecosystem", {m: svg for m, (svg, _) in maps.items()})
     depends_issues = maps[MODES[0]][1]
-    cards = {f"{p.name}-{mode}.svg": card_or_rack(p, config, mode) for p in shown for mode in MODES}
+    # Panels fed by the extended fetch: absent until data.json carries the commit clock
+    extended = "clock" in data
+    warnings = sum(1 for line in lint(projects, depends_issues)[0].splitlines()[1:])
+    panels = {
+        "health": {m: health_svg(projects, warnings, config, m) for m in MODES},
+        "fuel": {m: fuel_svg(shown, config, m) if extended else None for m in MODES},
+        "holding": {m: holding_svg(shown, config, m) if extended else None for m in MODES},
+        "clock": {m: clock_svg(data.get("clock"), config, m) for m in MODES},
+        "flightplan": {m: flightplan_svg(projects, config, m, today) for m in MODES},
+        "radio": {m: radio_svg(data.get("radio"), config, m) for m in MODES},
+        "cargo": {m: cargo_svg(data.get("pypi"), projects, config, m) for m in MODES},
+    }
+    for name, variants in panels.items():
+        changed += sync_panel(name, variants)
+    present = {name: variants[MODES[0]] is not None for name, variants in panels.items()}
+    used = usage(projects)
+    cards = {f"{p.name}-{mode}.svg": card_or_rack(p, config, mode, used.get(p.full_name))
+             for p in shown for mode in MODES}
     changed += sync_cards(cards)
     strips = {f"{key}-{mode}.svg": section_svg(title, counts, mode, config)
               for key, title, _, counts in section_groups(shown, overrides) for mode in MODES}
@@ -212,7 +247,22 @@ def main(today: date | None = None) -> int:
         TEMPLATE.read_text(encoding="utf-8"),
         {
             "SECTIONS": sections_markdown(shown, overrides),
+            "FLEET": pair_markdown([
+                ("health", "Fleet health: STATUS of the listed projects and standard files of every repository",
+                 present["health"]),
+                ("fuel", "Fuel mix: code of the listed projects by language", present["fuel"]),
+            ]),
             "CONTRIBUTIONS": contributions_markdown(logs[MODES[0]] is not None),
+            "OPERATIONS": pair_markdown([
+                ("clock", "Shift clock: commits of the last year by weekday and hour", present["clock"]),
+                ("holding", "Holding pattern: projects with failing CI, open issues or open pull requests",
+                 present["holding"]),
+            ]),
+            "FLIGHTPLAN": panel_markdown("flightplan", "Flight plan: every release of every repository, on a timeline and in a full release log",
+                                         present["flightplan"]),
+            "CARGO": panel_markdown("cargo", "Cargo manifest: Python packages on PyPI, latest versions and every "
+                                    "version", present["cargo"]),
+            "RADIO": panel_markdown("radio", "Radio log: the latest public contributions", present["radio"]),
             "ECOSYSTEM": ecosystem_markdown(maps[MODES[0]][0] is not None),
             "LINKS": links_markdown(config),
         },
