@@ -48,6 +48,7 @@
   <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
 </picture>
 
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions-dark.svg" width="100%" alt="Contribution logbook: GitHub contributions per day over the last year"></picture>
 
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/ecosystem-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/ecosystem-light.svg"><img src="assets/ecosystem-dark.svg" width="100%" alt="Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"></picture>
