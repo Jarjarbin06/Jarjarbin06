@@ -24,6 +24,8 @@
   <img src="assets/radar-dark.svg" width="100%" alt="Activity radar: every project placed by the age of its last push">
 </picture>
 
+<!-- GENERATED:CONTRIBUTIONS -->
+
 <!-- GENERATED:ECOSYSTEM -->
 
 <a href="EXTRA.md"><picture>

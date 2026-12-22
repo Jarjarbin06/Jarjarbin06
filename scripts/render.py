@@ -21,6 +21,7 @@ from banner import banner_svg
 from board import board_svg
 from briefing import briefing_svg
 from cards import card_or_rack
+from contributions import contributions_svg
 from ecosystem import ecosystem_svg
 from extra import extra_markdown, extra_panels
 from files import write_if_changed
@@ -87,6 +88,13 @@ def ecosystem_markdown(has_map: bool) -> str:
         return ""
     alt = "Ecosystem map: which repositories and kit components each project uses, from the DEPENDS files"
     return picture("assets/ecosystem", alt, "100%") + "\n"
+
+
+def contributions_markdown(has_log: bool) -> str:
+    if not has_log:
+        return ""
+    alt = "Contribution logbook: GitHub contributions per day over the last year"
+    return picture("assets/contributions", alt, "100%") + "\n"
 
 
 def links_markdown(config: dict) -> str:
@@ -185,6 +193,8 @@ def main(today: date | None = None) -> int:
     changed += sync_panel("briefing", {m: briefing_svg(config, m) if config.get("briefing") else None for m in MODES})
     changed += sync_panel("board", {m: board_svg(shown, config, m) for m in MODES})
     changed += sync_panel("radar", {m: radar_svg(shown, config, m, today) for m in MODES})
+    logs = {m: contributions_svg(data.get("contributions"), config, m) for m in MODES}
+    changed += sync_panel("contributions", logs)
     changed += sync_panel("offduty", {m: offduty_svg(config, m) if config.get("offduty") else None for m in MODES})
     maps = {m: ecosystem_svg(projects, config, m) for m in MODES}
     changed += sync_panel("ecosystem", {m: svg for m, (svg, _) in maps.items()})
@@ -202,6 +212,7 @@ def main(today: date | None = None) -> int:
         TEMPLATE.read_text(encoding="utf-8"),
         {
             "SECTIONS": sections_markdown(shown, overrides),
+            "CONTRIBUTIONS": contributions_markdown(logs[MODES[0]] is not None),
             "ECOSYSTEM": ecosystem_markdown(maps[MODES[0]][0] is not None),
             "LINKS": links_markdown(config),
         },

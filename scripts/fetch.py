@@ -1,7 +1,8 @@
 """Fetch the public repositories of the configured owners and write generated/data.json.
 
 One GraphQL query per owner (and per page of 100 repositories) reads the repository
-fields and the VERSION, STATUS, BADGES and DEPENDS files at once.
+fields and the VERSION, STATUS, BADGES and DEPENDS files at once. One more query reads
+the contribution calendar of the profile owner over the last year.
 
 Token: GH_TOKEN, then GITHUB_TOKEN, then `gh auth token`. Locally:
     envchain github python3 scripts/fetch.py
@@ -50,6 +51,22 @@ query($login: String!, $after: String) {
 }
 """
 
+CONTRIBUTIONS_QUERY = """
+query($login: String!) {
+  user(login: $login) {
+    contributionsCollection {
+      contributionCalendar {
+        totalContributions
+        weeks { contributionDays { date contributionCount contributionLevel } }
+      }
+    }
+  }
+}
+"""
+
+# GitHub's quartile names, as the 0-4 intensity of a calendar cell
+LEVELS = {"NONE": 0, "FIRST_QUARTILE": 1, "SECOND_QUARTILE": 2, "THIRD_QUARTILE": 3, "FOURTH_QUARTILE": 4}
+
 
 def github_token() -> str | None:
     for name in ("GH_TOKEN", "GITHUB_TOKEN"):
@@ -97,6 +114,17 @@ def fetch_owner(login: str, token: str) -> list[dict]:
         after = page["pageInfo"]["endCursor"]
 
 
+def fetch_contributions(login: str, token: str) -> dict:
+    """{"total": n, "days": [[date, count, level], ...]}, oldest day first, weeks starting on Sunday."""
+    user = graphql(CONTRIBUTIONS_QUERY, {"login": login}, token)["user"]
+    if user is None:
+        raise RuntimeError(f"user '{login}' not found")
+    calendar = user["contributionsCollection"]["contributionCalendar"]
+    days = [[day["date"], day["contributionCount"], LEVELS.get(day["contributionLevel"], 0)]
+            for week in calendar["weeks"] for day in week["contributionDays"]]
+    return {"total": calendar["totalContributions"], "days": days}
+
+
 def normalize(node: dict) -> dict:
     return {
         "owner": node["owner"]["login"],
@@ -133,10 +161,12 @@ def main() -> int:
         return 1
     try:
         nodes = {login: fetch_owner(login, token) for login in sources["owners"]}
+        contributions = fetch_contributions(config["profile"]["name"], token)
     except RuntimeError as error:
         print(f"fetch failed: {error}", file=sys.stderr)
         return 1
     snapshot = build_snapshot(nodes, sources.get("ignore", []))
+    snapshot["contributions"] = contributions
     content = json.dumps(snapshot, indent=2, ensure_ascii=False, sort_keys=True) + "\n"
     changed = write_if_changed(OUTPUT, content)
     print(f"{len(snapshot['repositories'])} repositories, data.json {'updated' if changed else 'unchanged'}")
