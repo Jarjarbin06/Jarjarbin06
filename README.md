@@ -35,7 +35,7 @@
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/radar-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/radar-light.svg"><img src="assets/radar-dark.svg" width="100%" alt="Activity radar: 11 projects by age of their last push, 11 within 30 days"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions-dark.svg" width="100%" alt="Contribution logbook: 772 contributions in the last year, 142 active days, best streak 10 days, current streak 2 days"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/contributions-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/contributions-light.svg"><img src="assets/contributions-dark.svg" width="100%" alt="Contribution logbook: 774 contributions in the last year, 142 active days, best streak 10 days, current streak 2 days"></picture>
 
 <p align="center">
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/clock-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/clock-light.svg"><img src="assets/clock-dark.svg" width="49%" alt="Shift clock: 410 commits, peak at 16:00, busiest on THU, Europe/Paris time"></picture>
