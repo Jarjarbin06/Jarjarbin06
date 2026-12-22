@@ -162,12 +162,12 @@
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
         "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Config\njarbin-toolkit:Time\njarbin-toolkit:Log\njarbin-toolkit:Console\n# tests\njarbin-toolkit:JarTest\n",
         "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
-        "VERSION": "v3.7.0\n"
+        "VERSION": "v3.8.0\n"
       },
       "language": "Python",
       "name": "Jarbin-C-Coding-Style",
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-21T15:30:34Z",
+      "pushed_at": "2026-12-22T11:31:03Z",
       "url": "https://github.com/Jarjarbin06/Jarbin-C-Coding-Style"
     },
     {
