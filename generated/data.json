@@ -96,14 +96,14 @@
         10,
         7,
         3,
-        3,
+        4,
         5,
         0,
         5,
         5,
         4,
         0,
-        3,
+        2,
         1
       ],
       [
@@ -2026,11 +2026,11 @@
       ],
       [
         "2026-12-23",
-        0,
-        0
+        2,
+        1
       ]
     ],
-    "total": 774
+    "total": 776
   },
   "owners": [
     "Jarjarbin06",
@@ -2846,6 +2846,18 @@
   ],
   "radio": [
     [
+      "2026-12-23",
+      "PUSH",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "1 commit"
+    ],
+    [
+      "2026-12-23",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#17 Release/3.9.1"
+    ],
+    [
       "2026-12-22",
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
@@ -2972,22 +2984,10 @@
       "2 commits"
     ],
     [
-      "2026-12-16",
-      "MERGE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "#11 Release/3.6.0"
-    ],
-    [
       "2026-12-15",
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.5.0"
-    ],
-    [
-      "2026-12-15",
-      "PUSH",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "1 commit"
     ],
     [
       "2026-12-13",
@@ -3256,13 +3256,13 @@
     },
     {
       "archived": false,
-      "ci": "SUCCESS",
+      "ci": "PENDING",
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
         "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Config\njarbin-toolkit:Time\njarbin-toolkit:Log\njarbin-toolkit:Console\n# tests\njarbin-toolkit:JarTest\n",
         "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
-        "VERSION": "v3.9.0\n"
+        "VERSION": "v3.9.1\n"
       },
       "language": "Python",
       "languages": [
@@ -3301,7 +3301,7 @@
       "open_issues": 0,
       "open_prs": 0,
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-23T10:27:50Z",
+      "pushed_at": "2026-12-23T14:38:04Z",
       "releases": [
         [
           "v3.9.0",
