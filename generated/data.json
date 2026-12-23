@@ -103,8 +103,8 @@
         5,
         4,
         0,
-        2,
-        1
+        1,
+        2
       ],
       [
         0,
@@ -2026,11 +2026,11 @@
       ],
       [
         "2026-12-23",
-        2,
+        4,
         1
       ]
     ],
-    "total": 776
+    "total": 778
   },
   "owners": [
     "Jarjarbin06",
@@ -2116,12 +2116,17 @@
           "3.9.0",
           "2026-12-22",
           false
+        ],
+        [
+          "3.9.1",
+          "2026-12-23",
+          false
         ]
       ],
       "repository": "Jarjarbin06/Jarbin-C-Coding-Style",
       "summary": "Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases.",
       "url": "https://pypi.org/project/jarbin-c-coding-style/",
-      "version": "3.9.0"
+      "version": "3.9.1"
     },
     {
       "component": null,
@@ -2847,9 +2852,21 @@
   "radio": [
     [
       "2026-12-23",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.9.1"
+    ],
+    [
+      "2026-12-23",
       "PUSH",
       "Jarjarbin06/Jarbin-C-Coding-Style",
-      "1 commit"
+      "2 commits"
+    ],
+    [
+      "2026-12-23",
+      "MERGE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "#18 Release/3.9.2"
     ],
     [
       "2026-12-23",
@@ -2956,12 +2973,6 @@
     [
       "2026-12-17",
       "MERGE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "#12 Merge develop into main"
-    ],
-    [
-      "2026-12-17",
-      "MERGE",
       "Jarjarbin-Studio/JarBot",
       "#9 Merge develop into main"
     ],
@@ -3018,12 +3029,6 @@
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.0.0"
-    ],
-    [
-      "2026-12-10",
-      "RELEASE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "v2.2.0"
     ]
   ],
   "repositories": [
@@ -3262,14 +3267,14 @@
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
         "DEPENDS": "jarbin-toolkit:Error\njarbin-toolkit:Config\njarbin-toolkit:Time\njarbin-toolkit:Log\njarbin-toolkit:Console\n# tests\njarbin-toolkit:JarTest\n",
         "STATUS": "![status](https://img.shields.io/badge/status-stable-brightgreen?style=flat-square)",
-        "VERSION": "v3.9.1\n"
+        "VERSION": "v3.9.2\n"
       },
       "language": "Python",
       "languages": [
         [
           "Python",
           "#3572A5",
-          14780484
+          14973935
         ],
         [
           "TypeScript",
@@ -3284,7 +3289,7 @@
         [
           "Makefile",
           "#427819",
-          11097
+          11501
         ],
         [
           "Shell",
@@ -3301,8 +3306,12 @@
       "open_issues": 0,
       "open_prs": 0,
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-23T14:38:04Z",
+      "pushed_at": "2026-12-23T22:02:50Z",
       "releases": [
+        [
+          "v3.9.1",
+          "2026-12-23"
+        ],
         [
           "v3.9.0",
           "2026-12-22"
