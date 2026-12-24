@@ -2028,6 +2028,11 @@
         "2026-12-23",
         4,
         1
+      ],
+      [
+        "2026-12-24",
+        0,
+        0
       ]
     ],
     "total": 778
@@ -2121,12 +2126,17 @@
           "3.9.1",
           "2026-12-23",
           false
+        ],
+        [
+          "3.9.2",
+          "2026-12-23",
+          false
         ]
       ],
       "repository": "Jarjarbin06/Jarbin-C-Coding-Style",
       "summary": "Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases.",
       "url": "https://pypi.org/project/jarbin-c-coding-style/",
-      "version": "3.9.1"
+      "version": "3.9.2"
     },
     {
       "component": null,
@@ -2854,6 +2864,12 @@
       "2026-12-23",
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.9.2"
+    ],
+    [
+      "2026-12-23",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.9.1"
     ],
     [
@@ -3023,12 +3039,6 @@
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.1.0"
-    ],
-    [
-      "2026-12-11",
-      "RELEASE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "v3.0.0"
     ]
   ],
   "repositories": [
@@ -3261,7 +3271,7 @@
     },
     {
       "archived": false,
-      "ci": "PENDING",
+      "ci": "SUCCESS",
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -3274,7 +3284,7 @@
         [
           "Python",
           "#3572A5",
-          14973935
+          15050991
         ],
         [
           "TypeScript",
@@ -3306,8 +3316,12 @@
       "open_issues": 0,
       "open_prs": 0,
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-23T22:02:50Z",
+      "pushed_at": "2026-12-24T10:37:50Z",
       "releases": [
+        [
+          "v3.9.2",
+          "2026-12-23"
+        ],
         [
           "v3.9.1",
           "2026-12-23"
