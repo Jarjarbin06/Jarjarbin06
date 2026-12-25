@@ -2033,6 +2033,11 @@
         "2026-12-24",
         2,
         1
+      ],
+      [
+        "2026-12-25",
+        0,
+        0
       ]
     ],
     "total": 780
@@ -2131,12 +2136,17 @@
           "3.9.2",
           "2026-12-23",
           false
+        ],
+        [
+          "3.10.0",
+          "2026-12-24",
+          false
         ]
       ],
       "repository": "Jarjarbin06/Jarbin-C-Coding-Style",
       "summary": "Check that C sources follow the Epitech C Coding Style (or your own rules), and fix the safe cases.",
       "url": "https://pypi.org/project/jarbin-c-coding-style/",
-      "version": "3.9.2"
+      "version": "3.10.0"
     },
     {
       "component": null,
@@ -2862,6 +2872,12 @@
   "radio": [
     [
       "2026-12-24",
+      "RELEASE",
+      "Jarjarbin06/Jarbin-C-Coding-Style",
+      "v3.10.0"
+    ],
+    [
+      "2026-12-24",
       "PUSH",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "1 commit"
@@ -3033,12 +3049,6 @@
       "RELEASE",
       "Jarjarbin06/Jarbin-C-Coding-Style",
       "v3.2.0"
-    ],
-    [
-      "2026-12-12",
-      "RELEASE",
-      "Jarjarbin06/Jarbin-C-Coding-Style",
-      "v3.1.0"
     ]
   ],
   "repositories": [
@@ -3271,7 +3281,7 @@
     },
     {
       "archived": false,
-      "ci": "PENDING",
+      "ci": "SUCCESS",
       "description": "Jarbin C Coding Style is a tool that checks if your C code follows the Epitech coding style. (made with Claude)",
       "files": {
         "BADGES": "![project](https://img.shields.io/badge/project-JCCS-7c7c7c?style=flat-square)![python](https://img.shields.io/badge/language-python-3776AB?style=flat-square)![python-tool](https://img.shields.io/badge/type-python%20tool-27AE60?style=flat-square)![tool](https://img.shields.io/badge/domain-tool-F39C12?style=flat-square)![secure](https://img.shields.io/badge/quality-secure-2ECC71?style=flat-square)",
@@ -3284,7 +3294,7 @@
         [
           "Python",
           "#3572A5",
-          15050991
+          15123820
         ],
         [
           "TypeScript",
@@ -3299,7 +3309,7 @@
         [
           "Makefile",
           "#427819",
-          11501
+          11615
         ],
         [
           "Shell",
@@ -3316,8 +3326,12 @@
       "open_issues": 0,
       "open_prs": 0,
       "owner": "Jarjarbin06",
-      "pushed_at": "2026-12-24T18:40:08Z",
+      "pushed_at": "2026-12-24T18:55:26Z",
       "releases": [
+        [
+          "v3.10.0",
+          "2026-12-24"
+        ],
         [
           "v3.9.2",
           "2026-12-23"

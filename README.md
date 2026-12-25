@@ -42,9 +42,9 @@
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/holding-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/holding-light.svg"><img src="assets/holding-dark.svg" width="49%" alt="Holding pattern: 4 projects waiting, 3 with failing CI"></picture>
 </p>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flightplan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/flightplan-light.svg"><img src="assets/flightplan-dark.svg" width="100%" alt="Flight plan: 17 releases in the last 30 days, 17 releases of 1 repository since 2026-12-03, latest v3.9.2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/flightplan-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/flightplan-light.svg"><img src="assets/flightplan-dark.svg" width="100%" alt="Flight plan: 18 releases in the last 30 days, 18 releases of 1 repository since 2026-12-03, latest v3.10.0"></picture>
 
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cargo-light.svg"><img src="assets/cargo-dark.svg" width="100%" alt="Cargo manifest: 11 Python packages on PyPI, 141 versions, latest upload jarbin-c-coding-style 3.9.2"></picture>
+<picture><source media="(prefers-color-scheme: dark)" srcset="assets/cargo-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/cargo-light.svg"><img src="assets/cargo-dark.svg" width="100%" alt="Cargo manifest: 11 Python packages on PyPI, 142 versions, latest upload jarbin-c-coding-style 3.10.0"></picture>
 
 <picture><source media="(prefers-color-scheme: dark)" srcset="assets/radio-dark.svg"><source media="(prefers-color-scheme: light)" srcset="assets/radio-light.svg"><img src="assets/radio-dark.svg" width="100%" alt="Radio log: the 8 latest transmissions, last on 2026-12-24"></picture>
 
